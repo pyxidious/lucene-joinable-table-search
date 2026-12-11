@@ -120,12 +120,18 @@ The experimental methodology distinguishes three aspects.
 | Evaluation | Methodology | Metrics |
 |---|---|---|
 | Correctness | Synthetic tables and brute-force comparison | Exact ranking and score agreement |
-| Effectiveness | Human-annotated results on the full Mentor dataset and a controlled subset | Precision@k, Recall@k, F1@k, MRR |
+| Effectiveness on full Mentor | Human judgments on the top five results for 40 queries | Precision@1, @3, @5 and MRR@5 |
+| Effectiveness on the controlled subset | Exhaustive human judgments for 10 queries crossed with 20 Mentor columns | Precision@k, Recall@k and F1@k at k = 1, 3, 5 |
 | Efficiency | Benchmarks at different dataset scales | Latency, speedup, index size, indexing time, scalability |
 
-Semantic recall and F1 are measured on an exhaustively annotated controlled subset, rather than assuming that a complete ground truth exists for the entire Mentor dataset.
+Full-dataset precision measures the usefulness of retrieved results. Subset recall
+uses the number of human-judged relevant columns among the 20 controlled candidates
+as its denominator, so its scope is the restricted index.
 
-The extended human annotation experiment is currently in progress.
+The [human evaluation guide](experiments/semantic/HUMAN_EVALUATION.md) explains how
+to generate the four annotation workbooks, consolidate ratings and compute metrics.
+The [implementation report](IMPLEMENTATION_REPORT.md) records validation on the
+Mentor demo extract and the work that still requires human judgments.
 
 ## Project Structure
 

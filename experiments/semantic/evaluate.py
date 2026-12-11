@@ -49,7 +49,7 @@ def study_metrics(protocol, corpus_kind, full, subset, candidates, labels):
             metrics[f"precision_at_{k}"] = tp / k
             if eligible is not None:
                 metrics[f"recall_at_{k}"] = tp / positive if positive else None
-                metrics[f"f1_at_{k}"] = 2 * tp / (k + positive) if positive else None
+                metrics[f"f1_at_{k}"] = 2 * tp / (k + positive)
         return metrics
 
     full_rows = {q: per_query(full[q]) for q in query_ids}

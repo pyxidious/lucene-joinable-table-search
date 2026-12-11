@@ -188,6 +188,9 @@ def score(args, manifest, cases):
         raise ValueError("Use the same MergeList JAR used to prepare the study.")
     # Re-validate the original ratings and adjudications before creating the restricted index.
     labels = finalize(args.run, cases, manifest["files"]["cases.json"], args.completed, args.resolutions)
+    if set(labels) != cases["pairs"].keys():
+        raise ValueError("Final judgments must cover every frozen case.")
+    save(args.run / "ground_truth.json", labels)
     protocol = load_json(args.run / "protocol.json")
     queries = {q["id"]: q for q in protocol["queries"]}
     with tempfile.TemporaryDirectory(dir=args.run) as temporary:
@@ -204,7 +207,6 @@ def score(args, manifest, cases):
     full = load_json(args.run / "full_rankings.json")
     summary = study_metrics(protocol, manifest["corpus_kind"], full, subset, cases["subset"], labels)
     from plot import plot_study
-    save(args.run / "ground_truth.json", labels)
     save(args.run / "subset_rankings.json", subset)
     save(args.run / "metrics.json", summary)
     plot_study(summary, args.run / "metrics.png")

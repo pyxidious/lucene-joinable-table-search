@@ -127,6 +127,8 @@ def read_votes(directory, cases, run_hash):
         filename = directory / f"{annotator}.xlsx"
         book = load_workbook(filename, read_only=True)
         try:
+            if SHEET not in book.sheetnames:
+                raise ValueError(f"{filename.name} is missing the {SHEET} sheet.")
             sheet = book[SHEET]
             if sheet["C10"].value != token(run_hash, annotator):
                 raise ValueError(f"{filename.name} belongs to a different run or annotator.")
