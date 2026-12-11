@@ -1,0 +1,280 @@
+{
+  "literal": {
+    "target_overlap": 0,
+    "target_matching_values": [],
+    "target_context": {
+      "page": "List_of_museum_ships",
+      "dbpedia_identifier": "http://dbpedia.org/resource/List_of_museum_ships?dbpv=2016-10&nif=table&ref=0_1",
+      "column": 3,
+      "schema": {
+        "0": "Ship",
+        "1": "Country",
+        "2": "Region",
+        "3": "City",
+        "4": "From",
+        "5": "Class",
+        "6": "Type",
+        "7": "Remarks"
+      },
+      "matched_row_examples": [],
+      "other_values_in_column": [
+        "Den Helder",
+        "Callao harbour",
+        "Manistee",
+        "Halifax",
+        "Sydney"
+      ]
+    },
+    "top_k": [
+      {
+        "rank": 1,
+        "overlap": 5,
+        "table_id": "5a70aba0c868a712fd75d598",
+        "column": 0,
+        "page": "November_Project",
+        "engine_header": "City",
+        "witnesses": [
+          "Boston, MA",
+          "Chicago, IL",
+          "Los Angeles, CA",
+          "New York, NY",
+          "San Francisco, CA"
+        ]
+      },
+      {
+        "rank": 2,
+        "overlap": 5,
+        "table_id": "5a70af9ec868a712fd763ae5",
+        "column": 1,
+        "page": "List_of_The_Amazing_Race_(U.S._TV_series)_contestants",
+        "engine_header": "Hometown",
+        "witnesses": [
+          "Boston, MA",
+          "Chicago, IL",
+          "Los Angeles, CA",
+          "New York, NY",
+          "San Francisco, CA"
+        ]
+      },
+      {
+        "rank": 3,
+        "overlap": 5,
+        "table_id": "5a70b3c4c868a712fd769c00",
+        "column": 0,
+        "page": "Megabus_(North_America)",
+        "engine_header": "Terminal A",
+        "witnesses": [
+          "Boston, MA",
+          "Chicago, IL",
+          "Los Angeles, CA",
+          "New York, NY",
+          "San Francisco, CA"
+        ]
+      },
+      {
+        "rank": 4,
+        "overlap": 5,
+        "table_id": "5a70baf6c868a712fd771fe7",
+        "column": 3,
+        "page": "The_Best_Thing_I_Ever_Ate",
+        "engine_header": "Location",
+        "witnesses": [
+          "Boston, MA",
+          "Chicago, IL",
+          "Los Angeles, CA",
+          "New York, NY",
+          "San Francisco, CA"
+        ]
+      },
+      {
+        "rank": 5,
+        "overlap": 5,
+        "table_id": "5a70c28ac868a712fd77c75b",
+        "column": 2,
+        "page": "List_of_RuPaul's_Drag_Race_contestants",
+        "engine_header": "Hometown",
+        "witnesses": [
+          "Boston, MA",
+          "Chicago, IL",
+          "Los Angeles, CA",
+          "New York, NY",
+          "San Francisco, CA"
+        ]
+      }
+    ]
+  },
+  "crosswalk": {
+    "target_overlap": 5,
+    "target_matching_values": [
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "New York",
+      "San Francisco"
+    ],
+    "target_context": {
+      "page": "List_of_museum_ships",
+      "dbpedia_identifier": "http://dbpedia.org/resource/List_of_museum_ships?dbpv=2016-10&nif=table&ref=0_1",
+      "column": 3,
+      "schema": {
+        "0": "Ship",
+        "1": "Country",
+        "2": "Region",
+        "3": "City",
+        "4": "From",
+        "5": "Class",
+        "6": "Type",
+        "7": "Remarks"
+      },
+      "matched_row_examples": [
+        {
+          "row": 14,
+          "cells": {
+            "0": "Alma",
+            "1": "United States",
+            "2": "California",
+            "3": "San Francisco",
+            "4": "United States 23x15px",
+            "5": "Scow",
+            "6": "Schooner",
+            "7": "San Francisco Maritime National Historical Park"
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "0": "Ambrose",
+            "1": "United States",
+            "2": "New York",
+            "3": "New York",
+            "4": "United States 23x15px",
+            "5": "US Coast Guard",
+            "6": "Lightvessel",
+            "7": "South Street Seaport"
+          }
+        },
+        {
+          "row": 71,
+          "cells": {
+            "0": "USS Cassin Young",
+            "1": "United States",
+            "2": "Massachusetts",
+            "3": "Boston",
+            "4": "United States 23x15px",
+            "5": "Fletcher class",
+            "6": "Destroyer",
+            "7": "Boston National Historic Park"
+          }
+        },
+        {
+          "row": 308,
+          "cells": {
+            "0": "Ralph J. Scott",
+            "1": "United States",
+            "2": "California",
+            "3": "Los Angeles",
+            "4": "United States 23x15px",
+            "6": "Fireboat"
+          }
+        },
+        {
+          "row": 381,
+          "cells": {
+            "0": "U-505",
+            "1": "United States",
+            "2": "Illinois",
+            "3": "Chicago",
+            "4": "Nazi Germany 23x15px",
+            "5": "Type IXC",
+            "6": "Submarine",
+            "7": "Museum of Science and Industry (Chicago)"
+          }
+        }
+      ],
+      "other_values_in_column": [
+        "Den Helder",
+        "Callao harbour",
+        "Manistee",
+        "Halifax",
+        "Sydney"
+      ]
+    },
+    "top_k": [
+      {
+        "rank": 1,
+        "overlap": 5,
+        "table_id": "5a708af2c868a712fd72af30",
+        "column": 0,
+        "page": "Semi-Automatic_Ground_Environment",
+        "engine_header": "Sector",
+        "witnesses": [
+          "Boston",
+          "Chicago",
+          "Los Angeles",
+          "New York",
+          "San Francisco"
+        ]
+      },
+      {
+        "rank": 2,
+        "overlap": 5,
+        "table_id": "5a708d01c868a712fd72ce6e",
+        "column": 3,
+        "page": "List_of_museum_ships",
+        "engine_header": "City",
+        "witnesses": [
+          "Boston",
+          "Chicago",
+          "Los Angeles",
+          "New York",
+          "San Francisco"
+        ]
+      },
+      {
+        "rank": 3,
+        "overlap": 5,
+        "table_id": "5a709105c868a712fd731f7c",
+        "column": 1,
+        "page": "League_of_Resident_Theatres",
+        "engine_header": "City",
+        "witnesses": [
+          "Boston",
+          "Chicago",
+          "Los Angeles",
+          "New York",
+          "San Francisco"
+        ]
+      },
+      {
+        "rank": 4,
+        "overlap": 5,
+        "table_id": "5a70948ac868a712fd73797a",
+        "column": 1,
+        "page": "List_of_indie_game_developers",
+        "engine_header": "City",
+        "witnesses": [
+          "Boston",
+          "Chicago",
+          "Los Angeles",
+          "New York",
+          "San Francisco"
+        ]
+      },
+      {
+        "rank": 5,
+        "overlap": 5,
+        "table_id": "5a709701c868a712fd73ddc3",
+        "column": 0,
+        "page": "Scandinavian_Airlines_destinations",
+        "engine_header": "City",
+        "witnesses": [
+          "Boston",
+          "Chicago",
+          "Los Angeles",
+          "New York",
+          "San Francisco"
+        ]
+      }
+    ]
+  }
+}

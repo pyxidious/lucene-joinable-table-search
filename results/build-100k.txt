@@ -1,0 +1,2 @@
+Tabelle lette: 100000 | Colonne indicizzate: 422323 | Durata build: 21.198 s
+Coordinate scartate: 0 | Coordinate duplicate: 0 | Valori troppo lunghi: 0

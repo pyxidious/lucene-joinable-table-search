@@ -1,0 +1,102 @@
+{
+  "k": 5,
+  "queries": [
+    {
+      "query_id": "iso-paesi",
+      "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+      "retrieved": 5,
+      "utile": 4,
+      "non_utile": 0,
+      "incerto": 1,
+      "precision_at_k_min": 0.8,
+      "precision_at_k_max": 1.0
+    },
+    {
+      "query_id": "citta-usa",
+      "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+      "retrieved": 5,
+      "utile": 5,
+      "non_utile": 0,
+      "incerto": 0,
+      "precision_at_k_min": 1.0,
+      "precision_at_k_max": 1.0
+    },
+    {
+      "query_id": "aeroporti-iata",
+      "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+      "retrieved": 5,
+      "utile": 0,
+      "non_utile": 5,
+      "incerto": 0,
+      "precision_at_k_min": 0.0,
+      "precision_at_k_max": 0.0
+    },
+    {
+      "query_id": "elementi",
+      "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+      "retrieved": 5,
+      "utile": 4,
+      "non_utile": 1,
+      "incerto": 0,
+      "precision_at_k_min": 0.8,
+      "precision_at_k_max": 0.8
+    },
+    {
+      "query_id": "pianeti",
+      "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+      "retrieved": 5,
+      "utile": 4,
+      "non_utile": 1,
+      "incerto": 0,
+      "precision_at_k_min": 0.8,
+      "precision_at_k_max": 0.8
+    },
+    {
+      "query_id": "linguaggi",
+      "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+      "retrieved": 5,
+      "utile": 2,
+      "non_utile": 3,
+      "incerto": 0,
+      "precision_at_k_min": 0.4,
+      "precision_at_k_max": 0.4
+    },
+    {
+      "query_id": "anni-disoccupazione",
+      "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+      "retrieved": 5,
+      "utile": 0,
+      "non_utile": 5,
+      "incerto": 0,
+      "precision_at_k_min": 0.0,
+      "precision_at_k_max": 0.0
+    },
+    {
+      "query_id": "sigle-stati-usa",
+      "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+      "retrieved": 5,
+      "utile": 0,
+      "non_utile": 5,
+      "incerto": 0,
+      "precision_at_k_min": 0.0,
+      "precision_at_k_max": 0.0
+    }
+  ],
+  "retrieved": 40,
+  "positions": 40,
+  "utile": 19,
+  "non_utile": 20,
+  "incerto": 1,
+  "precision_at_k_min": 0.475,
+  "precision_at_k_max": 0.5,
+  "full_overlap_labels": {
+    "utile": 19,
+    "non_utile": 14,
+    "incerto": 1
+  },
+  "non_utile_categories": {
+    "dominio_diverso": 4,
+    "granularita": 4,
+    "attributo_mancante": 12
+  }
+}

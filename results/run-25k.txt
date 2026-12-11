@@ -1,0 +1,8 @@
+Corpus verificato: 25,000 tabelle e 105,401 colonne.
+Round warm-up 1 completato.
+Round warm-up 2 completato.
+Round 1 completato.
+Round 2 completato.
+Round 3 completato.
+Round 4 completato.
+Round 5 completato.

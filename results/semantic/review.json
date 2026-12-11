@@ -1,0 +1,2383 @@
+[
+  {
+    "case_id": "citta-usa:5a709af7c868a712fd7442e1:0",
+    "query_id": "citta-usa",
+    "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+    "query_values": [
+      "New York",
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Philadelphia"
+    ],
+    "page": "1990_United_States_Census",
+    "dbpedia_identifier": "http://dbpedia.org/resource/1990_United_States_Census?dbpv=2016-10&nif=table&ref=2.2_2",
+    "column": 0,
+    "schema": {
+      "0": "City",
+      "1": "State",
+      "2": "Region (2016)"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "New York",
+          "1": "New York",
+          "2": "Northeast"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "Los Angeles",
+          "1": "California",
+          "2": "West"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "Chicago",
+          "1": "Illinois",
+          "2": "Midwest"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Houston",
+      "San Diego",
+      "Detroit"
+    ]
+  },
+  {
+    "case_id": "anni-disoccupazione:5a708a7bc868a712fd72a766:0",
+    "query_id": "anni-disoccupazione",
+    "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+    "query_values": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "page": "National_League_Championship_Series",
+    "dbpedia_identifier": "http://dbpedia.org/resource/National_League_Championship_Series?dbpv=2016-10&nif=table&ref=4_3",
+    "column": 0,
+    "schema": {
+      "0": "Year",
+      "1": "Winner",
+      "2": "Loser",
+      "3": "Series MVP",
+      "4": "TV Network"
+    },
+    "matched_row_examples": [
+      {
+        "row": 40,
+        "cells": {
+          "0": "2008",
+          "1": "Philadelphia Phillies",
+          "2": "Los Angeles Dodgers",
+          "3": "Cole Hamels, Philadelphia",
+          "4": "Fox"
+        }
+      },
+      {
+        "row": 41,
+        "cells": {
+          "0": "2009",
+          "1": "Philadelphia Phillies",
+          "2": "Los Angeles Dodgers",
+          "3": "Ryan Howard, Philadelphia",
+          "4": "TBS"
+        }
+      },
+      {
+        "row": 42,
+        "cells": {
+          "0": "2010",
+          "1": "San Francisco Giants",
+          "2": "Philadelphia Phillies",
+          "3": "Cody Ross, San Francisco",
+          "4": "Fox"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "1969",
+      "1970",
+      "1971"
+    ]
+  },
+  {
+    "case_id": "elementi:5a708a87c868a712fd72a821:2",
+    "query_id": "elementi",
+    "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+    "query_values": [
+      "H",
+      "He",
+      "Li",
+      "C",
+      "N",
+      "O",
+      "Na",
+      "Cl",
+      "Fe",
+      "Au"
+    ],
+    "page": "Chemical_element",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Chemical_element?dbpv=2016-10&nif=table&ref=6_2",
+    "column": 2,
+    "schema": {
+      "0": "Atomic no.",
+      "1": "Name",
+      "2": "Symbol",
+      "3": "Group",
+      "4": "Period",
+      "5": "Block",
+      "6": "State at STP"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "1",
+          "1": "Hydrogen",
+          "2": "H",
+          "3": "1",
+          "4": "1",
+          "5": "s",
+          "6": "Gas"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "2",
+          "1": "Helium",
+          "2": "He",
+          "3": "18",
+          "4": "1",
+          "5": "s",
+          "6": "Gas"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "3",
+          "1": "Lithium",
+          "2": "Li",
+          "3": "1",
+          "4": "2",
+          "5": "s",
+          "6": "Solid"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Be",
+      "B",
+      "F"
+    ]
+  },
+  {
+    "case_id": "iso-paesi:5a708d39c868a712fd72d227:1",
+    "query_id": "iso-paesi",
+    "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+    "query_values": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "JP",
+      "CA",
+      "AU"
+    ],
+    "page": "ISO_3166-1",
+    "dbpedia_identifier": "http://dbpedia.org/resource/ISO_3166-1?dbpv=2016-10&nif=table&ref=4.1_2",
+    "column": 1,
+    "schema": {
+      "0": "English short name (upper/lower case)",
+      "1": "Alpha-2 code",
+      "2": "Alpha-3 code",
+      "3": "Numeric code",
+      "4": "Link to ISO 3166-2 subdivision codes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 14,
+        "cells": {
+          "0": "Australia",
+          "1": "AU",
+          "2": "AUS",
+          "3": "036",
+          "4": "ISO 3166-2:AU"
+        }
+      },
+      {
+        "row": 41,
+        "cells": {
+          "0": "Canada",
+          "1": "CA",
+          "2": "CAN",
+          "3": "124",
+          "4": "ISO 3166-2:CA"
+        }
+      },
+      {
+        "row": 76,
+        "cells": {
+          "0": "France",
+          "1": "FR",
+          "2": "FRA",
+          "3": "250",
+          "4": "ISO 3166-2:FR"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "AF",
+      "AX",
+      "AL"
+    ]
+  },
+  {
+    "case_id": "iso-paesi:5a70a54cc868a712fd754b3a:0",
+    "query_id": "iso-paesi",
+    "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+    "query_values": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "JP",
+      "CA",
+      "AU"
+    ],
+    "page": "Countries_in_the_International_Organization_for_Standardization",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Countries_in_the_International_Organization_for_Standardization?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 0,
+    "schema": {
+      "0": "Country A2 code",
+      "1": "Country A3 code",
+      "2": "Country name (English)",
+      "3": "Standards body"
+    },
+    "matched_row_examples": [
+      {
+        "row": 8,
+        "cells": {
+          "0": "AU",
+          "1": "AUS",
+          "2": "Australia",
+          "3": "SA"
+        }
+      },
+      {
+        "row": 30,
+        "cells": {
+          "0": "CA",
+          "1": "CAN",
+          "2": "Canada",
+          "3": "SCC"
+        }
+      },
+      {
+        "row": 59,
+        "cells": {
+          "0": "FR",
+          "1": "FRA",
+          "2": "France",
+          "3": "AFNOR"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "AF",
+      "AL",
+      "DZ"
+    ]
+  },
+  {
+    "case_id": "sigle-stati-usa:5a7090b2c868a712fd731a40:0",
+    "query_id": "sigle-stati-usa",
+    "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+    "query_values": [
+      "CA",
+      "NY",
+      "TX",
+      "FL",
+      "IL",
+      "PA",
+      "OH",
+      "WA"
+    ],
+    "page": "National_Statuary_Hall_Collection",
+    "dbpedia_identifier": "http://dbpedia.org/resource/National_Statuary_Hall_Collection?dbpv=2016-10&nif=table&ref=3_2",
+    "column": 0,
+    "schema": {
+      "0": "State",
+      "1": "Honoree",
+      "2": "Medium",
+      "3": "Sculptor",
+      "4": "Location"
+    },
+    "matched_row_examples": [
+      {
+        "row": 9,
+        "cells": {
+          "0": "CA",
+          "1": "Reagan, RonaldRonald Reagan",
+          "2": "Bronze",
+          "3": "Chas Fagan",
+          "4": "Rotunda"
+        }
+      },
+      {
+        "row": 17,
+        "cells": {
+          "0": "FL",
+          "1": "Gorrie, JohnJohn Gorrie",
+          "2": "Marble",
+          "3": "C. Adrian Pillars",
+          "4": "National Statuary Hall"
+        }
+      },
+      {
+        "row": 25,
+        "cells": {
+          "0": "IL",
+          "1": "Shields, JamesJames Shields",
+          "2": "Bronze",
+          "3": "Leonard W. Volk",
+          "4": "Hall of Columns"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "AL",
+      "AK",
+      "AZ"
+    ]
+  },
+  {
+    "case_id": "citta-usa:5a7098ddc868a712fd7407e1:2",
+    "query_id": "citta-usa",
+    "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+    "query_values": [
+      "New York",
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Philadelphia"
+    ],
+    "page": "List_of_AZA_member_zoos_and_aquaria",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_AZA_member_zoos_and_aquaria?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 2,
+    "schema": {
+      "0": "Name",
+      "1": "Address",
+      "2": "City",
+      "3": "State/country"
+    },
+    "matched_row_examples": [
+      {
+        "row": 11,
+        "cells": {
+          "0": "Aquarium of the Bay",
+          "1": "The Embarcadero at Beach St Pier 39",
+          "2": "San Francisco",
+          "3": "California"
+        }
+      },
+      {
+        "row": 40,
+        "cells": {
+          "0": "California Science Center",
+          "1": "700 State Drive",
+          "2": "Los Angeles",
+          "3": "California"
+        }
+      },
+      {
+        "row": 45,
+        "cells": {
+          "0": "Central Park Zoo",
+          "1": "830 5th Ave",
+          "2": "New York",
+          "3": "New York"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Abilene",
+      "Veracruz",
+      "Camden"
+    ]
+  },
+  {
+    "case_id": "sigle-stati-usa:5a70a698c868a712fd756598:2",
+    "query_id": "sigle-stati-usa",
+    "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+    "query_values": [
+      "CA",
+      "NY",
+      "TX",
+      "FL",
+      "IL",
+      "PA",
+      "OH",
+      "WA"
+    ],
+    "page": "List_of_NCAA_Division_I_FBS_football_stadiums",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_NCAA_Division_I_FBS_football_stadiums?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 2,
+    "schema": {
+      "0": "Stadium",
+      "1": "City",
+      "2": "State",
+      "3": "Team",
+      "4": "Conference",
+      "5": "Record"
+    },
+    "matched_row_examples": [
+      {
+        "row": 2,
+        "cells": {
+          "0": "Alamodome",
+          "1": "San Antonio",
+          "2": "TX",
+          "3": "UTSA",
+          "4": "C-USA",
+          "5": "7004567430000000000♠56,743 (September 3, 2011 vs. Northeastern State)"
+        }
+      },
+      {
+        "row": 11,
+        "cells": {
+          "0": "Beaver Stadium",
+          "1": "University Park",
+          "2": "PA",
+          "3": "Penn State",
+          "4": "Big Ten",
+          "5": "7005110753000000000♠110,753 (September 14, 2002 vs. Nebraska)"
+        }
+      },
+      {
+        "row": 12,
+        "cells": {
+          "0": "Ben Hill Griffin Stadium",
+          "1": "Gainesville",
+          "2": "FL",
+          "3": "Florida",
+          "4": "SEC",
+          "5": "7004909160000000000♠90,916 (November 28, 2015 vs. Florida State)"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "NM",
+      "ID",
+      "HI"
+    ]
+  },
+  {
+    "case_id": "sigle-stati-usa:5a708de4c868a712fd72dfb0:0",
+    "query_id": "sigle-stati-usa",
+    "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+    "query_values": [
+      "CA",
+      "NY",
+      "TX",
+      "FL",
+      "IL",
+      "PA",
+      "OH",
+      "WA"
+    ],
+    "page": "NEXRAD",
+    "dbpedia_identifier": "http://dbpedia.org/resource/NEXRAD?dbpv=2016-10&nif=table&ref=7_2",
+    "column": 0,
+    "schema": {
+      "0": "State (Abbreviation)",
+      "1": "City or Place Name",
+      "2": "ICAO Location Identifier"
+    },
+    "matched_row_examples": [
+      {
+        "row": 6,
+        "cells": {
+          "0": "NY",
+          "1": "Albany",
+          "2": "KENX"
+        }
+      },
+      {
+        "row": 12,
+        "cells": {
+          "0": "PA",
+          "1": "Philadelphia",
+          "2": "KDIX"
+        }
+      },
+      {
+        "row": 28,
+        "cells": {
+          "0": "FL",
+          "1": "Eglin AFB",
+          "2": "KEVX"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "PR",
+      "ME",
+      "VT"
+    ]
+  },
+  {
+    "case_id": "pianeti:5a708af2c868a712fd72af28:0",
+    "query_id": "pianeti",
+    "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+    "query_values": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "page": "Sunlight",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Sunlight?dbpv=2016-10&nif=table&ref=6_2",
+    "column": 0,
+    "schema": {
+      "0": "Planet or dwarf planet",
+      "1": "distance (AU)",
+      "2": "distance (AU)"
+    },
+    "matched_row_examples": [
+      {
+        "row": 2,
+        "cells": {
+          "0": "Mercury",
+          "1": "0.3075",
+          "2": "0.4667"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "Venus",
+          "1": "0.7184",
+          "2": "0.7282"
+        }
+      },
+      {
+        "row": 4,
+        "cells": {
+          "0": "Earth",
+          "1": "0.9833",
+          "2": "1.017"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Pluto"
+    ]
+  },
+  {
+    "case_id": "elementi:5a70c8aec868a712fd78493d:2",
+    "query_id": "elementi",
+    "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+    "query_values": [
+      "H",
+      "He",
+      "Li",
+      "C",
+      "N",
+      "O",
+      "Na",
+      "Cl",
+      "Fe",
+      "Au"
+    ],
+    "page": "List_of_world_production",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_world_production?dbpv=2016-10&nif=table&ref=4_2",
+    "column": 2,
+    "schema": {
+      "0": "AN",
+      "1": "Name",
+      "2": "Symbol",
+      "3": "Production",
+      "4": "Note"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "1",
+          "1": "Hydrogen",
+          "2": "H",
+          "3": "50,000,000"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "2",
+          "1": "Helium",
+          "2": "He",
+          "3": "32,000"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "3",
+          "1": "Lithium",
+          "2": "Li",
+          "3": "55,000",
+          "4": "potential production"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Be",
+      "B",
+      "F"
+    ]
+  },
+  {
+    "case_id": "elementi:5a708b3cc868a712fd72b406:2",
+    "query_id": "elementi",
+    "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+    "query_values": [
+      "H",
+      "He",
+      "Li",
+      "C",
+      "N",
+      "O",
+      "Na",
+      "Cl",
+      "Fe",
+      "Au"
+    ],
+    "page": "Standard_enthalpy_of_formation",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Standard_enthalpy_of_formation?dbpv=2016-10&nif=table&ref=6_2",
+    "column": 2,
+    "schema": {
+      "0": "Species",
+      "1": "Phase",
+      "2": "Chemical formula"
+    },
+    "matched_row_examples": [
+      {
+        "row": 51,
+        "cells": {
+          "0": "Carbon (Graphite)",
+          "1": "Solid",
+          "2": "C"
+        }
+      },
+      {
+        "row": 77,
+        "cells": {
+          "0": "Monatomic chlorine",
+          "1": "Gas",
+          "2": "Cl"
+        }
+      },
+      {
+        "row": 84,
+        "cells": {
+          "0": "Monatomic hydrogen",
+          "1": "Gas",
+          "2": "H"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Al",
+      "AlCl3",
+      "Al2O3"
+    ]
+  },
+  {
+    "case_id": "anni-disoccupazione:5a708a7bc868a712fd72a767:0",
+    "query_id": "anni-disoccupazione",
+    "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+    "query_values": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "page": "American_League_Championship_Series",
+    "dbpedia_identifier": "http://dbpedia.org/resource/American_League_Championship_Series?dbpv=2016-10&nif=table&ref=4_3",
+    "column": 0,
+    "schema": {
+      "0": "Year",
+      "1": "Winner",
+      "2": "Loser",
+      "3": "Series MVP",
+      "4": "TV Network"
+    },
+    "matched_row_examples": [
+      {
+        "row": 40,
+        "cells": {
+          "0": "2008",
+          "1": "Tampa Bay Rays",
+          "2": "Boston Red Sox",
+          "3": "Matt Garza, Tampa Bay",
+          "4": "TBS"
+        }
+      },
+      {
+        "row": 41,
+        "cells": {
+          "0": "2009",
+          "1": "New York Yankees",
+          "2": "Los Angeles Angels of Anaheim",
+          "3": "CC Sabathia, New York",
+          "4": "Fox"
+        }
+      },
+      {
+        "row": 42,
+        "cells": {
+          "0": "2010",
+          "1": "Texas Rangers",
+          "2": "New York Yankees",
+          "3": "Josh Hamilton, Texas",
+          "4": "TBS"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "1969",
+      "1970",
+      "1971"
+    ]
+  },
+  {
+    "case_id": "aeroporti-iata:5a708b71c868a712fd72b6ea:1",
+    "query_id": "aeroporti-iata",
+    "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+    "query_values": [
+      "JFK",
+      "LAX",
+      "LHR",
+      "CDG",
+      "FCO",
+      "HND",
+      "SFO",
+      "ORD"
+    ],
+    "page": "Academy_Award_for_Best_Cinematography",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Academy_Award_for_Best_Cinematography?dbpv=2016-10&nif=table&ref=3.8_2",
+    "column": 1,
+    "schema": {
+      "0": "Year",
+      "1": "Film",
+      "2": "Cinematographer(s)"
+    },
+    "matched_row_examples": [
+      {
+        "row": 6,
+        "cells": {
+          "0": "1991 (64th)",
+          "1": "JFK",
+          "2": "Robert Richardson"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Dances with Wolves",
+      "Avalon",
+      "Dick Tracy"
+    ]
+  },
+  {
+    "case_id": "sigle-stati-usa:5a709105c868a712fd731f7c:2",
+    "query_id": "sigle-stati-usa",
+    "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+    "query_values": [
+      "CA",
+      "NY",
+      "TX",
+      "FL",
+      "IL",
+      "PA",
+      "OH",
+      "WA"
+    ],
+    "page": "League_of_Resident_Theatres",
+    "dbpedia_identifier": "http://dbpedia.org/resource/League_of_Resident_Theatres?dbpv=2016-10&nif=table&ref=4_2",
+    "column": 2,
+    "schema": {
+      "0": "Theatre Name",
+      "1": "City",
+      "2": "State"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "ACT Theatre",
+          "1": "Seattle",
+          "2": "WA"
+        }
+      },
+      {
+        "row": 4,
+        "cells": {
+          "0": "Alley Theatre",
+          "1": "Houston",
+          "2": "TX"
+        }
+      },
+      {
+        "row": 6,
+        "cells": {
+          "0": "American Conservatory Theater",
+          "1": "San Francisco",
+          "2": "CA"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "KY",
+      "AL",
+      "GA"
+    ]
+  },
+  {
+    "case_id": "aeroporti-iata:5a708b75c868a712fd72b74c:0",
+    "query_id": "aeroporti-iata",
+    "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+    "query_values": [
+      "JFK",
+      "LAX",
+      "LHR",
+      "CDG",
+      "FCO",
+      "HND",
+      "SFO",
+      "ORD"
+    ],
+    "page": "Walter_Matthau",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Walter_Matthau?dbpv=2016-10&nif=table&ref=4.1_2",
+    "column": 0,
+    "schema": {
+      "0": "Film",
+      "1": "Role",
+      "2": "Notes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 54,
+        "cells": {
+          "0": "JFK",
+          "1": "Senator Russell B. Long"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "The Kentuckian",
+      "The Indian Fighter",
+      "Bigger Than Life"
+    ]
+  },
+  {
+    "case_id": "sigle-stati-usa:5a70a813c868a712fd75830c:2",
+    "query_id": "sigle-stati-usa",
+    "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+    "query_values": [
+      "CA",
+      "NY",
+      "TX",
+      "FL",
+      "IL",
+      "PA",
+      "OH",
+      "WA"
+    ],
+    "page": "America's_Favorite_Architecture",
+    "dbpedia_identifier": "http://dbpedia.org/resource/America's_Favorite_Architecture?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 2,
+    "schema": {
+      "0": "Structure",
+      "1": "City",
+      "2": "State",
+      "3": "Architect(s)",
+      "4": "Style"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "Empire State Building",
+          "1": "New York City",
+          "2": "NY",
+          "3": "William F. Lamb",
+          "4": "Art Deco"
+        }
+      },
+      {
+        "row": 5,
+        "cells": {
+          "0": "Golden Gate Bridge",
+          "1": "San Francisco",
+          "2": "CA",
+          "3": "Irving F. Morrow and Gertrude C. Morrow",
+          "4": "Art Deco"
+        }
+      },
+      {
+        "row": 21,
+        "cells": {
+          "0": "Philadelphia City Hall",
+          "1": "Philadelphia",
+          "2": "PA",
+          "3": "John McArthur Jr.",
+          "4": "Second Empire"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "DC",
+      "NC",
+      "MO"
+    ]
+  },
+  {
+    "case_id": "iso-paesi:5a708d36c868a712fd72d1f9:0",
+    "query_id": "iso-paesi",
+    "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+    "query_values": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "JP",
+      "CA",
+      "AU"
+    ],
+    "page": "ISO_3166-2",
+    "dbpedia_identifier": "http://dbpedia.org/resource/ISO_3166-2?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 0,
+    "schema": {
+      "0": "Entry (click to view codes)",
+      "1": "Country name",
+      "2": "Subdivisions assigned codes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 13,
+        "cells": {
+          "0": "AU",
+          "1": "Australia",
+          "2": "6 states 2 territories"
+        }
+      },
+      {
+        "row": 38,
+        "cells": {
+          "0": "CA",
+          "1": "Canada",
+          "2": "10 provinces 3 territories"
+        }
+      },
+      {
+        "row": 57,
+        "cells": {
+          "0": "DE",
+          "1": "Germany",
+          "2": "16 Länder"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "AD",
+      "AE",
+      "AF"
+    ]
+  },
+  {
+    "case_id": "elementi:5a70a4bfc868a712fd753e57:0",
+    "query_id": "elementi",
+    "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+    "query_values": [
+      "H",
+      "He",
+      "Li",
+      "C",
+      "N",
+      "O",
+      "Na",
+      "Cl",
+      "Fe",
+      "Au"
+    ],
+    "page": "Electron_affinity_(data_page)",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Electron_affinity_(data_page)?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 0,
+    "schema": {
+      "0": "Element",
+      "1": "Name",
+      "2": "Electron affinity (eV)",
+      "3": "Electron affinity (kJ/mol)",
+      "4": "References"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "H",
+          "1": "Hydrogen",
+          "2": "0.754 195(19)",
+          "3": "72.769(2)"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "He",
+          "1": "Helium",
+          "2": "-19.7",
+          "4": "1s2s2p P5/2, 350 μs lifetime."
+        }
+      },
+      {
+        "row": 4,
+        "cells": {
+          "0": "Li",
+          "1": "Lithium",
+          "2": "0.618 049(2)",
+          "3": "59.6327(2)"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "D",
+      "Be",
+      "B"
+    ]
+  },
+  {
+    "case_id": "elementi:5a709732c868a712fd73e212:1",
+    "query_id": "elementi",
+    "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+    "query_values": [
+      "H",
+      "He",
+      "Li",
+      "C",
+      "N",
+      "O",
+      "Na",
+      "Cl",
+      "Fe",
+      "Au"
+    ],
+    "page": "List_of_chemical_elements",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_chemical_elements?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 1,
+    "schema": {
+      "0": "Z",
+      "1": "Sym",
+      "2": "Element",
+      "3": "Origin of name",
+      "4": "Group",
+      "5": "Period",
+      "6": "Atomic weight u (±)",
+      "7": "Density g/cm",
+      "8": "Melt K",
+      "9": "Boil K",
+      "10": "C J/(g·K)",
+      "11": "χ",
+      "12": "Abundance mg/kg"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "1",
+          "1": "H",
+          "2": "Hydrogen",
+          "3": "composed of the Greek elements hydro- and -gen meaning 'water-forming'",
+          "4": "1",
+          "5": "1",
+          "6": "001 !1.008",
+          "7": "0.00008988",
+          "8": "14.01",
+          "9": "20.28",
+          "10": "14.304",
+          "11": "2.20",
+          "12": "1400"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "2",
+          "1": "He",
+          "2": "Helium",
+          "3": "the Greek helios, 'sun'",
+          "4": "18",
+          "5": "1",
+          "6": "004 !4.002602(2)",
+          "7": "0.0001785",
+          "8": "0.95",
+          "9": "4.22",
+          "10": "5.193",
+          "11": "–",
+          "12": "0.008"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "3",
+          "1": "Li",
+          "2": "Lithium",
+          "3": "the Greek lithos, 'stone'",
+          "4": "1",
+          "5": "2",
+          "6": "007 !6.94",
+          "7": "0.534",
+          "8": "453.69",
+          "9": "1560",
+          "10": "3.582",
+          "11": "0.98",
+          "12": "20"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Be",
+      "B",
+      "F"
+    ]
+  },
+  {
+    "case_id": "anni-disoccupazione:5a708a7cc868a712fd72a76a:0",
+    "query_id": "anni-disoccupazione",
+    "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+    "query_values": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "page": "National_League_Division_Series",
+    "dbpedia_identifier": "http://dbpedia.org/resource/National_League_Division_Series?dbpv=2016-10&nif=table&ref=2_2",
+    "column": 0,
+    "schema": {
+      "0": "Year",
+      "1": "Winner",
+      "2": "Loser",
+      "3": "Notes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 29,
+        "cells": {
+          "0": "2008",
+          "1": "Los Angeles Dodgers",
+          "2": "Chicago Cubs",
+          "3": "Dodgers score 2 in the 1st inning and never look back as they defeat the Cubs 3-1 for the sweep in the series"
+        }
+      },
+      {
+        "row": 31,
+        "cells": {
+          "0": "2009",
+          "1": "Los Angeles Dodgers",
+          "2": "St. Louis Cardinals",
+          "3": "In his first career post season start, Vicente Padilla pitches 7 strong innings as the Dodgers sweep the Cardinals"
+        }
+      },
+      {
+        "row": 33,
+        "cells": {
+          "0": "2010",
+          "1": "Philadelphia Phillies",
+          "2": "Cincinnati Reds",
+          "3": "In his playoff debut, Roy Halladay threw the second no-hitter in MLB post season history"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "1981",
+      "1995",
+      "1996"
+    ]
+  },
+  {
+    "case_id": "pianeti:5a708bd5c868a712fd72bdc5:0",
+    "query_id": "pianeti",
+    "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+    "query_values": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "page": "Axial_tilt",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Axial_tilt?dbpv=2016-10&nif=table&ref=3_2",
+    "column": 0,
+    "schema": {
+      "0": "Body",
+      "1": "NASA, J2000.0 / Axial tilt (degrees)",
+      "2": "NASA, J2000.0 / North Pole / R.A. (degrees)",
+      "3": "NASA, J2000.0 / North Pole / Dec. (degrees)",
+      "4": "NASA, J2000.0 / Rotation (hours)",
+      "5": "IAU, 0 Jan 2010, 0h TT / Axial tilt (degrees)",
+      "6": "IAU, 0 Jan 2010, 0h TT / North Pole / R.A. (degrees)",
+      "7": "IAU, 0 Jan 2010, 0h TT / North Pole / Dec. (degrees)",
+      "8": "IAU, 0 Jan 2010, 0h TT / Rotation (deg/day)"
+    },
+    "matched_row_examples": [
+      {
+        "row": 4,
+        "cells": {
+          "0": "Mercury",
+          "1": "0.03",
+          "2": "281.01",
+          "3": "61.42",
+          "4": "1407.6",
+          "5": "0.01",
+          "6": "281.01",
+          "7": "61.45",
+          "8": "6.14"
+        }
+      },
+      {
+        "row": 5,
+        "cells": {
+          "0": "Venus",
+          "1": "2.64",
+          "2": "272.76",
+          "3": "67.16",
+          "4": "–5832.6",
+          "5": "2.64",
+          "6": "272.76",
+          "7": "67.16",
+          "8": "−1.48"
+        }
+      },
+      {
+        "row": 6,
+        "cells": {
+          "0": "Earth",
+          "1": "23.44",
+          "2": "0.00",
+          "3": "90.00",
+          "4": "23.93",
+          "5": "23.4",
+          "6": "undef.",
+          "7": "90.00",
+          "8": "360.99"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Sun",
+      "Moon",
+      "Pluto"
+    ]
+  },
+  {
+    "case_id": "linguaggi:5a709018c868a712fd7309bd:0",
+    "query_id": "linguaggi",
+    "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+    "query_values": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "Ruby",
+      "Perl",
+      "PHP",
+      "JavaScript"
+    ],
+    "page": "Indentation_(typesetting)",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Indentation_(typesetting)?dbpv=2016-10&nif=table&ref=2_3",
+    "column": 0,
+    "schema": {
+      "0": "Language",
+      "1": "Indent",
+      "2": "Note"
+    },
+    "matched_row_examples": [
+      {
+        "row": 2,
+        "cells": {
+          "0": "C",
+          "1": "varies",
+          "2": "The Linux kernel uses 8 spaces. NASA uses 4 spaces."
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "C++",
+          "1": "varies",
+          "2": "Google uses 2 spaces."
+        }
+      },
+      {
+        "row": 9,
+        "cells": {
+          "0": "Java",
+          "1": "4 spaces",
+          "2": "Oracle says four spaces. Android uses four spaces."
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Bash",
+      "C#",
+      "CSS"
+    ]
+  },
+  {
+    "case_id": "iso-paesi:5a70a0c0c868a712fd74d183:0",
+    "query_id": "iso-paesi",
+    "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+    "query_values": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "JP",
+      "CA",
+      "AU"
+    ],
+    "page": "List_of_tz_database_time_zones",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_tz_database_time_zones?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 0,
+    "schema": {
+      "0": "CC*",
+      "1": "TZ*",
+      "2": "UTC offset",
+      "3": "UTC DST offset",
+      "4": "Notes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 55,
+        "cells": {
+          "0": "US",
+          "1": "America/Adak",
+          "2": "-10:00",
+          "3": "-09:00"
+        }
+      },
+      {
+        "row": 75,
+        "cells": {
+          "0": "CA",
+          "1": "America/Atikokan",
+          "2": "-05:00",
+          "3": "-05:00"
+        }
+      },
+      {
+        "row": 223,
+        "cells": {
+          "0": "AU",
+          "1": "Antarctica/Macquarie",
+          "2": "+11:00",
+          "3": "+11:00"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "CI",
+      "GH",
+      "ET"
+    ]
+  },
+  {
+    "case_id": "anni-disoccupazione:5a708a7cc868a712fd72a768:0",
+    "query_id": "anni-disoccupazione",
+    "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+    "query_values": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "page": "American_League_Division_Series",
+    "dbpedia_identifier": "http://dbpedia.org/resource/American_League_Division_Series?dbpv=2016-10&nif=table&ref=2_2",
+    "column": 0,
+    "schema": {
+      "0": "Year",
+      "1": "Winner",
+      "2": "Loser"
+    },
+    "matched_row_examples": [
+      {
+        "row": 29,
+        "cells": {
+          "0": "2008",
+          "1": "Boston Red Sox†",
+          "2": "Los Angeles Angels of Anaheim"
+        }
+      },
+      {
+        "row": 31,
+        "cells": {
+          "0": "2009",
+          "1": "New York Yankees",
+          "2": "Minnesota Twins"
+        }
+      },
+      {
+        "row": 33,
+        "cells": {
+          "0": "2010",
+          "1": "Texas Rangers",
+          "2": "Tampa Bay Rays"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "1981",
+      "1995",
+      "1996"
+    ]
+  },
+  {
+    "case_id": "citta-usa:5a709b30c868a712fd74484c:0",
+    "query_id": "citta-usa",
+    "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+    "query_values": [
+      "New York",
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Philadelphia"
+    ],
+    "page": "1890_United_States_Census",
+    "dbpedia_identifier": "http://dbpedia.org/resource/1890_United_States_Census?dbpv=2016-10&nif=table&ref=6_2",
+    "column": 0,
+    "schema": {
+      "0": "City",
+      "1": "State",
+      "2": "Region (2016)"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "New York",
+          "1": "New York",
+          "2": "Northeast"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "Chicago",
+          "1": "Illinois",
+          "2": "Midwest"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "Philadelphia",
+          "1": "Pennsylvania",
+          "2": "Northeast"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Brooklyn",
+      "St. Louis",
+      "Baltimore"
+    ]
+  },
+  {
+    "case_id": "aeroporti-iata:5a70aa27c868a712fd75b3a4:0",
+    "query_id": "aeroporti-iata",
+    "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+    "query_values": [
+      "JFK",
+      "LAX",
+      "LHR",
+      "CDG",
+      "FCO",
+      "HND",
+      "SFO",
+      "ORD"
+    ],
+    "page": "List_of_airline_codes",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_airline_codes?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 0,
+    "schema": {
+      "0": "ICAO",
+      "1": "Airline",
+      "2": "Call sign",
+      "3": "Country",
+      "4": "Comments"
+    },
+    "matched_row_examples": [
+      {
+        "row": 931,
+        "cells": {
+          "0": "FCO",
+          "1": "Aerofrisco",
+          "2": "AEROFRISCO",
+          "3": "Mexico"
+        }
+      },
+      {
+        "row": 1080,
+        "cells": {
+          "0": "LHR",
+          "1": "Al Ahram Aviation",
+          "2": "AL AHRAM",
+          "3": "Egypt"
+        }
+      },
+      {
+        "row": 3466,
+        "cells": {
+          "0": "JFK",
+          "1": "Keenair Charter -",
+          "2": "KEENAIR",
+          "3": "United Kingdom"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "EVY",
+      "GNL",
+      "RNX"
+    ]
+  },
+  {
+    "case_id": "linguaggi:5a70acb9c868a712fd75f1e5:0",
+    "query_id": "linguaggi",
+    "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+    "query_values": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "Ruby",
+      "Perl",
+      "PHP",
+      "JavaScript"
+    ],
+    "page": "Comparison_of_programming_languages_(array)",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Comparison_of_programming_languages_(array)?dbpv=2016-10&nif=table&ref=2_2",
+    "column": 0,
+    "schema": {
+      "0": "Programming language",
+      "1": "Default base index",
+      "2": "Bound check",
+      "3": "Multidimensional",
+      "4": "Vectorized operations"
+    },
+    "matched_row_examples": [
+      {
+        "row": 6,
+        "cells": {
+          "0": "C",
+          "1": "0",
+          "2": "unchecked",
+          "3": "yes, also array of array",
+          "4": "no"
+        }
+      },
+      {
+        "row": 8,
+        "cells": {
+          "0": "C++",
+          "1": "0",
+          "2": "unchecked",
+          "3": "yes, also array of array",
+          "4": "no"
+        }
+      },
+      {
+        "row": 24,
+        "cells": {
+          "0": "Java",
+          "1": "0",
+          "2": "checked",
+          "3": "array of array",
+          "4": "?"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Ada",
+      "ALGOL 68",
+      "APL"
+    ]
+  },
+  {
+    "case_id": "anni-disoccupazione:5a708a7cc868a712fd72a76b:0",
+    "query_id": "anni-disoccupazione",
+    "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+    "query_values": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Major_League_Baseball_Rookie_of_the_Year_Award?dbpv=2016-10&nif=table&ref=2.3_2",
+    "column": 0,
+    "schema": {
+      "0": "Year",
+      "1": "Player",
+      "2": "Team",
+      "3": "Position",
+      "4": "Selected statistics"
+    },
+    "matched_row_examples": [
+      {
+        "row": 61,
+        "cells": {
+          "0": "2008",
+          "1": "Longoria, EvanEvan Longoria",
+          "2": "Tampa Bay Rays",
+          "3": "3B",
+          "4": ".272 batting average 27 home runs 85 runs batted in"
+        }
+      },
+      {
+        "row": 62,
+        "cells": {
+          "0": "2009",
+          "1": "Andrew Bailey",
+          "2": "Oakland Athletics",
+          "3": "P",
+          "4": "1.84 earned run average 83 ⁄3 innings pitched 26 saves"
+        }
+      },
+      {
+        "row": 63,
+        "cells": {
+          "0": "2010",
+          "1": "Feliz, NeftalíNeftalí Feliz",
+          "2": "Texas Rangers",
+          "3": "P",
+          "4": "2.73 earned run average 69 ⁄3 innings pitched 40 saves"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "1949",
+      "1950",
+      "1951"
+    ]
+  },
+  {
+    "case_id": "aeroporti-iata:5a708b71c868a712fd72b700:1",
+    "query_id": "aeroporti-iata",
+    "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+    "query_values": [
+      "JFK",
+      "LAX",
+      "LHR",
+      "CDG",
+      "FCO",
+      "HND",
+      "SFO",
+      "ORD"
+    ],
+    "page": "Academy_Award_for_Best_Adapted_Screenplay",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Academy_Award_for_Best_Adapted_Screenplay?dbpv=2016-10&nif=table&ref=3.8_2",
+    "column": 1,
+    "schema": {
+      "0": "Year",
+      "1": "Film",
+      "2": "Screenwriter(s)",
+      "3": "Adapted from"
+    },
+    "matched_row_examples": [
+      {
+        "row": 9,
+        "cells": {
+          "0": "1991 (64th)",
+          "1": "JFK",
+          "2": "Oliver Stone Zachary Sklar",
+          "3": "The book Crossfire: The Plot That Killed Kennedy by Jim Marrs the book On the Trail of the Assassins by Jim Garrison"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Dances with Wolves",
+      "Awakenings",
+      "Goodfellas"
+    ]
+  },
+  {
+    "case_id": "linguaggi:5a70d272c868a712fd792d6e:2",
+    "query_id": "linguaggi",
+    "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+    "query_values": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "Ruby",
+      "Perl",
+      "PHP",
+      "JavaScript"
+    ],
+    "page": "Comparison_of_HTML_parsers",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Comparison_of_HTML_parsers?dbpv=2016-10&nif=table&ref=0_1",
+    "column": 2,
+    "schema": {
+      "0": "Parser",
+      "1": "License",
+      "2": "Implementation language(s)"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "html.parser",
+          "1": "Python S. F. L.",
+          "2": "Python"
+        }
+      },
+      {
+        "row": 4,
+        "cells": {
+          "0": "Gumbo",
+          "1": "Apache License 2.0",
+          "2": "C"
+        }
+      },
+      {
+        "row": 7,
+        "cells": {
+          "0": "HTML::Parser",
+          "1": "Perl license",
+          "2": "Perl"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "C#",
+      "Rust",
+      "Python (and PHP, six years ago)"
+    ]
+  },
+  {
+    "case_id": "aeroporti-iata:5a708ab5c868a712fd72ab43:0",
+    "query_id": "aeroporti-iata",
+    "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+    "query_values": [
+      "JFK",
+      "LAX",
+      "LHR",
+      "CDG",
+      "FCO",
+      "HND",
+      "SFO",
+      "ORD"
+    ],
+    "page": "Jack_Lemmon",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Jack_Lemmon?dbpv=2016-10&nif=table&ref=6.1_2",
+    "column": 0,
+    "schema": {
+      "0": "Title",
+      "1": "Role",
+      "2": "Director",
+      "3": "Notes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 51,
+        "cells": {
+          "0": "JFK",
+          "1": "Jack Martin",
+          "2": "Oliver Stone"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "The Lady Takes a Sailor",
+      "It Should Happen to You",
+      "Phffft!"
+    ]
+  },
+  {
+    "case_id": "citta-usa:5a709105c868a712fd731f7c:1",
+    "query_id": "citta-usa",
+    "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+    "query_values": [
+      "New York",
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Philadelphia"
+    ],
+    "page": "League_of_Resident_Theatres",
+    "dbpedia_identifier": "http://dbpedia.org/resource/League_of_Resident_Theatres?dbpv=2016-10&nif=table&ref=4_2",
+    "column": 1,
+    "schema": {
+      "0": "Theatre Name",
+      "1": "City",
+      "2": "State"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "ACT Theatre",
+          "1": "Seattle",
+          "2": "WA"
+        }
+      },
+      {
+        "row": 6,
+        "cells": {
+          "0": "American Conservatory Theater",
+          "1": "San Francisco",
+          "2": "CA"
+        }
+      },
+      {
+        "row": 8,
+        "cells": {
+          "0": "Arden Theatre Company (Philadelphia)",
+          "1": "Philadelphia",
+          "2": "PA"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Louisville",
+      "Montgomery",
+      "Houston"
+    ]
+  },
+  {
+    "case_id": "pianeti:5a709008c868a712fd73084a:0",
+    "query_id": "pianeti",
+    "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+    "query_values": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "page": "List_of_Solar_System_objects_by_size",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_Solar_System_objects_by_size?dbpv=2016-10&nif=table&ref=2.1_2",
+    "column": 0,
+    "schema": {
+      "0": "Body",
+      "1": "Radius / (km)",
+      "2": "Radius / (R⊕)",
+      "3": "Volume / (10 km)",
+      "4": "Mass / (10 kg)",
+      "5": "Mass / (M⊕)",
+      "6": "Gravity / (m/s)",
+      "7": "Gravity / (⊕)",
+      "8": "Type",
+      "9": "Shape"
+    },
+    "matched_row_examples": [
+      {
+        "row": 3,
+        "cells": {
+          "0": "Jupiter",
+          "1": "7004699110000000000♠69911±6",
+          "2": "10.97",
+          "3": "1,431,280",
+          "4": "1,898,600",
+          "5": "317.83",
+          "6": "24.79",
+          "7": "2.528",
+          "8": "planet (gas giant); has rings",
+          "9": "round (HE)"
+        }
+      },
+      {
+        "row": 4,
+        "cells": {
+          "0": "Saturn",
+          "1": "7004582320000000000♠58232±6 (w/o rings)",
+          "2": "9.140",
+          "3": "827,130",
+          "4": "568,460",
+          "5": "95.162",
+          "6": "10.445",
+          "7": "1.065",
+          "8": "planet (gas giant); has rings",
+          "9": "round (HE)"
+        }
+      },
+      {
+        "row": 5,
+        "cells": {
+          "0": "Uranus",
+          "1": "7004253620000000000♠25362±7",
+          "2": "3.981",
+          "3": "68,340",
+          "4": "86,832",
+          "5": "14.536",
+          "6": "8.87",
+          "7": "0.90",
+          "8": "planet (ice giant); has rings",
+          "9": "round (HE)"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Sun",
+      "Ganymede Jupiter III",
+      "Titan Saturn VI"
+    ]
+  },
+  {
+    "case_id": "pianeti:5a708e75c868a712fd72eb38:0",
+    "query_id": "pianeti",
+    "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+    "query_values": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "page": "Astronomical_symbols",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Astronomical_symbols?dbpv=2016-10&nif=table&ref=2_2",
+    "column": 0,
+    "schema": {
+      "0": "Name",
+      "1": "Unicode display",
+      "2": "Represents"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "Mercury",
+          "1": "☿",
+          "2": "Mercury's winged helmet and caduceus, or the caduceus alone"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "Venus",
+          "1": "♀",
+          "2": "Venus' hand mirror"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "Earth",
+          "1": "♁",
+          "2": "a globus cruciger, or an inverted symbol for Venus more popular in non-geocentric contexts"
+        }
+      }
+    ],
+    "other_values_in_column": []
+  },
+  {
+    "case_id": "pianeti:5a708adac868a712fd72ad9e:0",
+    "query_id": "pianeti",
+    "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+    "query_values": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "page": "Planet",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Planet?dbpv=2016-10&nif=table&ref=4.1_2",
+    "column": 0,
+    "schema": {
+      "0": "Name",
+      "1": "Mass",
+      "2": "Semi-major axis (AU)",
+      "3": "Orbital period (years)",
+      "4": "Inclination to Sun's equator (°)",
+      "5": "Orbital eccentricity",
+      "6": "Rotation period (days)",
+      "7": "Confirmed moons",
+      "8": "Axial tilt",
+      "9": "Rings",
+      "10": "Atmosphere"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "Mercury",
+          "1": "0.06",
+          "2": "0.39",
+          "3": "0.24",
+          "4": "3.38",
+          "5": "0.206",
+          "6": "58.64",
+          "7": "0",
+          "8": "0.04°",
+          "9": "no",
+          "10": "minimal"
+        }
+      },
+      {
+        "row": 2,
+        "cells": {
+          "0": "Venus",
+          "1": "0.82",
+          "2": "0.72",
+          "3": "0.62",
+          "4": "3.86",
+          "5": "0.007",
+          "6": "−243.02",
+          "7": "0",
+          "8": "177.36°",
+          "9": "no",
+          "10": "CO2, N2"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "Earth",
+          "1": "1.00",
+          "2": "1.00",
+          "3": "1.00",
+          "4": "7.25",
+          "5": "0.017",
+          "6": "1.00",
+          "7": "1",
+          "8": "23.44°",
+          "9": "no",
+          "10": "N2, O2, Ar"
+        }
+      }
+    ],
+    "other_values_in_column": []
+  },
+  {
+    "case_id": "linguaggi:5a7096bec868a712fd73d6c9:1",
+    "query_id": "linguaggi",
+    "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+    "query_values": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "Ruby",
+      "Perl",
+      "PHP",
+      "JavaScript"
+    ],
+    "page": "Comparison_of_web_template_engines",
+    "dbpedia_identifier": "http://dbpedia.org/resource/Comparison_of_web_template_engines?dbpv=2016-10&nif=table&ref=0_1",
+    "column": 1,
+    "schema": {
+      "0": "Engine (implementation)",
+      "1": "Languages",
+      "2": "License",
+      "3": "Evaluation (language)",
+      "4": "Errors and exceptions"
+    },
+    "matched_row_examples": [
+      {
+        "row": 1,
+        "cells": {
+          "0": "Amber",
+          "1": "C++",
+          "2": "GPL v 3.0",
+          "3": "Yes",
+          "4": "Yes (C++)"
+        }
+      },
+      {
+        "row": 3,
+        "cells": {
+          "0": "action4JAVA",
+          "1": "Java",
+          "2": "Apache License",
+          "3": "No",
+          "4": "Yes"
+        }
+      },
+      {
+        "row": 6,
+        "cells": {
+          "0": "AutoGen",
+          "1": "C",
+          "2": "GPL license",
+          "3": "Yes",
+          "4": "Yes"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Java, C#",
+      "C#, VB.NET",
+      "C#"
+    ]
+  },
+  {
+    "case_id": "linguaggi:5a709363c868a712fd735793:0",
+    "query_id": "linguaggi",
+    "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+    "query_values": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "Ruby",
+      "Perl",
+      "PHP",
+      "JavaScript"
+    ],
+    "page": "First-class_function",
+    "dbpedia_identifier": "http://dbpedia.org/resource/First-class_function?dbpv=2016-10&nif=table&ref=3_2",
+    "column": 0,
+    "schema": {
+      "0": "Language",
+      "1": "Higher-order functions / Results",
+      "2": "Higher-order functions / Named",
+      "3": "Nested functions / Anonymous",
+      "4": "Nested functions / Closures",
+      "5": "Non-local variables / Partial application",
+      "6": "Non-local variables",
+      "7": "Notes"
+    },
+    "matched_row_examples": [
+      {
+        "row": 8,
+        "cells": {
+          "0": "C",
+          "1": "Yes",
+          "2": "Yes",
+          "3": "No",
+          "4": "No",
+          "5": "No",
+          "6": "No",
+          "7": "Has function pointers."
+        }
+      },
+      {
+        "row": 9,
+        "cells": {
+          "0": "C++",
+          "1": "Yes",
+          "2": "Yes",
+          "3": "Using anonymous",
+          "4": "C++11",
+          "5": "C++11",
+          "6": "C++11",
+          "7": "Has function pointers, function objects. (Also, see below.) Explicit partial application possible with std::bind."
+        }
+      },
+      {
+        "row": 12,
+        "cells": {
+          "0": "Java",
+          "1": "Partial",
+          "2": "Partial",
+          "3": "Using anonymous",
+          "4": "Java 8",
+          "5": "Java 8",
+          "6": "No",
+          "7": "Has anonymous inner classes."
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "ALGOL 60",
+      "ALGOL 68",
+      "Pascal"
+    ]
+  },
+  {
+    "case_id": "iso-paesi:5a709006c868a712fd730825:1",
+    "query_id": "iso-paesi",
+    "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+    "query_values": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "JP",
+      "CA",
+      "AU"
+    ],
+    "page": "List_of_postal_codes",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_postal_codes?dbpv=2016-10&nif=table&ref=1_2",
+    "column": 1,
+    "schema": {
+      "0": "Country",
+      "1": "ISO",
+      "2": "Note"
+    },
+    "matched_row_examples": [
+      {
+        "row": 13,
+        "cells": {
+          "0": "Australia",
+          "1": "AU",
+          "2": "In general, the first digit identifies the state or territory."
+        }
+      },
+      {
+        "row": 40,
+        "cells": {
+          "0": "Canada",
+          "1": "CA",
+          "2": "The system was gradually introduced starting in April 1971 in Ottawa. The letters D, F, I, O, Q, and U are not used to avoid confusion…"
+        }
+      },
+      {
+        "row": 77,
+        "cells": {
+          "0": "France",
+          "1": "FR",
+          "2": "The first two digits give the département number, while in Paris, Lyon and Marseille, the last two digits of the postal code indicates…"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "AF",
+      "AX",
+      "AL"
+    ]
+  },
+  {
+    "case_id": "citta-usa:5a708d01c868a712fd72ce6e:3",
+    "query_id": "citta-usa",
+    "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+    "query_values": [
+      "New York",
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Philadelphia"
+    ],
+    "page": "List_of_museum_ships",
+    "dbpedia_identifier": "http://dbpedia.org/resource/List_of_museum_ships?dbpv=2016-10&nif=table&ref=0_1",
+    "column": 3,
+    "schema": {
+      "0": "Ship",
+      "1": "Country",
+      "2": "Region",
+      "3": "City",
+      "4": "From",
+      "5": "Class",
+      "6": "Type",
+      "7": "Remarks"
+    },
+    "matched_row_examples": [
+      {
+        "row": 14,
+        "cells": {
+          "0": "Alma",
+          "1": "United States",
+          "2": "California",
+          "3": "San Francisco",
+          "4": "United States 23x15px",
+          "5": "Scow",
+          "6": "Schooner",
+          "7": "San Francisco Maritime National Historical Park"
+        }
+      },
+      {
+        "row": 19,
+        "cells": {
+          "0": "Ambrose",
+          "1": "United States",
+          "2": "New York",
+          "3": "New York",
+          "4": "United States 23x15px",
+          "5": "US Coast Guard",
+          "6": "Lightvessel",
+          "7": "South Street Seaport"
+        }
+      },
+      {
+        "row": 27,
+        "cells": {
+          "0": "Arthur Foss",
+          "1": "United States",
+          "2": "Washington",
+          "3": "Seattle",
+          "4": "United States 23x15px",
+          "5": "Wooden-hulled",
+          "6": "Tugboat"
+        }
+      }
+    ],
+    "other_values_in_column": [
+      "Den Helder",
+      "Callao harbour",
+      "Manistee"
+    ]
+  }
+]

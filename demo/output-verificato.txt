@@ -1,0 +1,37 @@
+
+1. Tabelle sintetiche: risultato atteso 3, 2, 2.
+Tabelle lette: 4 | Colonne indicizzate: 7 | Durata build: 0.246 s
+Coordinate scartate: 0 | Coordinate duplicate: 0 | Valori troppo lunghi: 0
+Valori distinti query: 4 | Posting visitate: 7 | Colonne candidate: 3
+ 1. overlap=3 colonna=t01-cities[0] pagina="Città e Paesi" intestazione="City" valori=["Milano","New York","Roma"]
+ 2. overlap=2 colonna=t02-airports[0] pagina="Aeroporti" intestazione="City" valori=["New York","Roma"]
+ 3. overlap=2 colonna=t03-places[0] pagina="Località e codici" intestazione="Locality" valori=["Milano","Roma"]
+Top-3 identico al brute force (3 risultati su 7 colonne).
+
+2. Estratto Mentor: 15 tabelle selezionate per la demo.
+Tabelle lette: 15 | Colonne indicizzate: 63 | Durata build: 0.319 s
+Coordinate scartate: 0 | Coordinate duplicate: 0 | Valori troppo lunghi: 0
+
+Query sulla disoccupazione USA: controlliamo le pagine del top-5.
+Valori distinti query: 8 | Posting visitate: 40 | Colonne candidate: 5
+ 1. overlap=8 colonna=5a708a7bc868a712fd72a766[0] pagina="National_League_Championship_Series" intestazione="Year" valori=["2008","2009","2010","2011","2012"]
+ 2. overlap=8 colonna=5a708a7bc868a712fd72a767[0] pagina="American_League_Championship_Series" intestazione="Year" valori=["2008","2009","2010","2011","2012"]
+ 3. overlap=8 colonna=5a708a7cc868a712fd72a768[0] pagina="American_League_Division_Series" intestazione="Year" valori=["2008","2009","2010","2011","2012"]
+ 4. overlap=8 colonna=5a708a7cc868a712fd72a76a[0] pagina="National_League_Division_Series" intestazione="Year" valori=["2008","2009","2010","2011","2012"]
+ 5. overlap=8 colonna=5a708a7cc868a712fd72a76b[0] pagina="Major_League_Baseball_Rookie_of_the_Year_Award" intestazione="Year" valori=["2008","2009","2010","2011","2012"]
+
+3. Query per musei navali: citta in formato Comune, Stato.
+Valori distinti query: 5 | Posting visitate: 28 | Colonne candidate: 6
+ 1. overlap=5 colonna=5a70aba0c868a712fd75d598[0] pagina="November_Project" intestazione="City" valori=["Boston, MA","Chicago, IL","Los Angeles, CA","New York, NY","San Francisco, CA"]
+ 2. overlap=5 colonna=5a70af9ec868a712fd763ae5[1] pagina="List_of_The_Amazing_Race_(U.S._TV_series)_contestants" intestazione="Hometown" valori=["Boston, MA","Chicago, IL","Los Angeles, CA","New York, NY","San Francisco, CA"]
+ 3. overlap=5 colonna=5a70b3c4c868a712fd769c00[0] pagina="Megabus_(North_America)" intestazione="Terminal A" valori=["Boston, MA","Chicago, IL","Los Angeles, CA","New York, NY","San Francisco, CA"]
+ 4. overlap=5 colonna=5a70baf6c868a712fd771fe7[3] pagina="The_Best_Thing_I_Ever_Ate" intestazione="Location" valori=["Boston, MA","Chicago, IL","Los Angeles, CA","New York, NY","San Francisco, CA"]
+ 5. overlap=5 colonna=5a70c28ac868a712fd77c75b[2] pagina="List_of_RuPaul's_Drag_Race_contestants" intestazione="Hometown" valori=["Boston, MA","Chicago, IL","Los Angeles, CA","New York, NY","San Francisco, CA"]
+
+Stesse citta, con i nomi equivalenti esplicitati.
+Valori distinti query: 5 | Posting visitate: 27 | Colonne candidate: 7
+ 1. overlap=5 colonna=5a708af2c868a712fd72af30[0] pagina="Semi-Automatic_Ground_Environment" intestazione="Sector" valori=["Boston","Chicago","Los Angeles","New York","San Francisco"]
+ 2. overlap=5 colonna=5a708d01c868a712fd72ce6e[3] pagina="List_of_museum_ships" intestazione="City" valori=["Boston","Chicago","Los Angeles","New York","San Francisco"]
+ 3. overlap=5 colonna=5a709105c868a712fd731f7c[1] pagina="League_of_Resident_Theatres" intestazione="City" valori=["Boston","Chicago","Los Angeles","New York","San Francisco"]
+ 4. overlap=5 colonna=5a70948ac868a712fd73797a[1] pagina="List_of_indie_game_developers" intestazione="City" valori=["Boston","Chicago","Los Angeles","New York","San Francisco"]
+ 5. overlap=5 colonna=5a709701c868a712fd73ddc3[0] pagina="Scandinavian_Airlines_destinations" intestazione="City" valori=["Boston","Chicago","Los Angeles","New York","San Francisco"]

@@ -1,0 +1,142 @@
+[
+  {
+    "table_id": "5a708a7bc868a712fd72a766",
+    "column": 0,
+    "header": "Year",
+    "selection_role": "accidental_overlap",
+    "rationale": "Baseball seasons use the same year keys as the unemployment query and provide series winners."
+  },
+  {
+    "table_id": "5a708a7bc868a712fd72a766",
+    "column": 1,
+    "header": "Winner",
+    "selection_role": "meaningful_join",
+    "rationale": "A winning team identifies a championship series season and opponent."
+  },
+  {
+    "table_id": "5a708a7bc868a712fd72a767",
+    "column": 0,
+    "header": "Year",
+    "selection_role": "accidental_overlap",
+    "rationale": "American League baseball seasons share years with the unemployment workload."
+  },
+  {
+    "table_id": "5a708a7cc868a712fd72a768",
+    "column": 2,
+    "header": "Loser",
+    "selection_role": "meaningful_join",
+    "rationale": "MLB team names lead to Division Series years and opponents."
+  },
+  {
+    "table_id": "5a708a7cc868a712fd72a76a",
+    "column": 3,
+    "header": "Notes",
+    "selection_role": "unrelated",
+    "rationale": "Free-text series notes provide a control for key-based joins."
+  },
+  {
+    "table_id": "5a708a7cc868a712fd72a76b",
+    "column": 3,
+    "header": "Position",
+    "selection_role": "unrelated",
+    "rationale": "Baseball fielding positions are outside the subset enrichment goals."
+  },
+  {
+    "table_id": "5a708af2c868a712fd72af30",
+    "column": 0,
+    "header": "Sector",
+    "selection_role": "accidental_overlap",
+    "rationale": "Military sectors use city names but identify defense regions."
+  },
+  {
+    "table_id": "5a708af2c868a712fd72af30",
+    "column": 2,
+    "header": "Blockhouse use",
+    "selection_role": "unrelated",
+    "rationale": "Facility-use descriptions are a free-text control."
+  },
+  {
+    "table_id": "5a708d01c868a712fd72ce6e",
+    "column": 0,
+    "header": "Ship",
+    "selection_role": "unrelated",
+    "rationale": "Individual vessel names differ in granularity from vessel types."
+  },
+  {
+    "table_id": "5a708d01c868a712fd72ce6e",
+    "column": 1,
+    "header": "Country",
+    "selection_role": "format_mismatch",
+    "rationale": "Country names rather than alpha-2 codes identify country groups, without guaranteeing the requested attributes."
+  },
+  {
+    "table_id": "5a708d01c868a712fd72ce6e",
+    "column": 3,
+    "header": "City",
+    "selection_role": "format_mismatch",
+    "rationale": "Plain city names can link to museums for a city-and-state query."
+  },
+  {
+    "table_id": "5a708d01c868a712fd72ce6e",
+    "column": 6,
+    "header": "Type",
+    "selection_role": "meaningful_join",
+    "rationale": "Vessel types can lead to ship names and museum locations."
+  },
+  {
+    "table_id": "5a709105c868a712fd731f7c",
+    "column": 0,
+    "header": "Theatre Name",
+    "selection_role": "meaningful_join",
+    "rationale": "Theatre names lead to city and state."
+  },
+  {
+    "table_id": "5a709105c868a712fd731f7c",
+    "column": 1,
+    "header": "City",
+    "selection_role": "meaningful_join",
+    "rationale": "A theatre city can be projected to its US state."
+  },
+  {
+    "table_id": "5a709105c868a712fd731f7c",
+    "column": 2,
+    "header": "State",
+    "selection_role": "accidental_overlap",
+    "rationale": "US postal abbreviations can collide with ISO country codes."
+  },
+  {
+    "table_id": "5a70948ac868a712fd73797a",
+    "column": 1,
+    "header": "City",
+    "selection_role": "meaningful_join",
+    "rationale": "Developer cities can be associated with state or region where available."
+  },
+  {
+    "table_id": "5a709701c868a712fd73ddc3",
+    "column": 0,
+    "header": "City",
+    "selection_role": "accidental_overlap",
+    "rationale": "Cities may match exactly while the table supplies airport context."
+  },
+  {
+    "table_id": "5a70aba0c868a712fd75d598",
+    "column": 0,
+    "header": "City",
+    "selection_role": "format_mismatch",
+    "rationale": "Workout locations use a combined city and province or state field."
+  },
+  {
+    "table_id": "5a70b3c4c868a712fd769c00",
+    "column": 0,
+    "header": "Terminal A",
+    "selection_role": "format_mismatch",
+    "rationale": "Bus terminals combine city and state in one field."
+  },
+  {
+    "table_id": "5a70baf6c868a712fd771fe7",
+    "column": 0,
+    "header": "Item",
+    "selection_role": "unrelated",
+    "rationale": "Dish names are unrelated to the subset enrichment goals."
+  }
+]

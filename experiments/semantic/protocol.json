@@ -1,0 +1,66 @@
+{
+  "k": 5,
+  "query_origin": "Valori e obiettivi formulati a mano prima del recupero, senza usare una colonna Mentor come query.",
+  "judgment_unit": "Coppia tra la query e la colonna restituita, con la tabella candidata come contesto.",
+  "criteria": {
+    "utile": "Il valore identifica l'entità prevista alla granularità adatta e la tabella può fornire almeno un attributo richiesto per una corrispondenza verificabile.",
+    "non_utile": "Il significato della colonna, la granularità o gli attributi della tabella non soddisfano l'obiettivo della query, anche in presenza di valori uguali.",
+    "incerto": "Il contesto disponibile non consente di stabilire il ruolo della colonna, la granularità o l'utilità rispetto all'obiettivo."
+  },
+  "queries": [
+    {
+      "id": "iso-paesi",
+      "goal": "Arricchire codici paese ISO 3166-1 alpha-2 con nome ufficiale o corrente, continente, valuta o un altro attributo geografico del paese. I codici devono essere chiavi di paese.",
+      "values": ["US", "GB", "DE", "FR", "IT", "JP", "CA", "AU"]
+    },
+    {
+      "id": "citta-usa",
+      "goal": "Aggiungere stato USA, coordinate, popolazione o superficie a un elenco di città degli Stati Uniti. Serve un dato geografico della città, anche recuperabile a livello di municipio.",
+      "values": ["New York", "Boston", "Chicago", "Los Angeles", "San Francisco", "Seattle", "Philadelphia"]
+    },
+    {
+      "id": "aeroporti-iata",
+      "goal": "Aggiungere nome dell'aeroporto, città servita, paese, coordinate o caratteristiche aeroportuali a un elenco di codici IATA di tre lettere.",
+      "values": ["JFK", "LAX", "LHR", "CDG", "FCO", "HND", "SFO", "ORD"]
+    },
+    {
+      "id": "elementi",
+      "goal": "Aggiungere nome, numero atomico, massa atomica o proprietà chimiche a simboli di elementi chimici.",
+      "values": ["H", "He", "Li", "C", "N", "O", "Na", "Cl", "Fe", "Au"]
+    },
+    {
+      "id": "pianeti",
+      "goal": "Aggiungere proprietà fisiche oppure orbitali dei pianeti del Sistema solare, ad esempio massa, raggio, periodo orbitale o numero di satelliti.",
+      "values": ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"]
+    },
+    {
+      "id": "linguaggi",
+      "goal": "Arricchire nomi di linguaggi di programmazione con proprietà del linguaggio, ad esempio paradigma, tipizzazione, anno di introduzione o implementazione.",
+      "values": ["Python", "Java", "C", "C++", "Ruby", "Perl", "PHP", "JavaScript"]
+    },
+    {
+      "id": "anni-disoccupazione",
+      "goal": "Collegare anni civili al tasso annuo nazionale di disoccupazione degli Stati Uniti. Tabelle di altri paesi, altri indicatori o altre granularità temporali non soddisfano l'obiettivo.",
+      "values": ["2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015"]
+    },
+    {
+      "id": "sigle-stati-usa",
+      "goal": "Aggiungere nome, capitale, popolazione o superficie di stati statunitensi a un elenco delle loro sigle postali.",
+      "values": ["CA", "NY", "TX", "FL", "IL", "PA", "OH", "WA"]
+    }
+  ],
+  "format_diagnostic": {
+    "id": "citta-comune-stato",
+    "goal": "Collegare città espresse come Comune, Stato alle città di una tabella Mentor che permette di trovare musei navali.",
+    "page": "List_of_museum_ships",
+    "table_id": "5a708d01c868a712fd72ce6e",
+    "column": 3,
+    "pairs": [
+      ["Boston, MA", "Boston"],
+      ["Chicago, IL", "Chicago"],
+      ["Los Angeles, CA", "Los Angeles"],
+      ["New York, NY", "New York"],
+      ["San Francisco, CA", "San Francisco"]
+    ]
+  }
+}

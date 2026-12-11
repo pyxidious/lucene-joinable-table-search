@@ -1,0 +1,670 @@
+{
+  "protocol_sha256": "31348fbda8f3ffd0eeb384e51a9ca92b36dac048278162fc6c2d6b574b856e74",
+  "k": 5,
+  "hits": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708d36c868a712fd72d1f9",
+      "column": 0,
+      "page": "ISO_3166-2",
+      "engine_header": "Entry (click to view codes)",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "iso-paesi:5a708d36c868a712fd72d1f9:0",
+      "query_id": "iso-paesi"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708d39c868a712fd72d227",
+      "column": 1,
+      "page": "ISO_3166-1",
+      "engine_header": "Alpha-2 code",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "iso-paesi:5a708d39c868a712fd72d227:1",
+      "query_id": "iso-paesi"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a709006c868a712fd730825",
+      "column": 1,
+      "page": "List_of_postal_codes",
+      "engine_header": "ISO",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "iso-paesi:5a709006c868a712fd730825:1",
+      "query_id": "iso-paesi"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70a0c0c868a712fd74d183",
+      "column": 0,
+      "page": "List_of_tz_database_time_zones",
+      "engine_header": "CC*",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "iso-paesi:5a70a0c0c868a712fd74d183:0",
+      "query_id": "iso-paesi"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70a54cc868a712fd754b3a",
+      "column": 0,
+      "page": "Countries_in_the_International_Organization_for_Standardization",
+      "engine_header": "Country A2 code",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "iso-paesi:5a70a54cc868a712fd754b3a:0",
+      "query_id": "iso-paesi"
+    },
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "citta-usa:5a708d01c868a712fd72ce6e:3",
+      "query_id": "citta-usa"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 1,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "citta-usa:5a709105c868a712fd731f7c:1",
+      "query_id": "citta-usa"
+    },
+    {
+      "rank": 3,
+      "overlap": 7,
+      "table_id": "5a7098ddc868a712fd7407e1",
+      "column": 2,
+      "page": "List_of_AZA_member_zoos_and_aquaria",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "citta-usa:5a7098ddc868a712fd7407e1:2",
+      "query_id": "citta-usa"
+    },
+    {
+      "rank": 4,
+      "overlap": 7,
+      "table_id": "5a709af7c868a712fd7442e1",
+      "column": 0,
+      "page": "1990_United_States_Census",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "citta-usa:5a709af7c868a712fd7442e1:0",
+      "query_id": "citta-usa"
+    },
+    {
+      "rank": 5,
+      "overlap": 7,
+      "table_id": "5a709b30c868a712fd74484c",
+      "column": 0,
+      "page": "1890_United_States_Census",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "citta-usa:5a709b30c868a712fd74484c:0",
+      "query_id": "citta-usa"
+    },
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a70aa27c868a712fd75b3a4",
+      "column": 0,
+      "page": "List_of_airline_codes",
+      "engine_header": "ICAO",
+      "witnesses": [
+        "CDG",
+        "FCO",
+        "JFK",
+        "LAX",
+        "LHR"
+      ],
+      "case_id": "aeroporti-iata:5a70aa27c868a712fd75b3a4:0",
+      "query_id": "aeroporti-iata"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a708ab5c868a712fd72ab43",
+      "column": 0,
+      "page": "Jack_Lemmon",
+      "engine_header": "Title",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "aeroporti-iata:5a708ab5c868a712fd72ab43:0",
+      "query_id": "aeroporti-iata"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a708b71c868a712fd72b6ea",
+      "column": 1,
+      "page": "Academy_Award_for_Best_Cinematography",
+      "engine_header": "Film",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "aeroporti-iata:5a708b71c868a712fd72b6ea:1",
+      "query_id": "aeroporti-iata"
+    },
+    {
+      "rank": 4,
+      "overlap": 1,
+      "table_id": "5a708b71c868a712fd72b700",
+      "column": 1,
+      "page": "Academy_Award_for_Best_Adapted_Screenplay",
+      "engine_header": "Film",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "aeroporti-iata:5a708b71c868a712fd72b700:1",
+      "query_id": "aeroporti-iata"
+    },
+    {
+      "rank": 5,
+      "overlap": 1,
+      "table_id": "5a708b75c868a712fd72b74c",
+      "column": 0,
+      "page": "Walter_Matthau",
+      "engine_header": "Film",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "aeroporti-iata:5a708b75c868a712fd72b74c:0",
+      "query_id": "aeroporti-iata"
+    },
+    {
+      "rank": 1,
+      "overlap": 10,
+      "table_id": "5a708a87c868a712fd72a821",
+      "column": 2,
+      "page": "Chemical_element",
+      "engine_header": "Symbol",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "elementi:5a708a87c868a712fd72a821:2",
+      "query_id": "elementi"
+    },
+    {
+      "rank": 2,
+      "overlap": 10,
+      "table_id": "5a709732c868a712fd73e212",
+      "column": 1,
+      "page": "List_of_chemical_elements",
+      "engine_header": "Sym",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "elementi:5a709732c868a712fd73e212:1",
+      "query_id": "elementi"
+    },
+    {
+      "rank": 3,
+      "overlap": 10,
+      "table_id": "5a70a4bfc868a712fd753e57",
+      "column": 0,
+      "page": "Electron_affinity_(data_page)",
+      "engine_header": "Element",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "elementi:5a70a4bfc868a712fd753e57:0",
+      "query_id": "elementi"
+    },
+    {
+      "rank": 4,
+      "overlap": 10,
+      "table_id": "5a70c8aec868a712fd78493d",
+      "column": 2,
+      "page": "List_of_world_production",
+      "engine_header": "Symbol",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "elementi:5a70c8aec868a712fd78493d:2",
+      "query_id": "elementi"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a708b3cc868a712fd72b406",
+      "column": 2,
+      "page": "Standard_enthalpy_of_formation",
+      "engine_header": "Chemical formula",
+      "witnesses": [
+        "C",
+        "Cl",
+        "Fe",
+        "H",
+        "O"
+      ],
+      "case_id": "elementi:5a708b3cc868a712fd72b406:2",
+      "query_id": "elementi"
+    },
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708adac868a712fd72ad9e",
+      "column": 0,
+      "page": "Planet",
+      "engine_header": "Name",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "pianeti:5a708adac868a712fd72ad9e:0",
+      "query_id": "pianeti"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708af2c868a712fd72af28",
+      "column": 0,
+      "page": "Sunlight",
+      "engine_header": "Planet or dwarf planet",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "pianeti:5a708af2c868a712fd72af28:0",
+      "query_id": "pianeti"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708bd5c868a712fd72bdc5",
+      "column": 0,
+      "page": "Axial_tilt",
+      "engine_header": "Body",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "pianeti:5a708bd5c868a712fd72bdc5:0",
+      "query_id": "pianeti"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708e75c868a712fd72eb38",
+      "column": 0,
+      "page": "Astronomical_symbols",
+      "engine_header": "Name",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "pianeti:5a708e75c868a712fd72eb38:0",
+      "query_id": "pianeti"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a709008c868a712fd73084a",
+      "column": 0,
+      "page": "List_of_Solar_System_objects_by_size",
+      "engine_header": "Body",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "pianeti:5a709008c868a712fd73084a:0",
+      "query_id": "pianeti"
+    },
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a709018c868a712fd7309bd",
+      "column": 0,
+      "page": "Indentation_(typesetting)",
+      "engine_header": "Language",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "linguaggi:5a709018c868a712fd7309bd:0",
+      "query_id": "linguaggi"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a709363c868a712fd735793",
+      "column": 0,
+      "page": "First-class_function",
+      "engine_header": "Language",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "linguaggi:5a709363c868a712fd735793:0",
+      "query_id": "linguaggi"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a7096bec868a712fd73d6c9",
+      "column": 1,
+      "page": "Comparison_of_web_template_engines",
+      "engine_header": "Languages",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "linguaggi:5a7096bec868a712fd73d6c9:1",
+      "query_id": "linguaggi"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70acb9c868a712fd75f1e5",
+      "column": 0,
+      "page": "Comparison_of_programming_languages_(array)",
+      "engine_header": "Programming language",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "linguaggi:5a70acb9c868a712fd75f1e5:0",
+      "query_id": "linguaggi"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70d272c868a712fd792d6e",
+      "column": 2,
+      "page": "Comparison_of_HTML_parsers",
+      "engine_header": "Implementation language(s)",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "linguaggi:5a70d272c868a712fd792d6e:2",
+      "query_id": "linguaggi"
+    },
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "anni-disoccupazione:5a708a7bc868a712fd72a766:0",
+      "query_id": "anni-disoccupazione"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "anni-disoccupazione:5a708a7bc868a712fd72a767:0",
+      "query_id": "anni-disoccupazione"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "anni-disoccupazione:5a708a7cc868a712fd72a768:0",
+      "query_id": "anni-disoccupazione"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "anni-disoccupazione:5a708a7cc868a712fd72a76a:0",
+      "query_id": "anni-disoccupazione"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "anni-disoccupazione:5a708a7cc868a712fd72a76b:0",
+      "query_id": "anni-disoccupazione"
+    },
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708de4c868a712fd72dfb0",
+      "column": 0,
+      "page": "NEXRAD",
+      "engine_header": "State (Abbreviation)",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "sigle-stati-usa:5a708de4c868a712fd72dfb0:0",
+      "query_id": "sigle-stati-usa"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a7090b2c868a712fd731a40",
+      "column": 0,
+      "page": "National_Statuary_Hall_Collection",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "sigle-stati-usa:5a7090b2c868a712fd731a40:0",
+      "query_id": "sigle-stati-usa"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 2,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "sigle-stati-usa:5a709105c868a712fd731f7c:2",
+      "query_id": "sigle-stati-usa"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70a698c868a712fd756598",
+      "column": 2,
+      "page": "List_of_NCAA_Division_I_FBS_football_stadiums",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "sigle-stati-usa:5a70a698c868a712fd756598:2",
+      "query_id": "sigle-stati-usa"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70a813c868a712fd75830c",
+      "column": 2,
+      "page": "America's_Favorite_Architecture",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "sigle-stati-usa:5a70a813c868a712fd75830c:2",
+      "query_id": "sigle-stati-usa"
+    }
+  ]
+}

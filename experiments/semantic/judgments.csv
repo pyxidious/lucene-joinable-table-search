@@ -1,0 +1,41 @@
+case_id,judgment,category,reason
+iso-paesi:5a708d39c868a712fd72d227:1,utile,conforme,Alpha-2 code è associato al nome del paese e al codice Alpha-3. AU identifica Australia e CA identifica Canada.
+iso-paesi:5a70a54cc868a712fd754b3a:0,utile,conforme,Country A2 code identifica il paese e la stessa riga ne fornisce il nome in inglese.
+iso-paesi:5a708d36c868a712fd72d1f9:0,utile,conforme,"I codici di accesso ISO 3166-2 identificano paesi, con nome e descrizione delle suddivisioni."
+iso-paesi:5a70a0c0c868a712fd74d183:0,incerto,granularita_incerta,"CC identifica il paese. I fusi e gli offset appartengono a zone interne e richiedono un elenco per paese, mentre lo scopo non precisa se accetta un attributo multivalore."
+iso-paesi:5a709006c868a712fd730825:1,utile,conforme,Il codice ISO occupa una colonna distinta e permette di recuperare il nome dal campo Country.
+citta-usa:5a709af7c868a712fd7442e1:0,utile,conforme,"La colonna City consente di ottenere State e Region per le città verificate, per esempio Los Angeles e California."
+citta-usa:5a7098ddc868a712fd7407e1:2,utile,conforme,"City e State/country sono separati. Le righe di San Francisco e Los Angeles consentono di recuperare California, anche se la tabella elenca istituzioni."
+citta-usa:5a709b30c868a712fd74484c:0,utile,conforme,Il censimento associa la città allo stato. Le righe New York e Chicago esemplificano l'arricchimento richiesto.
+citta-usa:5a709105c868a712fd731f7c:1,utile,conforme,"La tabella dei teatri contiene una proiezione utilizzabile City–State, per esempio Seattle–WA e San Francisco–CA."
+citta-usa:5a708d01c868a712fd72ce6e:3,utile,conforme,"City e Region forniscono corrispondenze geografiche per righe degli Stati Uniti, tra cui San Francisco–California."
+aeroporti-iata:5a708b71c868a712fd72b6ea:1,non_utile,dominio_diverso,JFK compare sotto Film e la riga descrive un premio di fotografia cinematografica.
+aeroporti-iata:5a708b75c868a712fd72b74c:0,non_utile,dominio_diverso,JFK è il titolo di un film nella filmografia di Walter Matthau.
+aeroporti-iata:5a70aa27c868a712fd75b3a4:0,non_utile,granularita,"La colonna contiene identificatori ICAO di compagnie, per esempio FCO per Aerofrisco. La query riguarda codici IATA di aeroporti."
+aeroporti-iata:5a708b71c868a712fd72b700:1,non_utile,dominio_diverso,"JFK è un film candidato per la sceneggiatura, con gli autori della sceneggiatura come attributi."
+aeroporti-iata:5a708ab5c868a712fd72ab43:0,non_utile,dominio_diverso,JFK è un film con Jack Lemmon associato a un ruolo e a un regista.
+elementi:5a708a87c868a712fd72a821:2,utile,conforme,"Symbol identifica l'elemento e le colonne accanto danno nome, numero atomico, gruppo e periodo."
+elementi:5a70c8aec868a712fd78493d:2,utile,conforme,La tabella sulla produzione riporta anche il nome e il numero atomico per ogni simbolo.
+elementi:5a708b3cc868a712fd72b406:2,non_utile,granularita,"Chemical formula identifica specie e forme chimiche, per esempio grafite e cloro monoatomico; il contesto della riga è una specie in una determinata fase."
+elementi:5a70a4bfc868a712fd753e57:0,utile,conforme,"Il simbolo in Element è associato a nome e affinità elettronica, una proprietà richiesta dal dominio."
+elementi:5a709732c868a712fd73e212:1,utile,conforme,"Sym consente di recuperare Element e Z, oltre a massa e altre proprietà fisiche."
+pianeti:5a708af2c868a712fd72af28:0,utile,conforme,"I nomi dei pianeti sono associati a distanze in unità astronomiche, un dato orbitale."
+pianeti:5a708bd5c868a712fd72bdc5:0,utile,conforme,Body identifica il pianeta nelle righe osservate e permette di ottenere inclinazione assiale e rotazione.
+pianeti:5a709008c868a712fd73084a:0,utile,conforme,"Body permette di recuperare massa, raggio e gravità per i pianeti in comune."
+pianeti:5a708e75c868a712fd72eb38:0,non_utile,attributo_mancante,"I nomi dei pianeti corrispondono, ma la tabella fornisce simboli Unicode e descrizioni iconografiche."
+pianeti:5a708adac868a712fd72ad9e:0,utile,conforme,"Name permette di recuperare massa, periodo orbitale e numero di satelliti."
+linguaggi:5a709018c868a712fd7309bd:0,non_utile,attributo_mancante,"Per le corrispondenze osservate la tabella elenca convenzioni di indentazione adottate da progetti o organizzazioni, per esempio Linux, NASA e Google."
+linguaggi:5a70acb9c868a712fd75f1e5:0,utile,conforme,"Programming language è la chiave per proprietà del linguaggio, come indice iniziale e controllo dei limiti degli array."
+linguaggi:5a70d272c868a712fd792d6e:2,non_utile,granularita,La riga descrive un parser HTML. Implementation language(s) è un attributo del parser e License riguarda il parser.
+linguaggi:5a7096bec868a712fd73d6c9:1,non_utile,granularita,"Le righe descrivono template engine. Licenza ed errori appartengono ai motori, mentre Languages identifica linguaggi associati ai motori."
+linguaggi:5a709363c868a712fd735793:0,utile,conforme,"Language è la chiave per proprietà del linguaggio, come funzioni di ordine superiore, closure e applicazione parziale."
+anni-disoccupazione:5a708a7bc868a712fd72a766:0,non_utile,attributo_mancante,"Per ciascun anno la tabella descrive vincitori, sconfitti e MVP di una serie di baseball."
+anni-disoccupazione:5a708a7bc868a712fd72a767:0,non_utile,attributo_mancante,Year identifica stagioni dell'American League Championship Series e gli attributi sono risultati sportivi.
+anni-disoccupazione:5a708a7cc868a712fd72a76a:0,non_utile,attributo_mancante,Gli anni sono associati agli esiti di playoff della National League.
+anni-disoccupazione:5a708a7cc868a712fd72a768:0,non_utile,attributo_mancante,Gli anni sono associati a squadre vincitrici e sconfitte nei playoff dell'American League.
+anni-disoccupazione:5a708a7cc868a712fd72a76b:0,non_utile,attributo_mancante,Le righe annuali descrivono il vincitore di un premio di baseball e le relative statistiche sportive.
+sigle-stati-usa:5a7090b2c868a712fd731a40:0,non_utile,attributo_mancante,"State contiene sigle statali, ma gli attributi descrivono statue, persone e scultori."
+sigle-stati-usa:5a70a698c868a712fd756598:2,non_utile,attributo_mancante,State indica lo stato dello stadio. Record e presenze riguardano lo stadio e City la sua località.
+sigle-stati-usa:5a708de4c868a712fd72dfb0:0,non_utile,attributo_mancante,"State (Abbreviation) è la sigla statale corretta, ma City or Place Name indica il sito del radar. Per esempio Albany è elencata come sito, senza indicazione di capitale."
+sigle-stati-usa:5a709105c868a712fd731f7c:2,non_utile,attributo_mancante,Le righe descrivono teatri e città ospitanti. State non permette di recuperare gli attributi richiesti per gli stati.
+sigle-stati-usa:5a70a813c868a712fd75830c:2,non_utile,attributo_mancante,"Le sigle corrispondono agli stati in cui si trovano le opere. Gli altri attributi riguardano edifici, città, architetti e stili."
