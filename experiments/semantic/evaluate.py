@@ -68,13 +68,18 @@ def study_metrics(protocol, corpus_kind, full, subset, candidates, labels):
     category_members = {}
     for query in protocol["queries"]:
         category_members.setdefault(query["category"], []).append(query["id"])
+    full_macro = macro(full_rows.values(), full_fields)
+    full_macro["mrr_at_5"] = full_macro.pop("reciprocal_rank_at_5")
+    by_category = {}
+    for category, ids in category_members.items():
+        category_macro = macro([full_rows[q] for q in ids], full_fields)
+        category_macro["mrr_at_5"] = category_macro.pop("reciprocal_rank_at_5")
+        by_category[category] = category_macro
     return {
         "corpus_kind": corpus_kind,
         "cutoffs": cutoffs,
         "full_retrieval": {
-            "queries": len(full_rows), "macro": macro(full_rows.values(), full_fields),
-            "by_category": {category: macro([full_rows[q] for q in ids], full_fields)
-                            for category, ids in category_members.items()},
+            "queries": len(full_rows), "macro": full_macro, "by_category": by_category,
             "per_query": full_rows,
         },
         "controlled_subset": {

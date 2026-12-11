@@ -1,0 +1,17 @@
+{
+  "corpus_kind": "demo",
+  "corpus_sha256": "278ad11a6bbb01af2ff74016ca7c806b7250a03b2c7cb95a063a8c1dc294f0b3",
+  "corpus_counts": {
+    "tables": 15,
+    "columns": 63
+  },
+  "jar_sha256": "522f9abe36bbfeb6eb1f33669c8302a45725bc070c771f0779d76a91f73bbf25",
+  "subset_tables": 13,
+  "files": {
+    "protocol.json": "9ec518ec5f86de173d0138e50cc4ded55141085dd5641c9f86e79f64d82d1cb9",
+    "columns.json": "471ab77c3207810ad7422f18b2eb5242134a30ab298254c51a9499f4cb142998",
+    "cases.json": "017730d7c8d9a6399440b1e4e47438b1bc8927208317a7cf1dddfd6eb1937bf3",
+    "full_rankings.json": "9917e9d128a9998060d0da45daac8c070559f63adef3171bc8ab1ca737008ae7",
+    "subset.ndjson": "8cbcc02c1ac0703fd4ff21b8326267d3a81556686ca69ce97eb5c60faba7b810"
+  }
+}

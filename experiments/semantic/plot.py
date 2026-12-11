@@ -54,7 +54,7 @@ def plot_study(data, output):
     subset = data["controlled_subset"]["macro"]
     cutoffs = data["cutoffs"]
     names = [f"P@{k}" for k in cutoffs] + ["MRR@5"]
-    scores = [full[f"precision_at_{k}"] for k in cutoffs] + [full["reciprocal_rank_at_5"]]
+    scores = [full[f"precision_at_{k}"] for k in cutoffs] + [full["mrr_at_5"]]
     fig, (left, right) = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
     left.bar(names, scores, color="#336B87", width=.55)
     source = "Mentor demo extract" if data["corpus_kind"] == "demo" else "Full Mentor dataset"

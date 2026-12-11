@@ -1,0 +1,1044 @@
+{
+  "citta-usa": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "fbaed73da8100be4"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 1,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "38783cd4c2ae3f02"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a708af2c868a712fd72af30",
+      "column": 0,
+      "page": "Semi-Automatic_Ground_Environment",
+      "engine_header": "Sector",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "case_id": "30ddd9161e8557fc"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "case_id": "cfd9cb02cc2592c7"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "case_id": "540169f8c3e06b76"
+    }
+  ],
+  "museum-cities-qualified": [
+    {
+      "rank": 1,
+      "overlap": 5,
+      "table_id": "5a70aba0c868a712fd75d598",
+      "column": 0,
+      "page": "November_Project",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "a38037277d4633d3"
+    },
+    {
+      "rank": 2,
+      "overlap": 5,
+      "table_id": "5a70af9ec868a712fd763ae5",
+      "column": 1,
+      "page": "List_of_The_Amazing_Race_(U.S._TV_series)_contestants",
+      "engine_header": "Hometown",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "5a57b9d16e97fab3"
+    },
+    {
+      "rank": 3,
+      "overlap": 5,
+      "table_id": "5a70b3c4c868a712fd769c00",
+      "column": 0,
+      "page": "Megabus_(North_America)",
+      "engine_header": "Terminal A",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "39afde39760c53e3"
+    },
+    {
+      "rank": 4,
+      "overlap": 5,
+      "table_id": "5a70baf6c868a712fd771fe7",
+      "column": 3,
+      "page": "The_Best_Thing_I_Ever_Ate",
+      "engine_header": "Location",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "5da372e1bdebb2f5"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a70c28ac868a712fd77c75b",
+      "column": 2,
+      "page": "List_of_RuPaul's_Drag_Race_contestants",
+      "engine_header": "Hometown",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "9e23e282f31945e2"
+    }
+  ],
+  "nordic-cities": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Aalborg",
+        "Aarhus",
+        "Bergen",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "case_id": "0d104c2780aa57c3"
+    },
+    {
+      "rank": 2,
+      "overlap": 4,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Aalborg",
+        "Copenhagen",
+        "Oslo",
+        "Stockholm"
+      ],
+      "case_id": "bd9cc848f4f42266"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Bergen",
+        "Copenhagen",
+        "Oslo",
+        "Stockholm"
+      ],
+      "case_id": "2cfd3e0e13a7c051"
+    },
+    {
+      "rank": 4,
+      "overlap": 2,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 2,
+      "page": "List_of_museum_ships",
+      "engine_header": "Region",
+      "witnesses": [
+        "Oslo",
+        "Stockholm"
+      ],
+      "case_id": "0d95188ef173a1b8"
+    }
+  ],
+  "south-american-capitals": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Santiago"
+      ],
+      "case_id": "1f7411edfc0c8d6d"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 2,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "Autonomous area",
+      "witnesses": [
+        "Santiago"
+      ],
+      "case_id": "c5e9033b6d91333f"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Santiago"
+      ],
+      "case_id": "9e5f1334f5444fe9"
+    }
+  ],
+  "japanese-cities": [
+    {
+      "rank": 1,
+      "overlap": 3,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Nagoya",
+        "Osaka",
+        "Tokyo"
+      ],
+      "case_id": "a16fba3bd86c4d9f"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Tokyo"
+      ],
+      "case_id": "17824d6d3e13d904"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Kyoto"
+      ],
+      "case_id": "ce43dccdc456c5a4"
+    }
+  ],
+  "european-rivers": [],
+  "canadian-cities": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Ottawa",
+        "Toronto",
+        "Vancouver",
+        "Winnipeg"
+      ],
+      "case_id": "0bf5cb3e2d4cc3bf"
+    },
+    {
+      "rank": 2,
+      "overlap": 2,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Toronto",
+        "Vancouver"
+      ],
+      "case_id": "f53dc1bd9635ce7d"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Toronto"
+      ],
+      "case_id": "5a0738317efc0101"
+    }
+  ],
+  "african-countries": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 1,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "Country",
+      "witnesses": [
+        "Kenya"
+      ],
+      "case_id": "506e3160df68b046"
+    }
+  ],
+  "iso-paesi": [
+    {
+      "rank": 1,
+      "overlap": 2,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 2,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "DE"
+      ],
+      "case_id": "4bf02d608efc2d5a"
+    }
+  ],
+  "sigle-stati-usa": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 2,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "509954f456198983"
+    }
+  ],
+  "aeroporti-iata": [],
+  "currency-codes": [],
+  "language-codes": [],
+  "airport-icao": [],
+  "stock-tickers": [],
+  "baseball-positions": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 3,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Position",
+      "witnesses": [
+        "1B",
+        "2B",
+        "3B",
+        "C",
+        "OF"
+      ],
+      "case_id": "1cc76fbfb066f780"
+    }
+  ],
+  "anni-disoccupazione": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "94c1d00e7619657e"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "31d591def4ad10f0"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "85d549fb1dfe7c61"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "7f71502049dcdbc2"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "a14ed7683edb7ff9"
+    }
+  ],
+  "baseball-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "b330afef391ff45b"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "6392c1b761cccf3f"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "e7821bb765310a60"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "f4c48e0d4a06700f"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "05ca3aa309d13c97"
+    }
+  ],
+  "summer-olympic-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "c59ee3f0206e246b"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "7c859cffec35d8d8"
+    },
+    {
+      "rank": 3,
+      "overlap": 7,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "3c8b79e43bdf4ad6"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2012"
+      ],
+      "case_id": "a6b832df9a9e0911"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2012"
+      ],
+      "case_id": "c2dfa5c91e8c6afa"
+    }
+  ],
+  "world-cup-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "7a92f05663300ecd"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "e04ac132fc739a6f"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "f18e8d2d7e699d1d"
+    },
+    {
+      "rank": 4,
+      "overlap": 5,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1998",
+        "2002",
+        "2006",
+        "2010",
+        "2014"
+      ],
+      "case_id": "96f56535a2322b88"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1998",
+        "2002",
+        "2006",
+        "2010",
+        "2014"
+      ],
+      "case_id": "f43b89de5841de62"
+    }
+  ],
+  "leap-days": [],
+  "us-election-years": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "c9245eb9d40f736d"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "3da8fea2bee79a50"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2012"
+      ],
+      "case_id": "2b0f919f55e12a68"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2012"
+      ],
+      "case_id": "c11166b44d4ca653"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "cc7263621598f55d"
+    }
+  ],
+  "months": [],
+  "nobel-physics-years": [],
+  "theatres": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 0,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "Theatre Name",
+      "witnesses": [
+        "ACT Theatre",
+        "Actors Theatre of Louisville",
+        "Arena Stage",
+        "Berkeley Repertory Theatre"
+      ],
+      "case_id": "e3cd012a389c69c6"
+    }
+  ],
+  "baseball-teams": [
+    {
+      "rank": 1,
+      "overlap": 3,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 1,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Winner",
+      "witnesses": [
+        "Atlanta Braves",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "8249ed5da8abefef"
+    },
+    {
+      "rank": 2,
+      "overlap": 3,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 2,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Loser",
+      "witnesses": [
+        "Atlanta Braves",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "fcda682bd28b53ae"
+    },
+    {
+      "rank": 3,
+      "overlap": 3,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 1,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Winner",
+      "witnesses": [
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "New York Yankees"
+      ],
+      "case_id": "3d730a3d43e246a0"
+    },
+    {
+      "rank": 4,
+      "overlap": 3,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 2,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Loser",
+      "witnesses": [
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "New York Yankees"
+      ],
+      "case_id": "209dafbe2de81845"
+    },
+    {
+      "rank": 5,
+      "overlap": 3,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 1,
+      "page": "American_League_Division_Series",
+      "engine_header": "Winner",
+      "witnesses": [
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "New York Yankees"
+      ],
+      "case_id": "48a8cf4e507c6b5e"
+    }
+  ],
+  "indie-developers": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 0,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "Developer",
+      "witnesses": [
+        "2D Boy",
+        "3G Studios",
+        "Klei Entertainment",
+        "Supergiant Games"
+      ],
+      "case_id": "071656d71e3c5384"
+    }
+  ],
+  "airlines": [],
+  "universities": [],
+  "tech-companies": [],
+  "football-clubs": [
+    {
+      "rank": 1,
+      "overlap": 2,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Barcelona",
+        "Liverpool"
+      ],
+      "case_id": "dc062f4044dc7763"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Barcelona"
+      ],
+      "case_id": "b79941bcc251c4c7"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Barcelona"
+      ],
+      "case_id": "3389d917139caa19"
+    }
+  ],
+  "space-agencies": [],
+  "elementi": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 3,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Position",
+      "witnesses": [
+        "C"
+      ],
+      "case_id": "3b7867d8422372d6"
+    }
+  ],
+  "pianeti": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 1,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "City",
+      "witnesses": [
+        "Jupiter"
+      ],
+      "case_id": "2ef2a06d6b82d467"
+    }
+  ],
+  "linguaggi": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 3,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Position",
+      "witnesses": [
+        "C"
+      ],
+      "case_id": "1bd0dcc79c64bf9d"
+    }
+  ],
+  "ship-types": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 6,
+      "page": "List_of_museum_ships",
+      "engine_header": "Type",
+      "witnesses": [
+        "Aircraft carrier",
+        "Battleship",
+        "Destroyer",
+        "Frigate",
+        "Minesweeper"
+      ],
+      "case_id": "5f21ba335b7ec377"
+    }
+  ],
+  "si-units": [],
+  "constellations": [],
+  "mineral-names": [],
+  "aircraft-models": []
+}
