@@ -1,0 +1,3056 @@
+{
+  "citta-usa": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "fbaed73da8100be4"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 1,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "38783cd4c2ae3f02"
+    },
+    {
+      "rank": 3,
+      "overlap": 7,
+      "table_id": "5a7098ddc868a712fd7407e1",
+      "column": 2,
+      "page": "List_of_AZA_member_zoos_and_aquaria",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "daf36dbcb13c0521"
+    },
+    {
+      "rank": 4,
+      "overlap": 7,
+      "table_id": "5a709af7c868a712fd7442e1",
+      "column": 0,
+      "page": "1990_United_States_Census",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "f29f5b009e60213e"
+    },
+    {
+      "rank": 5,
+      "overlap": 7,
+      "table_id": "5a709b30c868a712fd74484c",
+      "column": 0,
+      "page": "1890_United_States_Census",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "8ca43b08d7920366"
+    }
+  ],
+  "museum-cities-qualified": [
+    {
+      "rank": 1,
+      "overlap": 5,
+      "table_id": "5a70aba0c868a712fd75d598",
+      "column": 0,
+      "page": "November_Project",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "a38037277d4633d3"
+    },
+    {
+      "rank": 2,
+      "overlap": 5,
+      "table_id": "5a70af9ec868a712fd763ae5",
+      "column": 1,
+      "page": "List_of_The_Amazing_Race_(U.S._TV_series)_contestants",
+      "engine_header": "Hometown",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "5a57b9d16e97fab3"
+    },
+    {
+      "rank": 3,
+      "overlap": 5,
+      "table_id": "5a70b3c4c868a712fd769c00",
+      "column": 0,
+      "page": "Megabus_(North_America)",
+      "engine_header": "Terminal A",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "39afde39760c53e3"
+    },
+    {
+      "rank": 4,
+      "overlap": 5,
+      "table_id": "5a70baf6c868a712fd771fe7",
+      "column": 3,
+      "page": "The_Best_Thing_I_Ever_Ate",
+      "engine_header": "Location",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "5da372e1bdebb2f5"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a70c28ac868a712fd77c75b",
+      "column": 2,
+      "page": "List_of_RuPaul's_Drag_Race_contestants",
+      "engine_header": "Hometown",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "9e23e282f31945e2"
+    }
+  ],
+  "nordic-cities": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a70927cc868a712fd734239",
+      "column": 0,
+      "page": "List_of_suburban_and_commuter_rail_systems",
+      "engine_header": "City",
+      "witnesses": [
+        "Aalborg",
+        "Aarhus",
+        "Bergen",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "case_id": "881ddb8fc665ab15"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a70957dc868a712fd739558",
+      "column": 0,
+      "page": "Atlantic_Airways",
+      "engine_header": "City",
+      "witnesses": [
+        "Aalborg",
+        "Aarhus",
+        "Bergen",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "case_id": "2049ddf78675ce1a"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Aalborg",
+        "Aarhus",
+        "Bergen",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "case_id": "0d104c2780aa57c3"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a70b569c868a712fd76bc97",
+      "column": 2,
+      "page": "Largest_metropolitan_areas_in_the_Nordic_countries",
+      "engine_header": "Main City",
+      "witnesses": [
+        "Aalborg",
+        "Aarhus",
+        "Bergen",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "case_id": "7fd9ca810ffb8e4f"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a709146c868a712fd732335",
+      "column": 1,
+      "page": "List_of_indoor_arenas",
+      "engine_header": "Location",
+      "witnesses": [
+        "Aalborg",
+        "Aarhus",
+        "Copenhagen",
+        "Oslo",
+        "Stockholm"
+      ],
+      "case_id": "c4b6bf2da33d0cb5"
+    }
+  ],
+  "south-american-capitals": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a708aabc868a712fd72aaac",
+      "column": 4,
+      "page": "History_of_the_Americas",
+      "engine_header": "Capital",
+      "witnesses": [
+        "Lima",
+        "Montevideo",
+        "Quito",
+        "Santiago"
+      ],
+      "case_id": "0980056d0f221c8f"
+    },
+    {
+      "rank": 2,
+      "overlap": 4,
+      "table_id": "5a708ac3c868a712fd72ac1b",
+      "column": 6,
+      "page": "Latin_America",
+      "engine_header": "Capital",
+      "witnesses": [
+        "Lima",
+        "Montevideo",
+        "Quito",
+        "Santiago"
+      ],
+      "case_id": "3b1be821a81497ac"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a708aeac868a712fd72aec4",
+      "column": 6,
+      "page": "South_America",
+      "engine_header": "Capital",
+      "witnesses": [
+        "Lima",
+        "Montevideo",
+        "Quito",
+        "Santiago"
+      ],
+      "case_id": "ee1ef0f00e409790"
+    },
+    {
+      "rank": 4,
+      "overlap": 4,
+      "table_id": "5a708afac868a712fd72afb8",
+      "column": 5,
+      "page": "Americas",
+      "engine_header": "Capital",
+      "witnesses": [
+        "Lima",
+        "Montevideo",
+        "Quito",
+        "Santiago"
+      ],
+      "case_id": "bcf18a3482e4cbd1"
+    },
+    {
+      "rank": 5,
+      "overlap": 4,
+      "table_id": "5a708b0cc868a712fd72b0c2",
+      "column": 0,
+      "page": "List_of_national_capitals_in_alphabetical_order",
+      "engine_header": "City",
+      "witnesses": [
+        "Lima",
+        "Montevideo",
+        "Quito",
+        "Santiago"
+      ],
+      "case_id": "a556d4479b2e0a03"
+    }
+  ],
+  "japanese-cities": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708b07c868a712fd72b06b",
+      "column": 0,
+      "page": "List_of_metro_systems",
+      "engine_header": "City",
+      "witnesses": [
+        "Kobe",
+        "Kyoto",
+        "Nagoya",
+        "Osaka",
+        "Sapporo"
+      ],
+      "case_id": "dbd620c560671907"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a70a1d7c868a712fd74f182",
+      "column": 1,
+      "page": "NHK_Trophy",
+      "engine_header": "",
+      "witnesses": [
+        "Kobe",
+        "Kyoto",
+        "Nagoya",
+        "Osaka",
+        "Sapporo"
+      ],
+      "case_id": "f7d5e743c13c47bb"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a70a1d7c868a712fd74f183",
+      "column": 1,
+      "page": "NHK_Trophy",
+      "engine_header": "",
+      "witnesses": [
+        "Kobe",
+        "Kyoto",
+        "Nagoya",
+        "Osaka",
+        "Sapporo"
+      ],
+      "case_id": "ed5d04efcc155737"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a70a1d7c868a712fd74f184",
+      "column": 1,
+      "page": "NHK_Trophy",
+      "engine_header": "",
+      "witnesses": [
+        "Kobe",
+        "Kyoto",
+        "Nagoya",
+        "Osaka",
+        "Sapporo"
+      ],
+      "case_id": "48aa38e43cb04886"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a70a1d7c868a712fd74f185",
+      "column": 1,
+      "page": "NHK_Trophy",
+      "engine_header": "",
+      "witnesses": [
+        "Kobe",
+        "Kyoto",
+        "Nagoya",
+        "Osaka",
+        "Sapporo"
+      ],
+      "case_id": "b47f63b6d0ebc39b"
+    }
+  ],
+  "european-rivers": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708b87c868a712fd72b8c4",
+      "column": 0,
+      "page": "List_of_rivers_of_Europe",
+      "engine_header": "",
+      "witnesses": [
+        "Danube",
+        "Elbe",
+        "Loire",
+        "Po",
+        "Rhine"
+      ],
+      "case_id": "b4248b91a768e83a"
+    },
+    {
+      "rank": 2,
+      "overlap": 5,
+      "table_id": "5a70b29fc868a712fd768227",
+      "column": 1,
+      "page": "List_of_Roman_bridges",
+      "engine_header": "River",
+      "witnesses": [
+        "Danube",
+        "Loire",
+        "Rhine",
+        "Seine",
+        "Thames"
+      ],
+      "case_id": "df0f9482fa11c390"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a70cfecc868a712fd79079f",
+      "column": 2,
+      "page": "List_of_karst_springs",
+      "engine_header": "River system",
+      "witnesses": [
+        "Danube",
+        "Elbe",
+        "Loire",
+        "Rhine"
+      ],
+      "case_id": "742508c4fa712f0e"
+    },
+    {
+      "rank": 4,
+      "overlap": 3,
+      "table_id": "5a708db7c868a712fd72db87",
+      "column": 2,
+      "page": "List_of_lakes_of_Switzerland",
+      "engine_header": "River basin",
+      "witnesses": [
+        "Danube",
+        "Po",
+        "Rhine"
+      ],
+      "case_id": "026b3ad8a203b761"
+    },
+    {
+      "rank": 5,
+      "overlap": 3,
+      "table_id": "5a7092f4c868a712fd734d14",
+      "column": 0,
+      "page": "List_of_drainage_basins_by_area",
+      "engine_header": "Basin",
+      "witnesses": [
+        "Elbe",
+        "Loire",
+        "Rhine"
+      ],
+      "case_id": "6bdc1715d1c2baa0"
+    }
+  ],
+  "canadian-cities": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708a82c868a712fd72a7ed",
+      "column": 0,
+      "page": "Demographics_of_Canada",
+      "engine_header": "City",
+      "witnesses": [
+        "Calgary",
+        "Edmonton",
+        "Ottawa",
+        "Toronto",
+        "Vancouver"
+      ],
+      "case_id": "55714f79a556cc74"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a708a82c868a712fd72a7ef",
+      "column": 0,
+      "page": "Demographics_of_Canada",
+      "engine_header": "City",
+      "witnesses": [
+        "Calgary",
+        "Edmonton",
+        "Ottawa",
+        "Toronto",
+        "Vancouver"
+      ],
+      "case_id": "f75f84adfb674871"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a708d54c868a712fd72d470",
+      "column": 2,
+      "page": "List_of_newspapers_in_Canada",
+      "engine_header": "City/region",
+      "witnesses": [
+        "Calgary",
+        "Edmonton",
+        "Ottawa",
+        "Toronto",
+        "Vancouver"
+      ],
+      "case_id": "ddcc1f07a44a857a"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a708d90c868a712fd72d8cc",
+      "column": 0,
+      "page": "Chinese_Canadians",
+      "engine_header": "City",
+      "witnesses": [
+        "Calgary",
+        "Edmonton",
+        "Ottawa",
+        "Toronto",
+        "Vancouver"
+      ],
+      "case_id": "9c2394aab7746d86"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a708df3c868a712fd72e0f8",
+      "column": 1,
+      "page": "List_of_universities_in_Canada",
+      "engine_header": "City",
+      "witnesses": [
+        "Calgary",
+        "Edmonton",
+        "Ottawa",
+        "Toronto",
+        "Vancouver"
+      ],
+      "case_id": "e4ae04676e52152f"
+    }
+  ],
+  "african-countries": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708b06c868a712fd72b05d",
+      "column": 1,
+      "page": "Member_states_of_the_United_Nations",
+      "engine_header": "Member state",
+      "witnesses": [
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Morocco",
+        "Senegal"
+      ],
+      "case_id": "a5da096833a38b69"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a708b0cc868a712fd72b0bc",
+      "column": 0,
+      "page": "List_of_countries_by_national_capital_and_largest_cities",
+      "engine_header": "Country",
+      "witnesses": [
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Morocco",
+        "Senegal"
+      ],
+      "case_id": "af06cfa8c53d5612"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a708b85c868a712fd72b894",
+      "column": 0,
+      "page": "List_of_sovereign_states_and_dependent_territories_by_continent",
+      "engine_header": "Name",
+      "witnesses": [
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Morocco",
+        "Senegal"
+      ],
+      "case_id": "7c88e376ea0617b3"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a708d36c868a712fd72d1f9",
+      "column": 1,
+      "page": "ISO_3166-2",
+      "engine_header": "Country name",
+      "witnesses": [
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Morocco",
+        "Senegal"
+      ],
+      "case_id": "3e09bbf455bca19b"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a708d39c868a712fd72d227",
+      "column": 0,
+      "page": "ISO_3166-1",
+      "engine_header": "English short name (upper/lower case)",
+      "witnesses": [
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Morocco",
+        "Senegal"
+      ],
+      "case_id": "0e2f91106306faba"
+    }
+  ],
+  "iso-paesi": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708d36c868a712fd72d1f9",
+      "column": 0,
+      "page": "ISO_3166-2",
+      "engine_header": "Entry (click to view codes)",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "db1a9c3a67bd5c10"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708d39c868a712fd72d227",
+      "column": 1,
+      "page": "ISO_3166-1",
+      "engine_header": "Alpha-2 code",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "94fa2fe124c3dc60"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a709006c868a712fd730825",
+      "column": 1,
+      "page": "List_of_postal_codes",
+      "engine_header": "ISO",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "6c43a26564b45bb2"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70a0c0c868a712fd74d183",
+      "column": 0,
+      "page": "List_of_tz_database_time_zones",
+      "engine_header": "CC*",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "a41f94772707a3a7"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70a54cc868a712fd754b3a",
+      "column": 0,
+      "page": "Countries_in_the_International_Organization_for_Standardization",
+      "engine_header": "Country A2 code",
+      "witnesses": [
+        "AU",
+        "CA",
+        "DE",
+        "FR",
+        "GB"
+      ],
+      "case_id": "de60bdbeee1f2b58"
+    }
+  ],
+  "sigle-stati-usa": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708de4c868a712fd72dfb0",
+      "column": 0,
+      "page": "NEXRAD",
+      "engine_header": "State (Abbreviation)",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "01df12c4076f0396"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a7090b2c868a712fd731a40",
+      "column": 0,
+      "page": "National_Statuary_Hall_Collection",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "fbc35588b8f8a63f"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 2,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "509954f456198983"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70a698c868a712fd756598",
+      "column": 2,
+      "page": "List_of_NCAA_Division_I_FBS_football_stadiums",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "f4d949fbbcf81adb"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70a813c868a712fd75830c",
+      "column": 2,
+      "page": "America's_Favorite_Architecture",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "ae71cbcac5e10ec6"
+    }
+  ],
+  "aeroporti-iata": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a70aa27c868a712fd75b3a4",
+      "column": 0,
+      "page": "List_of_airline_codes",
+      "engine_header": "ICAO",
+      "witnesses": [
+        "CDG",
+        "FCO",
+        "JFK",
+        "LAX",
+        "LHR"
+      ],
+      "case_id": "813d2be9b4f6e57d"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a708ab5c868a712fd72ab43",
+      "column": 0,
+      "page": "Jack_Lemmon",
+      "engine_header": "Title",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "d7270fc4b94c457d"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a708b71c868a712fd72b6ea",
+      "column": 1,
+      "page": "Academy_Award_for_Best_Cinematography",
+      "engine_header": "Film",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "85d1f82c54e98764"
+    },
+    {
+      "rank": 4,
+      "overlap": 1,
+      "table_id": "5a708b71c868a712fd72b700",
+      "column": 1,
+      "page": "Academy_Award_for_Best_Adapted_Screenplay",
+      "engine_header": "Film",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "3dad0d41e6588f8b"
+    },
+    {
+      "rank": 5,
+      "overlap": 1,
+      "table_id": "5a708b75c868a712fd72b74c",
+      "column": 0,
+      "page": "Walter_Matthau",
+      "engine_header": "Film",
+      "witnesses": [
+        "JFK"
+      ],
+      "case_id": "249267590755499e"
+    }
+  ],
+  "currency-codes": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a7093fbc868a712fd7367b5",
+      "column": 3,
+      "page": "List_of_circulating_currencies",
+      "engine_header": "ISO code",
+      "witnesses": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "EUR",
+        "GBP"
+      ],
+      "case_id": "abd41ccf15890acb"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a70a484c868a712fd753833",
+      "column": 2,
+      "page": "PlayStation_3_launch",
+      "engine_header": "40 GB (discontinued)",
+      "witnesses": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "EUR",
+        "GBP"
+      ],
+      "case_id": "5735e8baacd9b666"
+    },
+    {
+      "rank": 3,
+      "overlap": 7,
+      "table_id": "5a70a484c868a712fd753833",
+      "column": 3,
+      "page": "PlayStation_3_launch",
+      "engine_header": "60 GB (discontinued)",
+      "witnesses": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "EUR",
+        "GBP"
+      ],
+      "case_id": "4b993a8cba78e459"
+    },
+    {
+      "rank": 4,
+      "overlap": 3,
+      "table_id": "5a708a8fc868a712fd72a8f6",
+      "column": 2,
+      "page": "Dollar",
+      "engine_header": "ISO 4217 code",
+      "witnesses": [
+        "AUD",
+        "CAD",
+        "USD"
+      ],
+      "case_id": "80dc4dd4773ace86"
+    },
+    {
+      "rank": 5,
+      "overlap": 3,
+      "table_id": "5a708fc4c868a712fd7302a1",
+      "column": 1,
+      "page": "Half_dollar",
+      "engine_header": "Unit of currency",
+      "witnesses": [
+        "AUD",
+        "CAD",
+        "USD"
+      ],
+      "case_id": "521cff6007e0c722"
+    }
+  ],
+  "language-codes": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a709fd8c868a712fd74ba08",
+      "column": 3,
+      "page": "List_of_ISO_639-1_codes",
+      "engine_header": "639‑1",
+      "witnesses": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr"
+      ],
+      "case_id": "77fe77a45be3a799"
+    },
+    {
+      "rank": 2,
+      "overlap": 3,
+      "table_id": "5a70a5d4c868a712fd75569c",
+      "column": 2,
+      "page": "Comparison_of_Chinese_transcription_systems",
+      "engine_header": "MPS II",
+      "witnesses": [
+        "de",
+        "en",
+        "ja"
+      ],
+      "case_id": "56fc51b552957658"
+    },
+    {
+      "rank": 3,
+      "overlap": 3,
+      "table_id": "5a70a5d4c868a712fd75569c",
+      "column": 3,
+      "page": "Comparison_of_Chinese_transcription_systems",
+      "engine_header": "Yale",
+      "witnesses": [
+        "de",
+        "en",
+        "ja"
+      ],
+      "case_id": "62e609626e150e9f"
+    },
+    {
+      "rank": 4,
+      "overlap": 3,
+      "table_id": "5a70a5d4c868a712fd75569c",
+      "column": 6,
+      "page": "Comparison_of_Chinese_transcription_systems",
+      "engine_header": "Gwoyeu Romatzyh / Tone 1",
+      "witnesses": [
+        "de",
+        "en",
+        "ja"
+      ],
+      "case_id": "dafbddf4cecf6ac9"
+    },
+    {
+      "rank": 5,
+      "overlap": 2,
+      "table_id": "5a708f95c868a712fd73001b",
+      "column": 2,
+      "page": "Palatal_approximant",
+      "engine_header": "Word",
+      "witnesses": [
+        "de",
+        "ja"
+      ],
+      "case_id": "e451dbc9471eef24"
+    }
+  ],
+  "airport-icao": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a708cb4c868a712fd72c836",
+      "column": 1,
+      "page": "List_of_airports_in_France",
+      "engine_header": "ICAO",
+      "witnesses": [
+        "LFPG"
+      ],
+      "case_id": "eb06c9a40739f58b"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a708d79c868a712fd72d72d",
+      "column": 2,
+      "page": "List_of_airports_in_the_United_Kingdom_and_the_British_Crown_Dependencies",
+      "engine_header": "ICAO",
+      "witnesses": [
+        "EGLL"
+      ],
+      "case_id": "727f45cb62d6bbe8"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a708dddc868a712fd72df0e",
+      "column": 2,
+      "page": "New_York_metropolitan_area",
+      "engine_header": "ICAO code",
+      "witnesses": [
+        "KJFK"
+      ],
+      "case_id": "26b3011afaf8b9d5"
+    },
+    {
+      "rank": 4,
+      "overlap": 1,
+      "table_id": "5a708e88c868a712fd72eccd",
+      "column": 3,
+      "page": "List_of_airports_in_Japan",
+      "engine_header": "ICAO",
+      "witnesses": [
+        "RJTT"
+      ],
+      "case_id": "d33d3b6c029648f5"
+    },
+    {
+      "rank": 5,
+      "overlap": 1,
+      "table_id": "5a709cdec868a712fd746efe",
+      "column": 1,
+      "page": "List_of_airports_in_Italy",
+      "engine_header": "ICAO",
+      "witnesses": [
+        "LIRF"
+      ],
+      "case_id": "d769a803626c4335"
+    }
+  ],
+  "stock-tickers": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a7098f0c868a712fd740a7b",
+      "column": 0,
+      "page": "List_of_S&P_500_companies",
+      "engine_header": "Ticker symbol",
+      "witnesses": [
+        "AAPL",
+        "AMZN",
+        "MSFT",
+        "NVDA"
+      ],
+      "case_id": "b9a3c4f62c1d6260"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a70aa27c868a712fd75b3a4",
+      "column": 2,
+      "page": "List_of_airline_codes",
+      "engine_header": "Call sign",
+      "witnesses": [
+        "META"
+      ],
+      "case_id": "792ce35919db1927"
+    }
+  ],
+  "baseball-positions": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 3,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Position",
+      "witnesses": [
+        "1B",
+        "2B",
+        "3B",
+        "C",
+        "OF"
+      ],
+      "case_id": "1cc76fbfb066f780"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a708a7cc868a712fd72a76c",
+      "column": 3,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Position",
+      "witnesses": [
+        "1B",
+        "2B",
+        "3B",
+        "C",
+        "OF"
+      ],
+      "case_id": "aebbfb81da2beeb0"
+    },
+    {
+      "rank": 3,
+      "overlap": 7,
+      "table_id": "5a708f62c868a712fd72fc75",
+      "column": 1,
+      "page": "Saitama_Seibu_Lions",
+      "engine_header": "position",
+      "witnesses": [
+        "1B",
+        "2B",
+        "3B",
+        "C",
+        "OF"
+      ],
+      "case_id": "42f2d03f3437347c"
+    },
+    {
+      "rank": 4,
+      "overlap": 7,
+      "table_id": "5a708fefc868a712fd730692",
+      "column": 2,
+      "page": "List_of_members_of_the_Baseball_Hall_of_Fame",
+      "engine_header": "Primary position",
+      "witnesses": [
+        "1B",
+        "2B",
+        "3B",
+        "C",
+        "OF"
+      ],
+      "case_id": "0f9a9e8ab94bd151"
+    },
+    {
+      "rank": 5,
+      "overlap": 7,
+      "table_id": "5a709da3c868a712fd747ecf",
+      "column": 0,
+      "page": "Newark_Eurekas",
+      "engine_header": "Position",
+      "witnesses": [
+        "1B",
+        "2B",
+        "3B",
+        "C",
+        "OF"
+      ],
+      "case_id": "9870850bb7800269"
+    }
+  ],
+  "anni-disoccupazione": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "94c1d00e7619657e"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "31d591def4ad10f0"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "85d549fb1dfe7c61"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "7f71502049dcdbc2"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "a14ed7683edb7ff9"
+    }
+  ],
+  "baseball-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "b330afef391ff45b"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "6392c1b761cccf3f"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 0,
+      "page": "American_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "e7821bb765310a60"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76a",
+      "column": 0,
+      "page": "National_League_Division_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "f4c48e0d4a06700f"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "05ca3aa309d13c97"
+    }
+  ],
+  "summer-olympic-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "c59ee3f0206e246b"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "7c859cffec35d8d8"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708abcc868a712fd72abb4",
+      "column": 0,
+      "page": "Kentucky_Derby",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "b5932af3d24a6617"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708ad8c868a712fd72ad31",
+      "column": 0,
+      "page": "Lists_of_Olympic_medalists",
+      "engine_header": "Games",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "52c6bbff46d1a110"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708ae2c868a712fd72ae19",
+      "column": 0,
+      "page": "Port_Adelaide_Football_Club",
+      "engine_header": "Year",
+      "witnesses": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004"
+      ],
+      "case_id": "a46e391d57ce5463"
+    }
+  ],
+  "world-cup-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "7a92f05663300ecd"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "e04ac132fc739a6f"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "f18e8d2d7e699d1d"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76c",
+      "column": 0,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "8f405ff6b9b948ba"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708a7cc868a712fd72a76f",
+      "column": 0,
+      "page": "Major_League_Baseball_Most_Valuable_Player_Award",
+      "engine_header": "Year",
+      "witnesses": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002"
+      ],
+      "case_id": "7fdc94bd51ac8c69"
+    }
+  ],
+  "leap-days": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a708b50c868a712fd72b54b",
+      "column": 1,
+      "page": "Timeline_of_United_States_history",
+      "engine_header": "Date",
+      "witnesses": [
+        "February 29"
+      ],
+      "case_id": "ae982504a2a2bfcd"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a7091b5c868a712fd732bf1",
+      "column": 0,
+      "page": "Public_holidays_in_Taiwan",
+      "engine_header": "2016 Gregorian Date Observed",
+      "witnesses": [
+        "February 29"
+      ],
+      "case_id": "6f7278ba5afe31b9"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a70aa61c868a712fd75b914",
+      "column": 0,
+      "page": "2008_in_Irish_music",
+      "engine_header": "",
+      "witnesses": [
+        "February 29"
+      ],
+      "case_id": "08387abed8772775"
+    },
+    {
+      "rank": 4,
+      "overlap": 1,
+      "table_id": "5a70e91dc868a712fd7b367e",
+      "column": 0,
+      "page": "2016_in_Philippine_music",
+      "engine_header": "Date released",
+      "witnesses": [
+        "February 29"
+      ],
+      "case_id": "d104973be4ce3d8a"
+    }
+  ],
+  "us-election-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708f78c868a712fd72fdde",
+      "column": 0,
+      "page": "NCAA_Men's_Division_I_Basketball_Tournament",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "af585784d854f7d5"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708fadc868a712fd730189",
+      "column": 0,
+      "page": "NCAA_Women's_Division_I_Basketball_Championship",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "4d64a8a4bdfaa2c9"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a709008c868a712fd730842",
+      "column": 0,
+      "page": "Olympic_Stadium",
+      "engine_header": "Olympics",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "04ccc7647c24317f"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70947ec868a712fd737854",
+      "column": 2,
+      "page": "List_of_IOC_meetings",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "4722afaaad52f6fe"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a709dc6c868a712fd7482b3",
+      "column": 0,
+      "page": "Sukma_Games",
+      "engine_header": "Year",
+      "witnesses": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "case_id": "6b5f0089768a269b"
+    }
+  ],
+  "months": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a70937bc868a712fd735ab6",
+      "column": 0,
+      "page": "Germanic_calendar",
+      "engine_header": "Julian month",
+      "witnesses": [
+        "April",
+        "August",
+        "February",
+        "January",
+        "July"
+      ],
+      "case_id": "32341278aab2ea8d"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a70937bc868a712fd735ab7",
+      "column": 0,
+      "page": "Germanic_calendar",
+      "engine_header": "Julian month",
+      "witnesses": [
+        "April",
+        "August",
+        "February",
+        "January",
+        "July"
+      ],
+      "case_id": "33f0bc07feeabbb2"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a709f8ac868a712fd74b0f3",
+      "column": 0,
+      "page": "Villarrobledo",
+      "engine_header": "",
+      "witnesses": [
+        "April",
+        "August",
+        "February",
+        "January",
+        "July"
+      ],
+      "case_id": "2349cb3c030df914"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70c0b0c868a712fd779bc2",
+      "column": 1,
+      "page": "List_of_contact_improvisation_festivals",
+      "engine_header": "When",
+      "witnesses": [
+        "April",
+        "August",
+        "February",
+        "January",
+        "July"
+      ],
+      "case_id": "395be3f3ea6b201b"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70d794c868a712fd79ab06",
+      "column": 2,
+      "page": "List_of_French_loanwords_in_Persian",
+      "engine_header": "English",
+      "witnesses": [
+        "April",
+        "August",
+        "February",
+        "January",
+        "July"
+      ],
+      "case_id": "72621d8150aa0f6a"
+    }
+  ],
+  "nobel-physics-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708abcc868a712fd72abb4",
+      "column": 0,
+      "page": "Kentucky_Derby",
+      "engine_header": "Year",
+      "witnesses": [
+        "1901",
+        "1902",
+        "1903",
+        "1904",
+        "1905"
+      ],
+      "case_id": "412a344dfc760a11"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708ae2c868a712fd72ae19",
+      "column": 0,
+      "page": "Port_Adelaide_Football_Club",
+      "engine_header": "Year",
+      "witnesses": [
+        "1901",
+        "1902",
+        "1903",
+        "1904",
+        "1905"
+      ],
+      "case_id": "4d28fb25bb35d7ad"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708aeac868a712fd72aeb1",
+      "column": 0,
+      "page": "Six_Nations_Championship",
+      "engine_header": "Year",
+      "witnesses": [
+        "1901",
+        "1902",
+        "1903",
+        "1904",
+        "1905"
+      ],
+      "case_id": "4ed720c23c66839e"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708b50c868a712fd72b54b",
+      "column": 0,
+      "page": "Timeline_of_United_States_history",
+      "engine_header": "Year",
+      "witnesses": [
+        "1901",
+        "1902",
+        "1903",
+        "1904",
+        "1905"
+      ],
+      "case_id": "95681fb644c81d24"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a708b73c868a712fd72b72d",
+      "column": 0,
+      "page": "Preakness_Stakes",
+      "engine_header": "Year",
+      "witnesses": [
+        "1901",
+        "1902",
+        "1903",
+        "1904",
+        "1905"
+      ],
+      "case_id": "30ba67344b7ae1ed"
+    }
+  ],
+  "theatres": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 0,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "Theatre Name",
+      "witnesses": [
+        "ACT Theatre",
+        "Actors Theatre of Louisville",
+        "Arena Stage",
+        "Berkeley Repertory Theatre"
+      ],
+      "case_id": "e3cd012a389c69c6"
+    },
+    {
+      "rank": 2,
+      "overlap": 2,
+      "table_id": "5a709370c868a712fd73591c",
+      "column": 1,
+      "page": "Regional_Theatre_Tony_Award",
+      "engine_header": "Theatre",
+      "witnesses": [
+        "Berkeley Repertory Theatre",
+        "Goodman Theatre"
+      ],
+      "case_id": "f199ca5a9322ff2b"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a709370c868a712fd73591a",
+      "column": 1,
+      "page": "Regional_Theatre_Tony_Award",
+      "engine_header": "Theatre",
+      "witnesses": [
+        "Arena Stage"
+      ],
+      "case_id": "7f05ed8ffefe8528"
+    },
+    {
+      "rank": 4,
+      "overlap": 1,
+      "table_id": "5a709370c868a712fd73591b",
+      "column": 1,
+      "page": "Regional_Theatre_Tony_Award",
+      "engine_header": "Theatre",
+      "witnesses": [
+        "Actors Theatre of Louisville"
+      ],
+      "case_id": "6c5c0133beb25d41"
+    },
+    {
+      "rank": 5,
+      "overlap": 1,
+      "table_id": "5a70965ac868a712fd73cdac",
+      "column": 1,
+      "page": "Anna_Deavere_Smith",
+      "engine_header": "Location",
+      "witnesses": [
+        "Berkeley Repertory Theatre"
+      ],
+      "case_id": "0f19536ede33d796"
+    }
+  ],
+  "baseball-teams": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708e06c868a712fd72e1cc",
+      "column": 0,
+      "page": "List_of_Major_League_Baseball_franchise_postseason_droughts",
+      "engine_header": "Team",
+      "witnesses": [
+        "Atlanta Braves",
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "ab314ac83c78f950"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a708fefc868a712fd730692",
+      "column": 3,
+      "page": "List_of_members_of_the_Baseball_Hall_of_Fame",
+      "engine_header": "Primary team",
+      "witnesses": [
+        "Atlanta Braves",
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "5dc9f54aea600370"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a70905fc868a712fd7311ae",
+      "column": 3,
+      "page": "List_of_Major_League_Baseball_stadiums",
+      "engine_header": "Team",
+      "witnesses": [
+        "Atlanta Braves",
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "7a09ffc1493ba5fe"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a70956cc868a712fd7392fe",
+      "column": 1,
+      "page": "Roberto_Clemente_Award",
+      "engine_header": "Team",
+      "witnesses": [
+        "Atlanta Braves",
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "2f61f5ba672c96f5"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a70969dc868a712fd73d402",
+      "column": 0,
+      "page": "Doubleday_Field",
+      "engine_header": "Winning Team",
+      "witnesses": [
+        "Atlanta Braves",
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "7522cd48f60450cd"
+    }
+  ],
+  "indie-developers": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 0,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "Developer",
+      "witnesses": [
+        "2D Boy",
+        "3G Studios",
+        "Klei Entertainment",
+        "Supergiant Games"
+      ],
+      "case_id": "071656d71e3c5384"
+    },
+    {
+      "rank": 2,
+      "overlap": 3,
+      "table_id": "5a70db76c868a712fd79e82e",
+      "column": 2,
+      "page": "List_of_Humble_Bundles",
+      "engine_header": "Developer",
+      "witnesses": [
+        "2D Boy",
+        "Klei Entertainment",
+        "Supergiant Games"
+      ],
+      "case_id": "a57be8fcedf48ea1"
+    },
+    {
+      "rank": 3,
+      "overlap": 2,
+      "table_id": "5a70ad78c868a712fd760619",
+      "column": 1,
+      "page": "List_of_Xbox_Live_Arcade_games",
+      "engine_header": "Developer(s)",
+      "witnesses": [
+        "Klei Entertainment",
+        "Supergiant Games"
+      ],
+      "case_id": "c0b1a67e6b88c688"
+    },
+    {
+      "rank": 4,
+      "overlap": 2,
+      "table_id": "5a70b5ddc868a712fd76c5d7",
+      "column": 1,
+      "page": "List_of_iOS_games",
+      "engine_header": "Developer(s)",
+      "witnesses": [
+        "2D Boy",
+        "Supergiant Games"
+      ],
+      "case_id": "e4194c1ded4fa21d"
+    },
+    {
+      "rank": 5,
+      "overlap": 2,
+      "table_id": "5a70c724c868a712fd7824a5",
+      "column": 2,
+      "page": "List_of_PlayStation_Vita_games_(A–L)",
+      "engine_header": "Developer(s)",
+      "witnesses": [
+        "Klei Entertainment",
+        "Supergiant Games"
+      ],
+      "case_id": "56f0ea384757fde9"
+    }
+  ],
+  "airlines": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708f2fc868a712fd72f81c",
+      "column": 1,
+      "page": "Flag_carrier",
+      "engine_header": "Airline",
+      "witnesses": [
+        "Air France",
+        "British Airways",
+        "Japan Airlines",
+        "Lufthansa",
+        "Qantas"
+      ],
+      "case_id": "d82be35aa0582a5d"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a70aa27c868a712fd75b3a4",
+      "column": 1,
+      "page": "List_of_airline_codes",
+      "engine_header": "Airline",
+      "witnesses": [
+        "Air France",
+        "British Airways",
+        "Japan Airlines",
+        "Lufthansa",
+        "Qantas"
+      ],
+      "case_id": "69aa553eef8f9f9a"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a70928dc868a712fd7343cd",
+      "column": 2,
+      "page": "List_of_James_Bond_vehicles",
+      "engine_header": "Owner",
+      "witnesses": [
+        "Air France",
+        "British Airways",
+        "Japan Airlines",
+        "Lufthansa"
+      ],
+      "case_id": "eccecea3aaece2aa"
+    },
+    {
+      "rank": 4,
+      "overlap": 4,
+      "table_id": "5a70a620c868a712fd755d36",
+      "column": 1,
+      "page": "Imphal_International_Airport",
+      "engine_header": "Destinations",
+      "witnesses": [
+        "Air France",
+        "British Airways",
+        "Japan Airlines",
+        "Lufthansa"
+      ],
+      "case_id": "91d6c96f278cc218"
+    },
+    {
+      "rank": 5,
+      "overlap": 4,
+      "table_id": "5a70ac0fc868a712fd75e0e6",
+      "column": 0,
+      "page": "List_of_Airbus_A380_orders_and_deliveries",
+      "engine_header": "Customer",
+      "witnesses": [
+        "Air France",
+        "British Airways",
+        "Lufthansa",
+        "Qantas"
+      ],
+      "case_id": "b97837c1c3de2510"
+    }
+  ],
+  "universities": [
+    {
+      "rank": 1,
+      "overlap": 5,
+      "table_id": "5a708f1bc868a712fd72f62a",
+      "column": 0,
+      "page": "List_of_Presidents_of_the_United_States_by_education",
+      "engine_header": "School",
+      "witnesses": [
+        "Columbia University",
+        "Harvard University",
+        "Princeton University",
+        "Stanford University",
+        "Yale University"
+      ],
+      "case_id": "4eed85aa7778ee7e"
+    },
+    {
+      "rank": 2,
+      "overlap": 5,
+      "table_id": "5a709936c868a712fd741030",
+      "column": 1,
+      "page": "List_of_engineering_schools",
+      "engine_header": "University",
+      "witnesses": [
+        "Columbia University",
+        "Harvard University",
+        "Princeton University",
+        "Stanford University",
+        "Yale University"
+      ],
+      "case_id": "a1cd0a1fc191e405"
+    },
+    {
+      "rank": 3,
+      "overlap": 5,
+      "table_id": "5a70996ac868a712fd7415b6",
+      "column": 0,
+      "page": "List_of_colleges_and_universities_in_the_United_States_by_endowment",
+      "engine_header": "Institution",
+      "witnesses": [
+        "Columbia University",
+        "Harvard University",
+        "Princeton University",
+        "Stanford University",
+        "Yale University"
+      ],
+      "case_id": "499973724aac38ec"
+    },
+    {
+      "rank": 4,
+      "overlap": 5,
+      "table_id": "5a70996ac868a712fd7415b7",
+      "column": 0,
+      "page": "List_of_colleges_and_universities_in_the_United_States_by_endowment",
+      "engine_header": "Institution",
+      "witnesses": [
+        "Columbia University",
+        "Harvard University",
+        "Princeton University",
+        "Stanford University",
+        "Yale University"
+      ],
+      "case_id": "c448f087eaae3590"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a70a6f3c868a712fd756c64",
+      "column": 1,
+      "page": "List_of_alumni_of_collegiate_a_cappella_groups",
+      "engine_header": "Institution",
+      "witnesses": [
+        "Columbia University",
+        "Harvard University",
+        "Princeton University",
+        "Stanford University",
+        "Yale University"
+      ],
+      "case_id": "314ab1370ebc2d24"
+    }
+  ],
+  "tech-companies": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a70db62c868a712fd79e667",
+      "column": 0,
+      "page": "List_of_multinationals_with_research_and_development_centres_in_Israel",
+      "engine_header": "Company",
+      "witnesses": [
+        "Apple",
+        "Google",
+        "IBM",
+        "Intel",
+        "Microsoft"
+      ],
+      "case_id": "bc36504fada7fee8"
+    },
+    {
+      "rank": 2,
+      "overlap": 4,
+      "table_id": "5a708b36c868a712fd72b382",
+      "column": 0,
+      "page": "Dow_Jones_Industrial_Average",
+      "engine_header": "Company",
+      "witnesses": [
+        "Apple",
+        "IBM",
+        "Intel",
+        "Microsoft"
+      ],
+      "case_id": "87d576d8d8ef44c0"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a7095b5c868a712fd73a1e7",
+      "column": 1,
+      "page": "List_of_collaborative_software",
+      "engine_header": "Creator",
+      "witnesses": [
+        "Google",
+        "IBM",
+        "Microsoft",
+        "Oracle"
+      ],
+      "case_id": "9c081757357bd090"
+    },
+    {
+      "rank": 4,
+      "overlap": 4,
+      "table_id": "5a709d92c868a712fd747dc9",
+      "column": 1,
+      "page": "Transistor_count",
+      "engine_header": "Designer",
+      "witnesses": [
+        "Apple",
+        "IBM",
+        "Intel",
+        "Oracle"
+      ],
+      "case_id": "8b2722a89031750d"
+    },
+    {
+      "rank": 5,
+      "overlap": 4,
+      "table_id": "5a70a2d8c868a712fd750c32",
+      "column": 1,
+      "page": "List_of_compilers",
+      "engine_header": "Author",
+      "witnesses": [
+        "IBM",
+        "Intel",
+        "Microsoft",
+        "Oracle"
+      ],
+      "case_id": "55f8d6ab763fab45"
+    }
+  ],
+  "football-clubs": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708bcec868a712fd72bd18",
+      "column": 0,
+      "page": "Double_(association_football)",
+      "engine_header": "Club",
+      "witnesses": [
+        "Ajax",
+        "Barcelona",
+        "Bayern Munich",
+        "Juventus",
+        "Liverpool"
+      ],
+      "case_id": "755b11549950227c"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a709202c868a712fd7334d8",
+      "column": 3,
+      "page": "FK_Austria_Wien",
+      "engine_header": "Club",
+      "witnesses": [
+        "Ajax",
+        "Barcelona",
+        "Bayern Munich",
+        "Juventus",
+        "Liverpool"
+      ],
+      "case_id": "43c2eadba6f2d15f"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a709781c868a712fd73ecc3",
+      "column": 0,
+      "page": "Deloitte_Football_Money_League",
+      "engine_header": "Club",
+      "witnesses": [
+        "Ajax",
+        "Barcelona",
+        "Bayern Munich",
+        "Juventus",
+        "Liverpool"
+      ],
+      "case_id": "502c60c59de1cc9a"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a709781c868a712fd73ecc4",
+      "column": 0,
+      "page": "Deloitte_Football_Money_League",
+      "engine_header": "Club",
+      "witnesses": [
+        "Ajax",
+        "Barcelona",
+        "Bayern Munich",
+        "Juventus",
+        "Liverpool"
+      ],
+      "case_id": "5e81dc95c833da42"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a709781c868a712fd73ecc5",
+      "column": 0,
+      "page": "Deloitte_Football_Money_League",
+      "engine_header": "Club",
+      "witnesses": [
+        "Ajax",
+        "Barcelona",
+        "Bayern Munich",
+        "Juventus",
+        "Liverpool"
+      ],
+      "case_id": "8296658cbaa9ece2"
+    }
+  ],
+  "space-agencies": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a708ac1c868a712fd72ac00",
+      "column": 1,
+      "page": "Lagrangian_point",
+      "engine_header": "Agency",
+      "witnesses": [
+        "ESA",
+        "ISRO",
+        "JAXA",
+        "NASA"
+      ],
+      "case_id": "b52a0f32be55862b"
+    },
+    {
+      "rank": 2,
+      "overlap": 4,
+      "table_id": "5a708e03c868a712fd72e1b7",
+      "column": 1,
+      "page": "Canadian_Space_Agency",
+      "engine_header": "Primary Agency",
+      "witnesses": [
+        "ESA",
+        "ISRO",
+        "JAXA",
+        "NASA"
+      ],
+      "case_id": "a61523f433f2c7b4"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a70af71c868a712fd763735",
+      "column": 1,
+      "page": "List_of_space_telescopes",
+      "engine_header": "Space Agency",
+      "witnesses": [
+        "CSA",
+        "ESA",
+        "ISRO",
+        "NASA"
+      ],
+      "case_id": "9bc42421948d84ec"
+    },
+    {
+      "rank": 4,
+      "overlap": 4,
+      "table_id": "5a70d174c868a712fd791a1f",
+      "column": 4,
+      "page": "List_of_spacecraft_with_electric_propulsion",
+      "engine_header": "Spacecraft customer",
+      "witnesses": [
+        "ESA",
+        "ISRO",
+        "JAXA",
+        "NASA"
+      ],
+      "case_id": "43fa0f4249f15acd"
+    },
+    {
+      "rank": 5,
+      "overlap": 3,
+      "table_id": "5a708ac1c868a712fd72abff",
+      "column": 1,
+      "page": "Lagrangian_point",
+      "engine_header": "Agency",
+      "witnesses": [
+        "CNSA",
+        "ESA",
+        "NASA"
+      ],
+      "case_id": "91f1af0088499844"
+    }
+  ],
+  "elementi": [
+    {
+      "rank": 1,
+      "overlap": 10,
+      "table_id": "5a708a87c868a712fd72a821",
+      "column": 2,
+      "page": "Chemical_element",
+      "engine_header": "Symbol",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "3e2444a30c42909b"
+    },
+    {
+      "rank": 2,
+      "overlap": 10,
+      "table_id": "5a709732c868a712fd73e212",
+      "column": 1,
+      "page": "List_of_chemical_elements",
+      "engine_header": "Sym",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "d7815beebb2efadf"
+    },
+    {
+      "rank": 3,
+      "overlap": 10,
+      "table_id": "5a70a4bfc868a712fd753e57",
+      "column": 0,
+      "page": "Electron_affinity_(data_page)",
+      "engine_header": "Element",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "e0262cffd295c671"
+    },
+    {
+      "rank": 4,
+      "overlap": 10,
+      "table_id": "5a70c8aec868a712fd78493d",
+      "column": 2,
+      "page": "List_of_world_production",
+      "engine_header": "Symbol",
+      "witnesses": [
+        "Au",
+        "C",
+        "Cl",
+        "Fe",
+        "H"
+      ],
+      "case_id": "5af49d4b74fff3d9"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a708b3cc868a712fd72b406",
+      "column": 2,
+      "page": "Standard_enthalpy_of_formation",
+      "engine_header": "Chemical formula",
+      "witnesses": [
+        "C",
+        "Cl",
+        "Fe",
+        "H",
+        "O"
+      ],
+      "case_id": "109236004f0c80a4"
+    }
+  ],
+  "pianeti": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708adac868a712fd72ad9e",
+      "column": 0,
+      "page": "Planet",
+      "engine_header": "Name",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "d6a3dc7b3bb81791"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708af2c868a712fd72af28",
+      "column": 0,
+      "page": "Sunlight",
+      "engine_header": "Planet or dwarf planet",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "c305767d8e2e62fc"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a708bd5c868a712fd72bdc5",
+      "column": 0,
+      "page": "Axial_tilt",
+      "engine_header": "Body",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "2d2a58198f025c7e"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a708e75c868a712fd72eb38",
+      "column": 0,
+      "page": "Astronomical_symbols",
+      "engine_header": "Name",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "b3b3300149967bfd"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a709008c868a712fd73084a",
+      "column": 0,
+      "page": "List_of_Solar_System_objects_by_size",
+      "engine_header": "Body",
+      "witnesses": [
+        "Earth",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "case_id": "851c7b1cbe693d99"
+    }
+  ],
+  "linguaggi": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a709018c868a712fd7309bd",
+      "column": 0,
+      "page": "Indentation_(typesetting)",
+      "engine_header": "Language",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "0729b37a10070645"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a709363c868a712fd735793",
+      "column": 0,
+      "page": "First-class_function",
+      "engine_header": "Language",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "0be9e80206dd080c"
+    },
+    {
+      "rank": 3,
+      "overlap": 8,
+      "table_id": "5a7096bec868a712fd73d6c9",
+      "column": 1,
+      "page": "Comparison_of_web_template_engines",
+      "engine_header": "Languages",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "6325dd98eaa27989"
+    },
+    {
+      "rank": 4,
+      "overlap": 8,
+      "table_id": "5a70acb9c868a712fd75f1e5",
+      "column": 0,
+      "page": "Comparison_of_programming_languages_(array)",
+      "engine_header": "Programming language",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "4ba2436f6a4f5619"
+    },
+    {
+      "rank": 5,
+      "overlap": 8,
+      "table_id": "5a70d272c868a712fd792d6e",
+      "column": 2,
+      "page": "Comparison_of_HTML_parsers",
+      "engine_header": "Implementation language(s)",
+      "witnesses": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "case_id": "328f1eb908ea751d"
+    }
+  ],
+  "ship-types": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 6,
+      "page": "List_of_museum_ships",
+      "engine_header": "Type",
+      "witnesses": [
+        "Aircraft carrier",
+        "Battleship",
+        "Destroyer",
+        "Frigate",
+        "Minesweeper"
+      ],
+      "case_id": "5f21ba335b7ec377"
+    },
+    {
+      "rank": 2,
+      "overlap": 5,
+      "table_id": "5a70af7fc868a712fd76383b",
+      "column": 1,
+      "page": "List_of_ships_of_the_Brazilian_Navy",
+      "engine_header": "Type",
+      "witnesses": [
+        "Aircraft carrier",
+        "Battleship",
+        "Destroyer",
+        "Frigate",
+        "Submarine"
+      ],
+      "case_id": "0ea311ffca92fe3d"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a70ba84c868a712fd77174e",
+      "column": 4,
+      "page": "National_Historic_Fleet",
+      "engine_header": "Type",
+      "witnesses": [
+        "Destroyer",
+        "Frigate",
+        "Minesweeper",
+        "Submarine"
+      ],
+      "case_id": "1416aabb15312eff"
+    },
+    {
+      "rank": 4,
+      "overlap": 4,
+      "table_id": "5a70c624c868a712fd780f7c",
+      "column": 1,
+      "page": "List_of_ships_sunk_by_submarines_by_death_toll",
+      "engine_header": "Type",
+      "witnesses": [
+        "Aircraft carrier",
+        "Battleship",
+        "Destroyer",
+        "Frigate"
+      ],
+      "case_id": "c6a88371f12a5ebd"
+    },
+    {
+      "rank": 5,
+      "overlap": 3,
+      "table_id": "5a708e32c868a712fd72e54b",
+      "column": 1,
+      "page": "List_of_ships_of_the_Royal_Australian_Navy",
+      "engine_header": "Type",
+      "witnesses": [
+        "Destroyer",
+        "Frigate",
+        "Minesweeper"
+      ],
+      "case_id": "10318a46782a1683"
+    }
+  ],
+  "si-units": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a70926ec868a712fd7340db",
+      "column": 0,
+      "page": "Mathematical_Alphanumeric_Symbols",
+      "engine_header": "Serif / Normal",
+      "witnesses": [
+        "A",
+        "J",
+        "K",
+        "N",
+        "m"
+      ],
+      "case_id": "a63b1853ad966914"
+    },
+    {
+      "rank": 2,
+      "overlap": 4,
+      "table_id": "5a708adac868a712fd72ad9f",
+      "column": 0,
+      "page": "Polish_language",
+      "engine_header": "Upper case",
+      "witnesses": [
+        "A",
+        "J",
+        "K",
+        "N"
+      ],
+      "case_id": "07dc20b93514660f"
+    },
+    {
+      "rank": 3,
+      "overlap": 4,
+      "table_id": "5a708b65c868a712fd72b603",
+      "column": 0,
+      "page": "NATO_phonetic_alphabet",
+      "engine_header": "Letter",
+      "witnesses": [
+        "A",
+        "J",
+        "K",
+        "N"
+      ],
+      "case_id": "22a6b78dae0368e2"
+    },
+    {
+      "rank": 4,
+      "overlap": 4,
+      "table_id": "5a708d3ac868a712fd72d229",
+      "column": 22,
+      "page": "Table_of_bases",
+      "engine_header": "",
+      "witnesses": [
+        "A",
+        "J",
+        "K",
+        "N"
+      ],
+      "case_id": "52d192a960b1058b"
+    },
+    {
+      "rank": 5,
+      "overlap": 4,
+      "table_id": "5a708d3ac868a712fd72d229",
+      "column": 23,
+      "page": "Table_of_bases",
+      "engine_header": "",
+      "witnesses": [
+        "A",
+        "J",
+        "K",
+        "N"
+      ],
+      "case_id": "751defbe156a04c4"
+    }
+  ],
+  "constellations": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708fcbc868a712fd730326",
+      "column": 1,
+      "page": "List_of_multiplanetary_systems",
+      "engine_header": "Constellation",
+      "witnesses": [
+        "Andromeda",
+        "Cassiopeia",
+        "Cygnus",
+        "Draco",
+        "Lyra"
+      ],
+      "case_id": "dc22efd36cdbc9fb"
+    },
+    {
+      "rank": 2,
+      "overlap": 6,
+      "table_id": "5a70900cc868a712fd730891",
+      "column": 0,
+      "page": "List_of_proper_names_of_stars",
+      "engine_header": "Constellation",
+      "witnesses": [
+        "Andromeda",
+        "Cassiopeia",
+        "Cygnus",
+        "Draco",
+        "Lyra"
+      ],
+      "case_id": "82dce60622beedfc"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a70916fc868a712fd73257c",
+      "column": 1,
+      "page": "List_of_variable_stars",
+      "engine_header": "Constellation",
+      "witnesses": [
+        "Andromeda",
+        "Cassiopeia",
+        "Cygnus",
+        "Draco",
+        "Lyra"
+      ],
+      "case_id": "f6b24717bfcdaa15"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a70c6fcc868a712fd7821b8",
+      "column": 1,
+      "page": "List_of_exoplanetary_host_stars",
+      "engine_header": "Constellation",
+      "witnesses": [
+        "Andromeda",
+        "Cassiopeia",
+        "Cygnus",
+        "Draco",
+        "Lyra"
+      ],
+      "case_id": "b885dfcf7c27e927"
+    },
+    {
+      "rank": 5,
+      "overlap": 6,
+      "table_id": "5a70d51ac868a712fd796f0b",
+      "column": 1,
+      "page": "88_modern_constellations_in_different_languages",
+      "engine_header": "Latin",
+      "witnesses": [
+        "Andromeda",
+        "Cassiopeia",
+        "Cygnus",
+        "Draco",
+        "Lyra"
+      ],
+      "case_id": "334a2142b7310983"
+    }
+  ],
+  "mineral-names": [
+    {
+      "rank": 1,
+      "overlap": 2,
+      "table_id": "5a70a39bc868a712fd751fac",
+      "column": 0,
+      "page": "Mining_in_Iran",
+      "engine_header": "Name",
+      "witnesses": [
+        "Feldspar",
+        "Gypsum"
+      ],
+      "case_id": "e57797d8acca6773"
+    },
+    {
+      "rank": 2,
+      "overlap": 1,
+      "table_id": "5a708b3cc868a712fd72b406",
+      "column": 0,
+      "page": "Standard_enthalpy_of_formation",
+      "engine_header": "Species",
+      "witnesses": [
+        "Pyrite"
+      ],
+      "case_id": "2d50f2a3c61f5729"
+    },
+    {
+      "rank": 3,
+      "overlap": 1,
+      "table_id": "5a708fc6c868a712fd7302da",
+      "column": 0,
+      "page": "List_of_English_words_of_Polish_origin",
+      "engine_header": "Word",
+      "witnesses": [
+        "Quartz"
+      ],
+      "case_id": "55b07471f244f88c"
+    },
+    {
+      "rank": 4,
+      "overlap": 1,
+      "table_id": "5a709179c868a712fd732620",
+      "column": 0,
+      "page": "List_of_football_clubs_in_India",
+      "engine_header": "Club",
+      "witnesses": [
+        "Quartz"
+      ],
+      "case_id": "2a15dab66943d018"
+    },
+    {
+      "rank": 5,
+      "overlap": 1,
+      "table_id": "5a709320c868a712fd7351f7",
+      "column": 1,
+      "page": "Lake_Shore_and_Michigan_Southern_Railway",
+      "engine_header": "City",
+      "witnesses": [
+        "Gypsum"
+      ],
+      "case_id": "ad0e96f15f796acf"
+    }
+  ],
+  "aircraft-models": [
+    {
+      "rank": 1,
+      "overlap": 3,
+      "table_id": "5a70deb5c868a712fd7a3388",
+      "column": 2,
+      "page": "List_of_wheel-well_stowaway_flights",
+      "engine_header": "Aircraft",
+      "witnesses": [
+        "Airbus A320",
+        "Boeing 737",
+        "Boeing 747"
+      ],
+      "case_id": "f6cd5bfd9ac4e030"
+    },
+    {
+      "rank": 2,
+      "overlap": 2,
+      "table_id": "5a708cd8c868a712fd72cb78",
+      "column": 0,
+      "page": "Wide-body_aircraft",
+      "engine_header": "Model",
+      "witnesses": [
+        "Airbus A380",
+        "Boeing 747"
+      ],
+      "case_id": "fc839ed83ebb3978"
+    },
+    {
+      "rank": 3,
+      "overlap": 2,
+      "table_id": "5a708fe0c868a712fd73054d",
+      "column": 0,
+      "page": "Royal_Saudi_Air_Force",
+      "engine_header": "Aircraft",
+      "witnesses": [
+        "Boeing 737",
+        "Boeing 747"
+      ],
+      "case_id": "d8d25a43fdac8534"
+    },
+    {
+      "rank": 4,
+      "overlap": 2,
+      "table_id": "5a7098b7c868a712fd74051f",
+      "column": 0,
+      "page": "Republic_of_Korea_Air_Force",
+      "engine_header": "Type",
+      "witnesses": [
+        "Boeing 737",
+        "Boeing 747"
+      ],
+      "case_id": "3d910a218d9adc81"
+    },
+    {
+      "rank": 5,
+      "overlap": 2,
+      "table_id": "5a70a638c868a712fd755f2c",
+      "column": 2,
+      "page": "List_of_aircraft_structural_failures",
+      "engine_header": "Aircraft",
+      "witnesses": [
+        "Boeing 737",
+        "Boeing 747"
+      ],
+      "case_id": "44cf0529c86440db"
+    }
+  ]
+}

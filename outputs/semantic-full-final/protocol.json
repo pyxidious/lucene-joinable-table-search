@@ -1,0 +1,577 @@
+{
+  "seed": 5102026,
+  "cutoffs": [
+    1,
+    3,
+    5
+  ],
+  "full_corpus": {
+    "tables": 550271,
+    "columns": 2355380
+  },
+  "queries": [
+    {
+      "id": "citta-usa",
+      "category": "geographic_names",
+      "goal": "Add a US state, coordinates, population or area to US city names.",
+      "values": [
+        "New York",
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "San Francisco",
+        "Seattle",
+        "Philadelphia"
+      ]
+    },
+    {
+      "id": "museum-cities-qualified",
+      "category": "geographic_names",
+      "goal": "Find preserved naval vessels and their museums by US city and state.",
+      "values": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ]
+    },
+    {
+      "id": "nordic-cities",
+      "category": "geographic_names",
+      "goal": "Add airport names used by Scandinavian Airlines to Nordic destination cities.",
+      "values": [
+        "Stockholm",
+        "Oslo",
+        "Copenhagen",
+        "Aalborg",
+        "Aarhus",
+        "Bergen"
+      ]
+    },
+    {
+      "id": "south-american-capitals",
+      "category": "geographic_names",
+      "goal": "Add current city population or coordinates to South American national capitals.",
+      "values": [
+        "Lima",
+        "Bogot?",
+        "Santiago",
+        "Quito",
+        "Montevideo",
+        "Asunci?n"
+      ]
+    },
+    {
+      "id": "japanese-cities",
+      "category": "geographic_names",
+      "goal": "Add prefecture or municipal population to Japanese cities.",
+      "values": [
+        "Tokyo",
+        "Osaka",
+        "Kyoto",
+        "Nagoya",
+        "Kobe",
+        "Sapporo"
+      ]
+    },
+    {
+      "id": "european-rivers",
+      "category": "geographic_names",
+      "goal": "Add river length, drainage basin or mouth to European river names.",
+      "values": [
+        "Danube",
+        "Rhine",
+        "Seine",
+        "Thames",
+        "Elbe",
+        "Po",
+        "Loire"
+      ]
+    },
+    {
+      "id": "canadian-cities",
+      "category": "geographic_names",
+      "goal": "Add Canadian province or territory to Canadian cities.",
+      "values": [
+        "Toronto",
+        "Vancouver",
+        "Calgary",
+        "Edmonton",
+        "Ottawa",
+        "Winnipeg"
+      ]
+    },
+    {
+      "id": "african-countries",
+      "category": "geographic_names",
+      "goal": "Add capital, currency or population to African country names.",
+      "values": [
+        "Kenya",
+        "Ghana",
+        "Morocco",
+        "Ethiopia",
+        "Senegal",
+        "Tunisia"
+      ]
+    },
+    {
+      "id": "iso-paesi",
+      "category": "codes_and_identifiers",
+      "goal": "Expand ISO 3166-1 alpha-2 country codes to names, continents or currencies.",
+      "values": [
+        "US",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "JP",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "id": "sigle-stati-usa",
+      "category": "codes_and_identifiers",
+      "goal": "Add a US state name, capital, population or area by postal abbreviation.",
+      "values": [
+        "CA",
+        "NY",
+        "TX",
+        "FL",
+        "IL",
+        "PA",
+        "OH",
+        "WA"
+      ]
+    },
+    {
+      "id": "aeroporti-iata",
+      "category": "codes_and_identifiers",
+      "goal": "Add an airport name, served city, country or coordinates by IATA airport code.",
+      "values": [
+        "JFK",
+        "LAX",
+        "LHR",
+        "CDG",
+        "FCO",
+        "HND",
+        "SFO",
+        "ORD"
+      ]
+    },
+    {
+      "id": "currency-codes",
+      "category": "codes_and_identifiers",
+      "goal": "Map ISO 4217 currency codes to the currency name or issuing jurisdiction.",
+      "values": [
+        "USD",
+        "EUR",
+        "GBP",
+        "JPY",
+        "CAD",
+        "CHF",
+        "AUD"
+      ]
+    },
+    {
+      "id": "language-codes",
+      "category": "codes_and_identifiers",
+      "goal": "Map ISO 639-1 language codes to language names or families.",
+      "values": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ar"
+      ]
+    },
+    {
+      "id": "airport-icao",
+      "category": "codes_and_identifiers",
+      "goal": "Add airport names, served cities or coordinates by ICAO airport code.",
+      "values": [
+        "KJFK",
+        "KLAX",
+        "EGLL",
+        "LFPG",
+        "LIRF",
+        "RJTT"
+      ]
+    },
+    {
+      "id": "stock-tickers",
+      "category": "codes_and_identifiers",
+      "goal": "Add company name or sector to US-listed stock ticker symbols.",
+      "values": [
+        "AAPL",
+        "MSFT",
+        "AMZN",
+        "NVDA",
+        "TSLA",
+        "META"
+      ]
+    },
+    {
+      "id": "baseball-positions",
+      "category": "codes_and_identifiers",
+      "goal": "Expand baseball fielding position abbreviations or add fielding responsibilities.",
+      "values": [
+        "P",
+        "C",
+        "1B",
+        "2B",
+        "3B",
+        "SS",
+        "OF"
+      ]
+    },
+    {
+      "id": "anni-disoccupazione",
+      "category": "temporal_keys",
+      "goal": "Find the annual national unemployment rate of the United States by calendar year.",
+      "values": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ]
+    },
+    {
+      "id": "baseball-years",
+      "category": "temporal_keys",
+      "goal": "Find the MLB League Championship Series winners or losers by season year.",
+      "values": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ]
+    },
+    {
+      "id": "summer-olympic-years",
+      "category": "temporal_keys",
+      "goal": "Add Summer Olympic host cities or countries by Games edition year.",
+      "values": [
+        "1988",
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2012",
+        "2016"
+      ]
+    },
+    {
+      "id": "world-cup-years",
+      "category": "temporal_keys",
+      "goal": "Find the FIFA men's World Cup champions or host countries by tournament year.",
+      "values": [
+        "1986",
+        "1990",
+        "1994",
+        "1998",
+        "2002",
+        "2006",
+        "2010",
+        "2014"
+      ]
+    },
+    {
+      "id": "leap-days",
+      "category": "temporal_keys",
+      "goal": "Add observable historical events or births dated specifically on February 29.",
+      "values": [
+        "February 29",
+        "29 February",
+        "Feb 29",
+        "02-29"
+      ]
+    },
+    {
+      "id": "us-election-years",
+      "category": "temporal_keys",
+      "goal": "Find the winning US presidential candidate or electoral college totals by election year.",
+      "values": [
+        "1992",
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2012",
+        "2016",
+        "2020"
+      ]
+    },
+    {
+      "id": "months",
+      "category": "temporal_keys",
+      "goal": "Add the calendar order or common-year length of Gregorian months.",
+      "values": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "id": "nobel-physics-years",
+      "category": "temporal_keys",
+      "goal": "Find Nobel Prize in Physics laureates or citations by prize year.",
+      "values": [
+        "1901",
+        "1902",
+        "1903",
+        "1904",
+        "1905",
+        "1906",
+        "1907",
+        "1908"
+      ]
+    },
+    {
+      "id": "theatres",
+      "category": "organizations",
+      "goal": "Add city or state to named US resident theatre companies.",
+      "values": [
+        "ACT Theatre",
+        "Actors Theatre of Louisville",
+        "Arena Stage",
+        "Berkeley Repertory Theatre",
+        "Goodman Theatre"
+      ]
+    },
+    {
+      "id": "baseball-teams",
+      "category": "organizations",
+      "goal": "Find championship series seasons or opponents for MLB teams.",
+      "values": [
+        "New York Mets",
+        "Atlanta Braves",
+        "Baltimore Orioles",
+        "Boston Red Sox",
+        "Los Angeles Dodgers",
+        "New York Yankees"
+      ]
+    },
+    {
+      "id": "indie-developers",
+      "category": "organizations",
+      "goal": "Add headquarters city or notable games to independent game developer names.",
+      "values": [
+        "2D Boy",
+        "3G Studios",
+        "Supergiant Games",
+        "Klei Entertainment",
+        "Team Cherry"
+      ]
+    },
+    {
+      "id": "airlines",
+      "category": "organizations",
+      "goal": "Add a headquarters country or airline code to commercial carriers.",
+      "values": [
+        "Scandinavian Airlines",
+        "Lufthansa",
+        "Air France",
+        "British Airways",
+        "Japan Airlines",
+        "Qantas"
+      ]
+    },
+    {
+      "id": "universities",
+      "category": "organizations",
+      "goal": "Add campus city or founding year to US university names.",
+      "values": [
+        "Harvard University",
+        "Stanford University",
+        "Princeton University",
+        "Yale University",
+        "Columbia University"
+      ]
+    },
+    {
+      "id": "tech-companies",
+      "category": "organizations",
+      "goal": "Add founding year, headquarters or founders to technology company names.",
+      "values": [
+        "Apple",
+        "Microsoft",
+        "Google",
+        "IBM",
+        "Oracle",
+        "Intel"
+      ]
+    },
+    {
+      "id": "football-clubs",
+      "category": "organizations",
+      "goal": "Add stadium, city or league to European association football clubs.",
+      "values": [
+        "Barcelona",
+        "Real Madrid",
+        "Bayern Munich",
+        "Liverpool",
+        "Juventus",
+        "Ajax"
+      ]
+    },
+    {
+      "id": "space-agencies",
+      "category": "organizations",
+      "goal": "Expand national or multinational space agency abbreviations and add the sponsoring jurisdiction.",
+      "values": [
+        "NASA",
+        "ESA",
+        "JAXA",
+        "ISRO",
+        "CNSA",
+        "CSA"
+      ]
+    },
+    {
+      "id": "elementi",
+      "category": "science_and_technology",
+      "goal": "Add the element name, atomic number, mass or chemical properties by element symbol.",
+      "values": [
+        "H",
+        "He",
+        "Li",
+        "C",
+        "N",
+        "O",
+        "Na",
+        "Cl",
+        "Fe",
+        "Au"
+      ]
+    },
+    {
+      "id": "pianeti",
+      "category": "science_and_technology",
+      "goal": "Add mass, radius, orbital period or satellite count to Solar System planet names.",
+      "values": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ]
+    },
+    {
+      "id": "linguaggi",
+      "category": "science_and_technology",
+      "goal": "Add paradigm, typing, introduction year or implementation to programming language names.",
+      "values": [
+        "Python",
+        "Java",
+        "C",
+        "C++",
+        "Ruby",
+        "Perl",
+        "PHP",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "ship-types",
+      "category": "science_and_technology",
+      "goal": "Find preserved naval vessels or museums by ship type.",
+      "values": [
+        "Minesweeper",
+        "Submarine",
+        "Destroyer",
+        "Aircraft carrier",
+        "Battleship",
+        "Frigate"
+      ]
+    },
+    {
+      "id": "si-units",
+      "category": "science_and_technology",
+      "goal": "Add the measured quantity or SI base-unit expression to SI unit symbols.",
+      "values": [
+        "m",
+        "s",
+        "kg",
+        "A",
+        "K",
+        "mol",
+        "cd",
+        "N",
+        "Pa",
+        "J"
+      ]
+    },
+    {
+      "id": "constellations",
+      "category": "science_and_technology",
+      "goal": "Add the IAU abbreviation, area or brightest star to astronomical constellation names.",
+      "values": [
+        "Orion",
+        "Andromeda",
+        "Cassiopeia",
+        "Lyra",
+        "Cygnus",
+        "Draco"
+      ]
+    },
+    {
+      "id": "mineral-names",
+      "category": "science_and_technology",
+      "goal": "Add chemical formula, Mohs hardness or crystal system to mineral names.",
+      "values": [
+        "Quartz",
+        "Calcite",
+        "Feldspar",
+        "Gypsum",
+        "Halite",
+        "Fluorite",
+        "Pyrite"
+      ]
+    },
+    {
+      "id": "aircraft-models",
+      "category": "science_and_technology",
+      "goal": "Add manufacturer, range or seating capacity to commercial aircraft model names.",
+      "values": [
+        "Boeing 737",
+        "Boeing 747",
+        "Airbus A320",
+        "Airbus A380",
+        "Embraer E190"
+      ]
+    }
+  ],
+  "subset_queries": [
+    "citta-usa",
+    "museum-cities-qualified",
+    "iso-paesi",
+    "sigle-stati-usa",
+    "anni-disoccupazione",
+    "baseball-years",
+    "theatres",
+    "baseball-teams",
+    "ship-types",
+    "linguaggi"
+  ]
+}

@@ -4,5 +4,10 @@
 
 __pycache__/
 
+
+.venv
 IMPLEMENTATION_REPORT.md
 HUMAN_EVALUATION.md
+ENVIRONMENT_SETUP_REPORT.md
+
+data/mentor/tables.tar.gz
