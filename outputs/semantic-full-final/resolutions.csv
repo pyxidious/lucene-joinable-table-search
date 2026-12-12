@@ -1,0 +1,8 @@
+﻿case_id,votes,label,reason
+0980056d0f221c8f,"{""annotator_1"": ""0"", ""annotator_2"": ""1"", ""annotator_3"": ""0"", ""annotator_4"": ""0""}",0,"Country population, not city population."
+499973724aac38ec,"{""annotator_1"": ""0"", ""annotator_2"": ""0"", ""annotator_3"": ""uncertain"", ""annotator_4"": ""0""}",0,"Endowments, not campus or founding data."
+55714f79a556cc74,"{""annotator_3"": ""uncertain""}",0,No province or territory shown.
+6f7278ba5afe31b9,"{""annotator_1"": ""0"", ""annotator_2"": ""0"", ""annotator_3"": ""uncertain"", ""annotator_4"": ""0""}",0,"Observed holiday, not the event date."
+82dce60622beedfc,"{""annotator_4"": ""uncertain""}",0,No brightest star or requested attribute identified.
+bc36504fada7fee8,"{""annotator_3"": ""uncertain""}",0,No explicit headquarters or founding data.
+d82be35aa0582a5d,"{""annotator_3"": ""uncertain""}",0,Flag country does not establish headquarters.

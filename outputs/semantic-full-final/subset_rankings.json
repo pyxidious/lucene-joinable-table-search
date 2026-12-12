@@ -1,0 +1,297 @@
+{
+  "citta-usa": [
+    {
+      "rank": 1,
+      "overlap": 7,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 3,
+      "page": "List_of_museum_ships",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "fbaed73da8100be4"
+    },
+    {
+      "rank": 2,
+      "overlap": 7,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 1,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "case_id": "38783cd4c2ae3f02"
+    },
+    {
+      "rank": 3,
+      "overlap": 6,
+      "table_id": "5a708af2c868a712fd72af30",
+      "column": 0,
+      "page": "Semi-Automatic_Ground_Environment",
+      "engine_header": "Sector",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "case_id": "30ddd9161e8557fc"
+    },
+    {
+      "rank": 4,
+      "overlap": 6,
+      "table_id": "5a70948ac868a712fd73797a",
+      "column": 1,
+      "page": "List_of_indie_game_developers",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "case_id": "cfd9cb02cc2592c7"
+    },
+    {
+      "rank": 5,
+      "overlap": 5,
+      "table_id": "5a709701c868a712fd73ddc3",
+      "column": 0,
+      "page": "Scandinavian_Airlines_destinations",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston",
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "case_id": "540169f8c3e06b76"
+    }
+  ],
+  "museum-cities-qualified": [
+    {
+      "rank": 1,
+      "overlap": 5,
+      "table_id": "5a70aba0c868a712fd75d598",
+      "column": 0,
+      "page": "November_Project",
+      "engine_header": "City",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "a38037277d4633d3"
+    },
+    {
+      "rank": 2,
+      "overlap": 5,
+      "table_id": "5a70b3c4c868a712fd769c00",
+      "column": 0,
+      "page": "Megabus_(North_America)",
+      "engine_header": "Terminal A",
+      "witnesses": [
+        "Boston, MA",
+        "Chicago, IL",
+        "Los Angeles, CA",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "case_id": "39afde39760c53e3"
+    }
+  ],
+  "iso-paesi": [
+    {
+      "rank": 1,
+      "overlap": 2,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 2,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "DE"
+      ],
+      "case_id": "4bf02d608efc2d5a"
+    }
+  ],
+  "sigle-stati-usa": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 2,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "State",
+      "witnesses": [
+        "CA",
+        "FL",
+        "IL",
+        "NY",
+        "OH"
+      ],
+      "case_id": "509954f456198983"
+    }
+  ],
+  "anni-disoccupazione": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "94c1d00e7619657e"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "31d591def4ad10f0"
+    }
+  ],
+  "baseball-years": [
+    {
+      "rank": 1,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 0,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "b330afef391ff45b"
+    },
+    {
+      "rank": 2,
+      "overlap": 8,
+      "table_id": "5a708a7bc868a712fd72a767",
+      "column": 0,
+      "page": "American_League_Championship_Series",
+      "engine_header": "Year",
+      "witnesses": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "case_id": "6392c1b761cccf3f"
+    }
+  ],
+  "theatres": [
+    {
+      "rank": 1,
+      "overlap": 4,
+      "table_id": "5a709105c868a712fd731f7c",
+      "column": 0,
+      "page": "League_of_Resident_Theatres",
+      "engine_header": "Theatre Name",
+      "witnesses": [
+        "ACT Theatre",
+        "Actors Theatre of Louisville",
+        "Arena Stage",
+        "Berkeley Repertory Theatre"
+      ],
+      "case_id": "e3cd012a389c69c6"
+    }
+  ],
+  "baseball-teams": [
+    {
+      "rank": 1,
+      "overlap": 3,
+      "table_id": "5a708a7bc868a712fd72a766",
+      "column": 1,
+      "page": "National_League_Championship_Series",
+      "engine_header": "Winner",
+      "witnesses": [
+        "Atlanta Braves",
+        "Los Angeles Dodgers",
+        "New York Mets"
+      ],
+      "case_id": "8249ed5da8abefef"
+    },
+    {
+      "rank": 2,
+      "overlap": 2,
+      "table_id": "5a708a7cc868a712fd72a768",
+      "column": 2,
+      "page": "American_League_Division_Series",
+      "engine_header": "Loser",
+      "witnesses": [
+        "Boston Red Sox",
+        "New York Yankees"
+      ],
+      "case_id": "3c76ec958cbc8809"
+    }
+  ],
+  "ship-types": [
+    {
+      "rank": 1,
+      "overlap": 6,
+      "table_id": "5a708d01c868a712fd72ce6e",
+      "column": 6,
+      "page": "List_of_museum_ships",
+      "engine_header": "Type",
+      "witnesses": [
+        "Aircraft carrier",
+        "Battleship",
+        "Destroyer",
+        "Frigate",
+        "Minesweeper"
+      ],
+      "case_id": "5f21ba335b7ec377"
+    }
+  ],
+  "linguaggi": [
+    {
+      "rank": 1,
+      "overlap": 1,
+      "table_id": "5a708a7cc868a712fd72a76b",
+      "column": 3,
+      "page": "Major_League_Baseball_Rookie_of_the_Year_Award",
+      "engine_header": "Position",
+      "witnesses": [
+        "C"
+      ],
+      "case_id": "1bd0dcc79c64bf9d"
+    }
+  ]
+}

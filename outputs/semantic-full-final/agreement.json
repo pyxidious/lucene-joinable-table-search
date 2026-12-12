@@ -1,0 +1,12 @@
+{
+  "shared_cases": 40,
+  "raters": 4,
+  "category_counts": {
+    "0": 133,
+    "1": 25,
+    "uncertain": 2
+  },
+  "observed_agreement": 0.9625,
+  "chance_agreement": 0.715546875,
+  "fleiss_kappa": 0.8681680856907443
+}

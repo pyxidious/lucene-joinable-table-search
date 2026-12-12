@@ -123,8 +123,11 @@ def export_workbooks(directory, cases, run_hash):
 
 def read_votes(directory, cases, run_hash):
     votes = defaultdict(dict)
+    # The workbooks directory can contain both blank templates and human responses.
+    # Never fall back to a blank template if a human response is missing.
+    suffix = "_human" if directory.name.lower() == "workbooks" else ""
     for annotator, ids in cases["assignments"].items():
-        filename = directory / f"{annotator}.xlsx"
+        filename = directory / f"{annotator}{suffix}.xlsx"
         book = load_workbook(filename, read_only=True)
         try:
             if SHEET not in book.sheetnames:

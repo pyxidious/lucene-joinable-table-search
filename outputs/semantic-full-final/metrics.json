@@ -1,0 +1,479 @@
+{
+  "corpus_kind": "full",
+  "cutoffs": [
+    1,
+    3,
+    5
+  ],
+  "full_retrieval": {
+    "queries": 40,
+    "macro": {
+      "precision_at_1": 0.45,
+      "precision_at_3": 0.3833333333333333,
+      "precision_at_5": 0.325,
+      "mrr_at_5": 0.5104166666666666
+    },
+    "by_category": {
+      "geographic_names": {
+        "precision_at_1": 0.25,
+        "precision_at_3": 0.41666666666666663,
+        "precision_at_5": 0.375,
+        "mrr_at_5": 0.4583333333333333
+      },
+      "codes_and_identifiers": {
+        "precision_at_1": 0.75,
+        "precision_at_3": 0.5416666666666666,
+        "precision_at_5": 0.45,
+        "mrr_at_5": 0.75
+      },
+      "temporal_keys": {
+        "precision_at_1": 0.25,
+        "precision_at_3": 0.16666666666666666,
+        "precision_at_5": 0.15,
+        "mrr_at_5": 0.28125
+      },
+      "organizations": {
+        "precision_at_1": 0.5,
+        "precision_at_3": 0.41666666666666663,
+        "precision_at_5": 0.325,
+        "mrr_at_5": 0.5625
+      },
+      "science_and_technology": {
+        "precision_at_1": 0.5,
+        "precision_at_3": 0.375,
+        "precision_at_5": 0.325,
+        "mrr_at_5": 0.5
+      }
+    },
+    "per_query": {
+      "citta-usa": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0
+      },
+      "museum-cities-qualified": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "nordic-cities": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2
+      },
+      "south-american-capitals": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.5,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4
+      },
+      "japanese-cities": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "european-rivers": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.4
+      },
+      "canadian-cities": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.6
+      },
+      "african-countries": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.5,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4
+      },
+      "iso-paesi": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 0.8
+      },
+      "sigle-stati-usa": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "aeroporti-iata": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2
+      },
+      "currency-codes": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.8
+      },
+      "language-codes": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 0.6
+      },
+      "airport-icao": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0
+      },
+      "stock-tickers": {
+        "retrieved": 2,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2
+      },
+      "baseball-positions": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "anni-disoccupazione": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "baseball-years": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4
+      },
+      "summer-olympic-years": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.25,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.2
+      },
+      "world-cup-years": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "leap-days": {
+        "retrieved": 4,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.6
+      },
+      "us-election-years": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "months": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "nobel-physics-years": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "theatres": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 0.8
+      },
+      "baseball-teams": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2
+      },
+      "indie-developers": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0
+      },
+      "airlines": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.5,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2
+      },
+      "universities": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4
+      },
+      "tech-companies": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "football-clubs": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "space-agencies": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "elementi": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0
+      },
+      "pianeti": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.4
+      },
+      "linguaggi": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "ship-types": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 0.8
+      },
+      "si-units": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "constellations": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "mineral-names": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4
+      },
+      "aircraft-models": {
+        "retrieved": 5,
+        "reciprocal_rank_at_5": 0.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      }
+    }
+  },
+  "controlled_subset": {
+    "queries": 10,
+    "columns": 20,
+    "queries_with_relevant_candidates": 6,
+    "macro": {
+      "precision_at_1": 0.5,
+      "precision_at_3": 0.2333333333333333,
+      "precision_at_5": 0.16,
+      "recall_at_1": 0.5888888888888889,
+      "recall_at_3": 0.6777777777777778,
+      "recall_at_5": 0.7111111111111111,
+      "f1_at_1": 0.3833333333333333,
+      "f1_at_3": 0.26666666666666666,
+      "f1_at_5": 0.21
+    },
+    "per_query": {
+      "citta-usa": {
+        "retrieved": 5,
+        "relevant_candidates": 5,
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.2,
+        "f1_at_1": 0.3333333333333333,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 0.4,
+        "f1_at_3": 0.5,
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.6,
+        "f1_at_5": 0.6
+      },
+      "museum-cities-qualified": {
+        "retrieved": 2,
+        "relevant_candidates": 1,
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "f1_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "f1_at_5": 0.0
+      },
+      "iso-paesi": {
+        "retrieved": 1,
+        "relevant_candidates": 0,
+        "precision_at_1": 0.0,
+        "recall_at_1": null,
+        "f1_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": null,
+        "f1_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": null,
+        "f1_at_5": 0.0
+      },
+      "sigle-stati-usa": {
+        "retrieved": 1,
+        "relevant_candidates": 0,
+        "precision_at_1": 0.0,
+        "recall_at_1": null,
+        "f1_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": null,
+        "f1_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": null,
+        "f1_at_5": 0.0
+      },
+      "anni-disoccupazione": {
+        "retrieved": 2,
+        "relevant_candidates": 0,
+        "precision_at_1": 0.0,
+        "recall_at_1": null,
+        "f1_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": null,
+        "f1_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": null,
+        "f1_at_5": 0.0
+      },
+      "baseball-years": {
+        "retrieved": 2,
+        "relevant_candidates": 3,
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333333333333333,
+        "f1_at_1": 0.5,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_3": 0.6666666666666666,
+        "f1_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6666666666666666,
+        "f1_at_5": 0.5
+      },
+      "theatres": {
+        "retrieved": 1,
+        "relevant_candidates": 1,
+        "precision_at_1": 1.0,
+        "recall_at_1": 1.0,
+        "f1_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "f1_at_3": 0.5,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333333333333333
+      },
+      "baseball-teams": {
+        "retrieved": 2,
+        "relevant_candidates": 1,
+        "precision_at_1": 1.0,
+        "recall_at_1": 1.0,
+        "f1_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "f1_at_3": 0.5,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333333333333333
+      },
+      "ship-types": {
+        "retrieved": 1,
+        "relevant_candidates": 1,
+        "precision_at_1": 1.0,
+        "recall_at_1": 1.0,
+        "f1_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "f1_at_3": 0.5,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.3333333333333333
+      },
+      "linguaggi": {
+        "retrieved": 1,
+        "relevant_candidates": 0,
+        "precision_at_1": 0.0,
+        "recall_at_1": null,
+        "f1_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": null,
+        "f1_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": null,
+        "f1_at_5": 0.0
+      }
+    }
+  }
+}
