@@ -13,9 +13,7 @@ import tempfile
 import unicodedata
 
 
-RANK = re.compile(r"^\s*(\d+)\. overlap=(\d+) colonna=(.+?)\[(\d+)\] pagina=")
 OID = re.compile(rb'^\s*\{"_id"\s*:\s*\{"\$oid"\s*:\s*"([0-9a-f]{24})"')
-DECODER = json.JSONDecoder()
 WHITE_SPACE = "\u0009\u000a\u000b\u000c\u000d\u0020\u0085\u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000"
 SURROGATES = dict.fromkeys(range(0xD800, 0xE000), 0xFFFD)
 
@@ -25,30 +23,26 @@ def normalize(value):
 
 
 def save(file, value):
-    file.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    file.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+def search(java, jar, index, values, k, query_file):
+    save(query_file, values)
+    result = subprocess.run([java, "-Xmx1g", "-jar", str(jar), "search-json", str(index),
+                             str(query_file), str(k)], capture_output=True)
+    if result.returncode:
+        raise ValueError(f"search-json failed ({result.returncode}): "
+                         f"{result.stderr.decode('utf-8', errors='replace').strip()}")
+    response = json.loads(result.stdout.decode("utf-8"))
+    rows = response["hits"]
+    if ([row["rank"] for row in rows] != list(range(1, len(rows) + 1))
+            or len(rows) != min(k, response["candidates"])):
+        raise ValueError("Unexpected CLI ranking.")
+    return response
 
 
 def rank(java, jar, index, values, k, query_file):
-    save(query_file, values)
-    result = subprocess.run([java, "-Xmx1g", "-Dfile.encoding=UTF-8", "-jar", str(jar), "search", str(index),
-                             str(query_file), str(k)], check=True, capture_output=True,
-                            encoding="utf-8")
-    rows = []
-    for line in result.stdout.splitlines():
-        match = RANK.match(line)
-        if not match:
-            continue
-        page, cursor = DECODER.raw_decode(line, match.end())
-        cursor += len(" intestazione=")
-        header, cursor = DECODER.raw_decode(line, cursor)
-        cursor += len(" valori=")
-        witnesses, _ = DECODER.raw_decode(line, cursor)
-        position, score, table_id, column = match.groups()
-        rows.append({"rank": int(position), "overlap": int(score), "table_id": table_id,
-                     "column": int(column), "page": page, "engine_header": header, "witnesses": witnesses})
-    if [row["rank"] for row in rows] != list(range(1, len(rows) + 1)) or len(rows) > k:
-        raise ValueError("Unexpected CLI ranking.")
-    return rows
+    return search(java, jar, index, values, k, query_file)["hits"]
 
 
 @contextmanager

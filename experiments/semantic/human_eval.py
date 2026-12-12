@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 
 from annotations import allocate, export_workbooks, consolidate, finalize
-from collect import find_tables, normalize, rank, save, table_context
+from collect import find_tables, ndjson_lines, normalize, rank, save, table_context
 from evaluate import load_json, study_metrics
 
 
@@ -25,10 +25,11 @@ def digest(path):
 
 def build_index(java, jar, source, index):
     command = [java, "-Dfile.encoding=UTF-8", "-jar", str(jar), "index", str(source), str(index)]
-    result = subprocess.run(command, capture_output=True, encoding="utf-8")
+    result = subprocess.run(command, capture_output=True)
     if result.returncode:
-        raise ValueError(f"Index build failed ({result.returncode}): {result.stderr.strip()}")
-    counts = re.search(r"Tabelle lette: (\d+) \| Colonne indicizzate: (\d+)", result.stdout)
+        raise ValueError(f"Index build failed ({result.returncode}): "
+                         f"{result.stderr.decode('utf-8', errors='replace').strip()}")
+    counts = re.search(rb"Tabelle lette: (\d+) \| Colonne indicizzate: (\d+)", result.stdout)
     if not counts:
         raise ValueError("Unexpected index statistics from the MergeList CLI.")
     return dict(zip(("tables", "columns"), map(int, counts.groups())))
@@ -178,9 +179,43 @@ def prepare(args):
 
 def verified_run(run):
     manifest = load_json(run / "manifest.json")
-    if {name: digest(run / name) for name in FILES} != manifest["files"]:
-        raise ValueError("Study inputs changed after preparation. Start a new run for changed inputs.")
+    if set(manifest["files"]) != set(FILES):
+        raise ValueError("Unexpected frozen file list in the study manifest.")
+    changed = [name for name in FILES if digest(run / name) != manifest["files"].get(name)]
+    if changed:
+        raise ValueError(f"Frozen study checksum mismatch: {', '.join(changed)}. Restore its exact bytes.")
     return manifest, load_json(run / "cases.json")
+
+
+def retrieve_controlled(java, jar, run, manifest, cases, protocol, work):
+    index = work / "subset-index"
+    counts = build_index(java, jar, run / "subset.ndjson", index)
+    if counts != {"tables": manifest["subset_tables"], "columns": 20}:
+        raise ValueError(f"Restricted index must contain exactly the 20 selected columns: {counts}")
+    queries = {q["id"]: q for q in protocol["queries"]}
+    columns = defaultdict(set)
+    with (run / "subset.ndjson").open("rb") as source:
+        for line in ndjson_lines(source):
+            if line.strip():
+                table = json.loads(line)
+                rows, _ = table_context(table)
+                for cells in rows.values():
+                    for position, value in cells.items():
+                        columns[table["_id"]["$oid"], position].add(value)
+    exhaustive = retrieve(java, jar, index, (queries[q] for q in cases["subset"]), 20, work / "query.json")
+    cutoff = max(protocol["cutoffs"])
+    for q, hits in exhaustive.items():
+        terms = {normalize(v) for v in queries[q]["values"]}
+        if {case_id(q, key) for key in columns} != set(cases["subset"][q]):
+            raise ValueError(f"Restricted columns differ from the annotated candidate set for {q}.")
+        overlaps = [(len(terms & values), *key) for key, values in columns.items()]
+        direct = sorted(((-score, table, column) for score, table, column in overlaps if score),
+                        key=lambda item: (item[0], item[1].encode("utf-16-be"), item[2]))
+        actual = [(-hit["overlap"], *column_key(hit)) for hit in hits]
+        if actual != direct or any(hit["case_id"] not in cases["subset"][q] for hit in hits):
+            raise ValueError(f"Restricted positive-overlap results differ from direct intersection for {q}.")
+    return ({q: hits[:cutoff] for q, hits in exhaustive.items()},
+            {q: [hit["case_id"] for hit in hits] for q, hits in exhaustive.items()})
 
 
 def score(args, manifest, cases):
@@ -190,24 +225,16 @@ def score(args, manifest, cases):
     labels = finalize(args.run, cases, manifest["files"]["cases.json"], args.completed, args.resolutions)
     if set(labels) != cases["pairs"].keys():
         raise ValueError("Final judgments must cover every frozen case.")
-    save(args.run / "ground_truth.json", labels)
     protocol = load_json(args.run / "protocol.json")
-    queries = {q["id"]: q for q in protocol["queries"]}
     with tempfile.TemporaryDirectory(dir=args.run) as temporary:
-        work = Path(temporary)
-        index = work / "subset-index"
-        counts = build_index(args.java, args.jar, args.run / "subset.ndjson", index)
-        if counts != {"tables": manifest["subset_tables"], "columns": 20}:
-            raise ValueError(f"Restricted index must contain exactly the 20 selected columns: {counts}")
-        subset = retrieve(args.java, args.jar, index, (queries[q] for q in cases["subset"]),
-                          max(protocol["cutoffs"]), work / "query.json")
-    for query_id, hits in subset.items():
-        if any(hit["case_id"] not in cases["subset"][query_id] for hit in hits):
-            raise ValueError("Restricted search returned a column outside the annotated candidate set.")
+        subset, positive = retrieve_controlled(args.java, args.jar, args.run, manifest, cases, protocol,
+                                               Path(temporary))
     full = load_json(args.run / "full_rankings.json")
-    summary = study_metrics(protocol, manifest["corpus_kind"], full, subset, cases["subset"], labels)
+    summary = study_metrics(protocol, manifest["corpus_kind"], full, subset, cases["subset"], labels, positive)
     from plot import plot_study
+    save(args.run / "ground_truth.json", labels)
     save(args.run / "subset_rankings.json", subset)
+    save(args.run / "subset_positive_candidates.json", positive)
     save(args.run / "metrics.json", summary)
     plot_study(summary, args.run / "metrics.png")
     print(f"Metrics and plot saved in {args.run}")
@@ -224,6 +251,8 @@ def main():
     prep.add_argument("--protocol", type=Path, default=HERE / "human_protocol.json")
     prep.add_argument("--columns", type=Path, default=HERE / "subset_columns.json")
     prep.add_argument("--java", default="java")
+    verify = commands.add_parser("verify", help="Check all frozen input hashes without writing files")
+    verify.add_argument("run", type=Path)
     for command in ("consolidate", "score"):
         stage = commands.add_parser(command)
         stage.add_argument("run", type=Path)
@@ -238,7 +267,9 @@ def main():
             prepare(args)
         else:
             manifest, cases = verified_run(args.run)
-            if args.command == "consolidate":
+            if args.command == "verify":
+                print(f"Verified the {len(FILES)} frozen files for {args.run}.")
+            elif args.command == "consolidate":
                 consolidate(args.run, cases, manifest["files"]["cases.json"], args.completed)
             else:
                 score(args, manifest, cases)

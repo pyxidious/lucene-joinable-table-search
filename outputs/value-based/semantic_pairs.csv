@@ -1,0 +1,397 @@
+arm,query_id,case_id,table_id,column,page,header,query_size,overlap,containment,relevant,rank
+full,citta-usa,fbaed73da8100be4,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,7,7,1.0,1,1
+full,citta-usa,38783cd4c2ae3f02,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,7,7,1.0,1,2
+full,citta-usa,daf36dbcb13c0521,5a7098ddc868a712fd7407e1,2,List_of_AZA_member_zoos_and_aquaria,City,7,7,1.0,1,3
+full,citta-usa,f29f5b009e60213e,5a709af7c868a712fd7442e1,0,1990_United_States_Census,City,7,7,1.0,1,4
+full,citta-usa,8ca43b08d7920366,5a709b30c868a712fd74484c,0,1890_United_States_Census,City,7,7,1.0,1,5
+full,museum-cities-qualified,a38037277d4633d3,5a70aba0c868a712fd75d598,0,November_Project,City,5,5,1.0,0,1
+full,museum-cities-qualified,5a57b9d16e97fab3,5a70af9ec868a712fd763ae5,1,List_of_The_Amazing_Race_(U.S._TV_series)_contestants,Hometown,5,5,1.0,0,2
+full,museum-cities-qualified,39afde39760c53e3,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,5,5,1.0,0,3
+full,museum-cities-qualified,5da372e1bdebb2f5,5a70baf6c868a712fd771fe7,3,The_Best_Thing_I_Ever_Ate,Location,5,5,1.0,0,4
+full,museum-cities-qualified,9e23e282f31945e2,5a70c28ac868a712fd77c75b,2,List_of_RuPaul's_Drag_Race_contestants,Hometown,5,5,1.0,0,5
+full,nordic-cities,881ddb8fc665ab15,5a70927cc868a712fd734239,0,List_of_suburban_and_commuter_rail_systems,City,6,6,1.0,0,1
+full,nordic-cities,2049ddf78675ce1a,5a70957dc868a712fd739558,0,Atlantic_Airways,City,6,6,1.0,0,2
+full,nordic-cities,0d104c2780aa57c3,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,6,6,1.0,1,3
+full,nordic-cities,7fd9ca810ffb8e4f,5a70b569c868a712fd76bc97,2,Largest_metropolitan_areas_in_the_Nordic_countries,Main City,6,6,1.0,0,4
+full,nordic-cities,c4b6bf2da33d0cb5,5a709146c868a712fd732335,1,List_of_indoor_arenas,Location,6,5,0.8333333333333334,0,5
+full,south-american-capitals,0980056d0f221c8f,5a708aabc868a712fd72aaac,4,History_of_the_Americas,Capital,6,4,0.6666666666666666,0,1
+full,south-american-capitals,3b1be821a81497ac,5a708ac3c868a712fd72ac1b,6,Latin_America,Capital,6,4,0.6666666666666666,1,2
+full,south-american-capitals,ee1ef0f00e409790,5a708aeac868a712fd72aec4,6,South_America,Capital,6,4,0.6666666666666666,1,3
+full,south-american-capitals,bcf18a3482e4cbd1,5a708afac868a712fd72afb8,5,Americas,Capital,6,4,0.6666666666666666,0,4
+full,south-american-capitals,a556d4479b2e0a03,5a708b0cc868a712fd72b0c2,0,List_of_national_capitals_in_alphabetical_order,City,6,4,0.6666666666666666,0,5
+full,japanese-cities,dbd620c560671907,5a708b07c868a712fd72b06b,0,List_of_metro_systems,City,6,6,1.0,0,1
+full,japanese-cities,f7d5e743c13c47bb,5a70a1d7c868a712fd74f182,1,NHK_Trophy,,6,6,1.0,0,2
+full,japanese-cities,ed5d04efcc155737,5a70a1d7c868a712fd74f183,1,NHK_Trophy,,6,6,1.0,0,3
+full,japanese-cities,48aa38e43cb04886,5a70a1d7c868a712fd74f184,1,NHK_Trophy,,6,6,1.0,0,4
+full,japanese-cities,b47f63b6d0ebc39b,5a70a1d7c868a712fd74f185,1,NHK_Trophy,,6,6,1.0,0,5
+full,european-rivers,b4248b91a768e83a,5a708b87c868a712fd72b8c4,0,List_of_rivers_of_Europe,,7,7,1.0,1,1
+full,european-rivers,df0f9482fa11c390,5a70b29fc868a712fd768227,1,List_of_Roman_bridges,River,7,5,0.7142857142857143,0,2
+full,european-rivers,742508c4fa712f0e,5a70cfecc868a712fd79079f,2,List_of_karst_springs,River system,7,4,0.5714285714285714,0,3
+full,european-rivers,026b3ad8a203b761,5a708db7c868a712fd72db87,2,List_of_lakes_of_Switzerland,River basin,7,3,0.42857142857142855,0,4
+full,european-rivers,6bdc1715d1c2baa0,5a7092f4c868a712fd734d14,0,List_of_drainage_basins_by_area,Basin,7,3,0.42857142857142855,1,5
+full,canadian-cities,55714f79a556cc74,5a708a82c868a712fd72a7ed,0,Demographics_of_Canada,City,6,6,1.0,0,1
+full,canadian-cities,f75f84adfb674871,5a708a82c868a712fd72a7ef,0,Demographics_of_Canada,City,6,6,1.0,0,2
+full,canadian-cities,ddcc1f07a44a857a,5a708d54c868a712fd72d470,2,List_of_newspapers_in_Canada,City/region,6,6,1.0,1,3
+full,canadian-cities,9c2394aab7746d86,5a708d90c868a712fd72d8cc,0,Chinese_Canadians,City,6,6,1.0,1,4
+full,canadian-cities,e4ae04676e52152f,5a708df3c868a712fd72e0f8,1,List_of_universities_in_Canada,City,6,6,1.0,1,5
+full,african-countries,a5da096833a38b69,5a708b06c868a712fd72b05d,1,Member_states_of_the_United_Nations,Member state,6,6,1.0,0,1
+full,african-countries,af06cfa8c53d5612,5a708b0cc868a712fd72b0bc,0,List_of_countries_by_national_capital_and_largest_cities,Country,6,6,1.0,1,2
+full,african-countries,7c88e376ea0617b3,5a708b85c868a712fd72b894,0,List_of_sovereign_states_and_dependent_territories_by_continent,Name,6,6,1.0,1,3
+full,african-countries,3e09bbf455bca19b,5a708d36c868a712fd72d1f9,1,ISO_3166-2,Country name,6,6,1.0,0,4
+full,african-countries,0e2f91106306faba,5a708d39c868a712fd72d227,0,ISO_3166-1,English short name (upper/lower case),6,6,1.0,0,5
+full,iso-paesi,db1a9c3a67bd5c10,5a708d36c868a712fd72d1f9,0,ISO_3166-2,Entry (click to view codes),8,8,1.0,1,1
+full,iso-paesi,94fa2fe124c3dc60,5a708d39c868a712fd72d227,1,ISO_3166-1,Alpha-2 code,8,8,1.0,1,2
+full,iso-paesi,6c43a26564b45bb2,5a709006c868a712fd730825,1,List_of_postal_codes,ISO,8,8,1.0,1,3
+full,iso-paesi,a41f94772707a3a7,5a70a0c0c868a712fd74d183,0,List_of_tz_database_time_zones,CC*,8,8,1.0,0,4
+full,iso-paesi,de60bdbeee1f2b58,5a70a54cc868a712fd754b3a,0,Countries_in_the_International_Organization_for_Standardization,Country A2 code,8,8,1.0,1,5
+full,sigle-stati-usa,01df12c4076f0396,5a708de4c868a712fd72dfb0,0,NEXRAD,State (Abbreviation),8,8,1.0,0,1
+full,sigle-stati-usa,fbc35588b8f8a63f,5a7090b2c868a712fd731a40,0,National_Statuary_Hall_Collection,State,8,8,1.0,0,2
+full,sigle-stati-usa,509954f456198983,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,8,8,1.0,0,3
+full,sigle-stati-usa,f4d949fbbcf81adb,5a70a698c868a712fd756598,2,List_of_NCAA_Division_I_FBS_football_stadiums,State,8,8,1.0,0,4
+full,sigle-stati-usa,ae71cbcac5e10ec6,5a70a813c868a712fd75830c,2,America's_Favorite_Architecture,State,8,8,1.0,0,5
+full,aeroporti-iata,813d2be9b4f6e57d,5a70aa27c868a712fd75b3a4,0,List_of_airline_codes,ICAO,8,6,0.75,1,1
+full,aeroporti-iata,d7270fc4b94c457d,5a708ab5c868a712fd72ab43,0,Jack_Lemmon,Title,8,1,0.125,0,2
+full,aeroporti-iata,85d1f82c54e98764,5a708b71c868a712fd72b6ea,1,Academy_Award_for_Best_Cinematography,Film,8,1,0.125,0,3
+full,aeroporti-iata,3dad0d41e6588f8b,5a708b71c868a712fd72b700,1,Academy_Award_for_Best_Adapted_Screenplay,Film,8,1,0.125,0,4
+full,aeroporti-iata,249267590755499e,5a708b75c868a712fd72b74c,0,Walter_Matthau,Film,8,1,0.125,0,5
+full,currency-codes,abd41ccf15890acb,5a7093fbc868a712fd7367b5,3,List_of_circulating_currencies,ISO code,7,7,1.0,1,1
+full,currency-codes,5735e8baacd9b666,5a70a484c868a712fd753833,2,PlayStation_3_launch,40 GB (discontinued),7,7,1.0,1,2
+full,currency-codes,4b993a8cba78e459,5a70a484c868a712fd753833,3,PlayStation_3_launch,60 GB (discontinued),7,7,1.0,0,3
+full,currency-codes,80dc4dd4773ace86,5a708a8fc868a712fd72a8f6,2,Dollar,ISO 4217 code,7,3,0.42857142857142855,1,4
+full,currency-codes,521cff6007e0c722,5a708fc4c868a712fd7302a1,1,Half_dollar,Unit of currency,7,3,0.42857142857142855,1,5
+full,language-codes,77fe77a45be3a799,5a709fd8c868a712fd74ba08,3,List_of_ISO_639-1_codes,639‑1,7,7,1.0,1,1
+full,language-codes,56fc51b552957658,5a70a5d4c868a712fd75569c,2,Comparison_of_Chinese_transcription_systems,MPS II,7,3,0.42857142857142855,1,2
+full,language-codes,62e609626e150e9f,5a70a5d4c868a712fd75569c,3,Comparison_of_Chinese_transcription_systems,Yale,7,3,0.42857142857142855,1,3
+full,language-codes,dafbddf4cecf6ac9,5a70a5d4c868a712fd75569c,6,Comparison_of_Chinese_transcription_systems,Gwoyeu Romatzyh / Tone 1,7,3,0.42857142857142855,0,4
+full,language-codes,e451dbc9471eef24,5a708f95c868a712fd73001b,2,Palatal_approximant,Word,7,2,0.2857142857142857,0,5
+full,airport-icao,eb06c9a40739f58b,5a708cb4c868a712fd72c836,1,List_of_airports_in_France,ICAO,6,1,0.16666666666666666,1,1
+full,airport-icao,727f45cb62d6bbe8,5a708d79c868a712fd72d72d,2,List_of_airports_in_the_United_Kingdom_and_the_British_Crown_Dependencies,ICAO,6,1,0.16666666666666666,1,2
+full,airport-icao,26b3011afaf8b9d5,5a708dddc868a712fd72df0e,2,New_York_metropolitan_area,ICAO code,6,1,0.16666666666666666,1,3
+full,airport-icao,d33d3b6c029648f5,5a708e88c868a712fd72eccd,3,List_of_airports_in_Japan,ICAO,6,1,0.16666666666666666,1,4
+full,airport-icao,d769a803626c4335,5a709cdec868a712fd746efe,1,List_of_airports_in_Italy,ICAO,6,1,0.16666666666666666,1,5
+full,stock-tickers,b9a3c4f62c1d6260,5a7098f0c868a712fd740a7b,0,List_of_S&P_500_companies,Ticker symbol,6,4,0.6666666666666666,1,1
+full,stock-tickers,792ce35919db1927,5a70aa27c868a712fd75b3a4,2,List_of_airline_codes,Call sign,6,1,0.16666666666666666,0,2
+full,baseball-positions,1cc76fbfb066f780,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,7,7,1.0,0,1
+full,baseball-positions,aebbfb81da2beeb0,5a708a7cc868a712fd72a76c,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,7,7,1.0,0,2
+full,baseball-positions,42f2d03f3437347c,5a708f62c868a712fd72fc75,1,Saitama_Seibu_Lions,position,7,7,1.0,0,3
+full,baseball-positions,0f9a9e8ab94bd151,5a708fefc868a712fd730692,2,List_of_members_of_the_Baseball_Hall_of_Fame,Primary position,7,7,1.0,0,4
+full,baseball-positions,9870850bb7800269,5a709da3c868a712fd747ecf,0,Newark_Eurekas,Position,7,7,1.0,0,5
+full,anni-disoccupazione,94c1d00e7619657e,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,8,1.0,0,1
+full,anni-disoccupazione,31d591def4ad10f0,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,8,1.0,0,2
+full,anni-disoccupazione,85d549fb1dfe7c61,5a708a7cc868a712fd72a768,0,American_League_Division_Series,Year,8,8,1.0,0,3
+full,anni-disoccupazione,7f71502049dcdbc2,5a708a7cc868a712fd72a76a,0,National_League_Division_Series,Year,8,8,1.0,0,4
+full,anni-disoccupazione,a14ed7683edb7ff9,5a708a7cc868a712fd72a76b,0,Major_League_Baseball_Rookie_of_the_Year_Award,Year,8,8,1.0,0,5
+full,baseball-years,b330afef391ff45b,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,8,1.0,1,1
+full,baseball-years,6392c1b761cccf3f,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,8,1.0,1,2
+full,baseball-years,e7821bb765310a60,5a708a7cc868a712fd72a768,0,American_League_Division_Series,Year,8,8,1.0,0,3
+full,baseball-years,f4c48e0d4a06700f,5a708a7cc868a712fd72a76a,0,National_League_Division_Series,Year,8,8,1.0,0,4
+full,baseball-years,05ca3aa309d13c97,5a708a7cc868a712fd72a76b,0,Major_League_Baseball_Rookie_of_the_Year_Award,Year,8,8,1.0,0,5
+full,summer-olympic-years,c59ee3f0206e246b,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,8,1.0,0,1
+full,summer-olympic-years,7c859cffec35d8d8,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,8,1.0,0,2
+full,summer-olympic-years,b5932af3d24a6617,5a708abcc868a712fd72abb4,0,Kentucky_Derby,Year,8,8,1.0,0,3
+full,summer-olympic-years,52c6bbff46d1a110,5a708ad8c868a712fd72ad31,0,Lists_of_Olympic_medalists,Games,8,8,1.0,1,4
+full,summer-olympic-years,a46e391d57ce5463,5a708ae2c868a712fd72ae19,0,Port_Adelaide_Football_Club,Year,8,8,1.0,0,5
+full,world-cup-years,7a92f05663300ecd,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,8,1.0,0,1
+full,world-cup-years,e04ac132fc739a6f,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,8,1.0,0,2
+full,world-cup-years,f18e8d2d7e699d1d,5a708a7cc868a712fd72a76b,0,Major_League_Baseball_Rookie_of_the_Year_Award,Year,8,8,1.0,0,3
+full,world-cup-years,8f405ff6b9b948ba,5a708a7cc868a712fd72a76c,0,Major_League_Baseball_Rookie_of_the_Year_Award,Year,8,8,1.0,0,4
+full,world-cup-years,7fdc94bd51ac8c69,5a708a7cc868a712fd72a76f,0,Major_League_Baseball_Most_Valuable_Player_Award,Year,8,8,1.0,0,5
+full,leap-days,ae982504a2a2bfcd,5a708b50c868a712fd72b54b,1,Timeline_of_United_States_history,Date,4,1,0.25,1,1
+full,leap-days,6f7278ba5afe31b9,5a7091b5c868a712fd732bf1,0,Public_holidays_in_Taiwan,2016 Gregorian Date Observed,4,1,0.25,0,2
+full,leap-days,08387abed8772775,5a70aa61c868a712fd75b914,0,2008_in_Irish_music,,4,1,0.25,1,3
+full,leap-days,d104973be4ce3d8a,5a70e91dc868a712fd7b367e,0,2016_in_Philippine_music,Date released,4,1,0.25,1,4
+full,us-election-years,af585784d854f7d5,5a708f78c868a712fd72fdde,0,NCAA_Men's_Division_I_Basketball_Tournament,Year,8,8,1.0,0,1
+full,us-election-years,4d64a8a4bdfaa2c9,5a708fadc868a712fd730189,0,NCAA_Women's_Division_I_Basketball_Championship,Year,8,8,1.0,0,2
+full,us-election-years,04ccc7647c24317f,5a709008c868a712fd730842,0,Olympic_Stadium,Olympics,8,8,1.0,0,3
+full,us-election-years,4722afaaad52f6fe,5a70947ec868a712fd737854,2,List_of_IOC_meetings,Year,8,8,1.0,0,4
+full,us-election-years,6b5f0089768a269b,5a709dc6c868a712fd7482b3,0,Sukma_Games,Year,8,8,1.0,0,5
+full,months,32341278aab2ea8d,5a70937bc868a712fd735ab6,0,Germanic_calendar,Julian month,8,8,1.0,0,1
+full,months,33f0bc07feeabbb2,5a70937bc868a712fd735ab7,0,Germanic_calendar,Julian month,8,8,1.0,0,2
+full,months,2349cb3c030df914,5a709f8ac868a712fd74b0f3,0,Villarrobledo,,8,8,1.0,0,3
+full,months,395be3f3ea6b201b,5a70c0b0c868a712fd779bc2,1,List_of_contact_improvisation_festivals,When,8,8,1.0,0,4
+full,months,72621d8150aa0f6a,5a70d794c868a712fd79ab06,2,List_of_French_loanwords_in_Persian,English,8,8,1.0,0,5
+full,nobel-physics-years,412a344dfc760a11,5a708abcc868a712fd72abb4,0,Kentucky_Derby,Year,8,8,1.0,0,1
+full,nobel-physics-years,4d28fb25bb35d7ad,5a708ae2c868a712fd72ae19,0,Port_Adelaide_Football_Club,Year,8,8,1.0,0,2
+full,nobel-physics-years,4ed720c23c66839e,5a708aeac868a712fd72aeb1,0,Six_Nations_Championship,Year,8,8,1.0,0,3
+full,nobel-physics-years,95681fb644c81d24,5a708b50c868a712fd72b54b,0,Timeline_of_United_States_history,Year,8,8,1.0,0,4
+full,nobel-physics-years,30ba67344b7ae1ed,5a708b73c868a712fd72b72d,0,Preakness_Stakes,Year,8,8,1.0,0,5
+full,theatres,e3cd012a389c69c6,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,5,4,0.8,1,1
+full,theatres,f199ca5a9322ff2b,5a709370c868a712fd73591c,1,Regional_Theatre_Tony_Award,Theatre,5,2,0.4,1,2
+full,theatres,7f05ed8ffefe8528,5a709370c868a712fd73591a,1,Regional_Theatre_Tony_Award,Theatre,5,1,0.2,1,3
+full,theatres,6c5c0133beb25d41,5a709370c868a712fd73591b,1,Regional_Theatre_Tony_Award,Theatre,5,1,0.2,1,4
+full,theatres,0f19536ede33d796,5a70965ac868a712fd73cdac,1,Anna_Deavere_Smith,Location,5,1,0.2,0,5
+full,baseball-teams,ab314ac83c78f950,5a708e06c868a712fd72e1cc,0,List_of_Major_League_Baseball_franchise_postseason_droughts,Team,6,6,1.0,1,1
+full,baseball-teams,5dc9f54aea600370,5a708fefc868a712fd730692,3,List_of_members_of_the_Baseball_Hall_of_Fame,Primary team,6,6,1.0,0,2
+full,baseball-teams,7a09ffc1493ba5fe,5a70905fc868a712fd7311ae,3,List_of_Major_League_Baseball_stadiums,Team,6,6,1.0,0,3
+full,baseball-teams,2f61f5ba672c96f5,5a70956cc868a712fd7392fe,1,Roberto_Clemente_Award,Team,6,6,1.0,0,4
+full,baseball-teams,7522cd48f60450cd,5a70969dc868a712fd73d402,0,Doubleday_Field,Winning Team,6,6,1.0,0,5
+full,indie-developers,071656d71e3c5384,5a70948ac868a712fd73797a,0,List_of_indie_game_developers,Developer,5,4,0.8,1,1
+full,indie-developers,a57be8fcedf48ea1,5a70db76c868a712fd79e82e,2,List_of_Humble_Bundles,Developer,5,3,0.6,1,2
+full,indie-developers,c0b1a67e6b88c688,5a70ad78c868a712fd760619,1,List_of_Xbox_Live_Arcade_games,Developer(s),5,2,0.4,1,3
+full,indie-developers,e4194c1ded4fa21d,5a70b5ddc868a712fd76c5d7,1,List_of_iOS_games,Developer(s),5,2,0.4,1,4
+full,indie-developers,56f0ea384757fde9,5a70c724c868a712fd7824a5,2,List_of_PlayStation_Vita_games_(A–L),Developer(s),5,2,0.4,1,5
+full,airlines,d82be35aa0582a5d,5a708f2fc868a712fd72f81c,1,Flag_carrier,Airline,6,6,1.0,0,1
+full,airlines,69aa553eef8f9f9a,5a70aa27c868a712fd75b3a4,1,List_of_airline_codes,Airline,6,6,1.0,1,2
+full,airlines,eccecea3aaece2aa,5a70928dc868a712fd7343cd,2,List_of_James_Bond_vehicles,Owner,6,4,0.6666666666666666,0,3
+full,airlines,91d6c96f278cc218,5a70a620c868a712fd755d36,1,Imphal_International_Airport,Destinations,6,4,0.6666666666666666,0,4
+full,airlines,b97837c1c3de2510,5a70ac0fc868a712fd75e0e6,0,List_of_Airbus_A380_orders_and_deliveries,Customer,6,4,0.6666666666666666,0,5
+full,universities,4eed85aa7778ee7e,5a708f1bc868a712fd72f62a,0,List_of_Presidents_of_the_United_States_by_education,School,5,5,1.0,1,1
+full,universities,a1cd0a1fc191e405,5a709936c868a712fd741030,1,List_of_engineering_schools,University,5,5,1.0,1,2
+full,universities,499973724aac38ec,5a70996ac868a712fd7415b6,0,List_of_colleges_and_universities_in_the_United_States_by_endowment,Institution,5,5,1.0,0,3
+full,universities,c448f087eaae3590,5a70996ac868a712fd7415b7,0,List_of_colleges_and_universities_in_the_United_States_by_endowment,Institution,5,5,1.0,0,4
+full,universities,314ab1370ebc2d24,5a70a6f3c868a712fd756c64,1,List_of_alumni_of_collegiate_a_cappella_groups,Institution,5,5,1.0,0,5
+full,tech-companies,bc36504fada7fee8,5a70db62c868a712fd79e667,0,List_of_multinationals_with_research_and_development_centres_in_Israel,Company,6,6,1.0,0,1
+full,tech-companies,87d576d8d8ef44c0,5a708b36c868a712fd72b382,0,Dow_Jones_Industrial_Average,Company,6,4,0.6666666666666666,0,2
+full,tech-companies,9c081757357bd090,5a7095b5c868a712fd73a1e7,1,List_of_collaborative_software,Creator,6,4,0.6666666666666666,0,3
+full,tech-companies,8b2722a89031750d,5a709d92c868a712fd747dc9,1,Transistor_count,Designer,6,4,0.6666666666666666,0,4
+full,tech-companies,55f8d6ab763fab45,5a70a2d8c868a712fd750c32,1,List_of_compilers,Author,6,4,0.6666666666666666,0,5
+full,football-clubs,755b11549950227c,5a708bcec868a712fd72bd18,0,Double_(association_football),Club,6,6,1.0,0,1
+full,football-clubs,43c2eadba6f2d15f,5a709202c868a712fd7334d8,3,FK_Austria_Wien,Club,6,6,1.0,0,2
+full,football-clubs,502c60c59de1cc9a,5a709781c868a712fd73ecc3,0,Deloitte_Football_Money_League,Club,6,6,1.0,0,3
+full,football-clubs,5e81dc95c833da42,5a709781c868a712fd73ecc4,0,Deloitte_Football_Money_League,Club,6,6,1.0,0,4
+full,football-clubs,8296658cbaa9ece2,5a709781c868a712fd73ecc5,0,Deloitte_Football_Money_League,Club,6,6,1.0,0,5
+full,space-agencies,b52a0f32be55862b,5a708ac1c868a712fd72ac00,1,Lagrangian_point,Agency,6,4,0.6666666666666666,0,1
+full,space-agencies,a61523f433f2c7b4,5a708e03c868a712fd72e1b7,1,Canadian_Space_Agency,Primary Agency,6,4,0.6666666666666666,0,2
+full,space-agencies,9bc42421948d84ec,5a70af71c868a712fd763735,1,List_of_space_telescopes,Space Agency,6,4,0.6666666666666666,0,3
+full,space-agencies,43fa0f4249f15acd,5a70d174c868a712fd791a1f,4,List_of_spacecraft_with_electric_propulsion,Spacecraft customer,6,4,0.6666666666666666,0,4
+full,space-agencies,91f1af0088499844,5a708ac1c868a712fd72abff,1,Lagrangian_point,Agency,6,3,0.5,0,5
+full,elementi,3e2444a30c42909b,5a708a87c868a712fd72a821,2,Chemical_element,Symbol,10,10,1.0,1,1
+full,elementi,d7815beebb2efadf,5a709732c868a712fd73e212,1,List_of_chemical_elements,Sym,10,10,1.0,1,2
+full,elementi,e0262cffd295c671,5a70a4bfc868a712fd753e57,0,Electron_affinity_(data_page),Element,10,10,1.0,1,3
+full,elementi,5af49d4b74fff3d9,5a70c8aec868a712fd78493d,2,List_of_world_production,Symbol,10,10,1.0,1,4
+full,elementi,109236004f0c80a4,5a708b3cc868a712fd72b406,2,Standard_enthalpy_of_formation,Chemical formula,10,5,0.5,1,5
+full,pianeti,d6a3dc7b3bb81791,5a708adac868a712fd72ad9e,0,Planet,Name,8,8,1.0,1,1
+full,pianeti,c305767d8e2e62fc,5a708af2c868a712fd72af28,0,Sunlight,Planet or dwarf planet,8,8,1.0,0,2
+full,pianeti,2d2a58198f025c7e,5a708bd5c868a712fd72bdc5,0,Axial_tilt,Body,8,8,1.0,0,3
+full,pianeti,b3b3300149967bfd,5a708e75c868a712fd72eb38,0,Astronomical_symbols,Name,8,8,1.0,0,4
+full,pianeti,851c7b1cbe693d99,5a709008c868a712fd73084a,0,List_of_Solar_System_objects_by_size,Body,8,8,1.0,1,5
+full,linguaggi,0729b37a10070645,5a709018c868a712fd7309bd,0,Indentation_(typesetting),Language,8,8,1.0,0,1
+full,linguaggi,0be9e80206dd080c,5a709363c868a712fd735793,0,First-class_function,Language,8,8,1.0,0,2
+full,linguaggi,6325dd98eaa27989,5a7096bec868a712fd73d6c9,1,Comparison_of_web_template_engines,Languages,8,8,1.0,0,3
+full,linguaggi,4ba2436f6a4f5619,5a70acb9c868a712fd75f1e5,0,Comparison_of_programming_languages_(array),Programming language,8,8,1.0,0,4
+full,linguaggi,328f1eb908ea751d,5a70d272c868a712fd792d6e,2,Comparison_of_HTML_parsers,Implementation language(s),8,8,1.0,0,5
+full,ship-types,5f21ba335b7ec377,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,6,6,1.0,1,1
+full,ship-types,0ea311ffca92fe3d,5a70af7fc868a712fd76383b,1,List_of_ships_of_the_Brazilian_Navy,Type,6,5,0.8333333333333334,1,2
+full,ship-types,1416aabb15312eff,5a70ba84c868a712fd77174e,4,National_Historic_Fleet,Type,6,4,0.6666666666666666,1,3
+full,ship-types,c6a88371f12a5ebd,5a70c624c868a712fd780f7c,1,List_of_ships_sunk_by_submarines_by_death_toll,Type,6,4,0.6666666666666666,0,4
+full,ship-types,10318a46782a1683,5a708e32c868a712fd72e54b,1,List_of_ships_of_the_Royal_Australian_Navy,Type,6,3,0.5,1,5
+full,si-units,a63b1853ad966914,5a70926ec868a712fd7340db,0,Mathematical_Alphanumeric_Symbols,Serif / Normal,10,6,0.6,0,1
+full,si-units,07dc20b93514660f,5a708adac868a712fd72ad9f,0,Polish_language,Upper case,10,4,0.4,0,2
+full,si-units,22a6b78dae0368e2,5a708b65c868a712fd72b603,0,NATO_phonetic_alphabet,Letter,10,4,0.4,0,3
+full,si-units,52d192a960b1058b,5a708d3ac868a712fd72d229,22,Table_of_bases,,10,4,0.4,0,4
+full,si-units,751defbe156a04c4,5a708d3ac868a712fd72d229,23,Table_of_bases,,10,4,0.4,0,5
+full,constellations,dc22efd36cdbc9fb,5a708fcbc868a712fd730326,1,List_of_multiplanetary_systems,Constellation,6,6,1.0,0,1
+full,constellations,82dce60622beedfc,5a70900cc868a712fd730891,0,List_of_proper_names_of_stars,Constellation,6,6,1.0,0,2
+full,constellations,f6b24717bfcdaa15,5a70916fc868a712fd73257c,1,List_of_variable_stars,Constellation,6,6,1.0,0,3
+full,constellations,b885dfcf7c27e927,5a70c6fcc868a712fd7821b8,1,List_of_exoplanetary_host_stars,Constellation,6,6,1.0,0,4
+full,constellations,334a2142b7310983,5a70d51ac868a712fd796f0b,1,88_modern_constellations_in_different_languages,Latin,6,6,1.0,0,5
+full,mineral-names,e57797d8acca6773,5a70a39bc868a712fd751fac,0,Mining_in_Iran,Name,7,2,0.2857142857142857,1,1
+full,mineral-names,2d50f2a3c61f5729,5a708b3cc868a712fd72b406,0,Standard_enthalpy_of_formation,Species,7,1,0.14285714285714285,1,2
+full,mineral-names,55b07471f244f88c,5a708fc6c868a712fd7302da,0,List_of_English_words_of_Polish_origin,Word,7,1,0.14285714285714285,0,3
+full,mineral-names,2a15dab66943d018,5a709179c868a712fd732620,0,List_of_football_clubs_in_India,Club,7,1,0.14285714285714285,0,4
+full,mineral-names,ad0e96f15f796acf,5a709320c868a712fd7351f7,1,Lake_Shore_and_Michigan_Southern_Railway,City,7,1,0.14285714285714285,0,5
+full,aircraft-models,f6cd5bfd9ac4e030,5a70deb5c868a712fd7a3388,2,List_of_wheel-well_stowaway_flights,Aircraft,5,3,0.6,0,1
+full,aircraft-models,fc839ed83ebb3978,5a708cd8c868a712fd72cb78,0,Wide-body_aircraft,Model,5,2,0.4,0,2
+full,aircraft-models,d8d25a43fdac8534,5a708fe0c868a712fd73054d,0,Royal_Saudi_Air_Force,Aircraft,5,2,0.4,0,3
+full,aircraft-models,3d910a218d9adc81,5a7098b7c868a712fd74051f,0,Republic_of_Korea_Air_Force,Type,5,2,0.4,0,4
+full,aircraft-models,44cf0529c86440db,5a70a638c868a712fd755f2c,2,List_of_aircraft_structural_failures,Aircraft,5,2,0.4,0,5
+controlled,citta-usa,7d038f4cf4d745a6,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,7,0,0.0,0,
+controlled,citta-usa,f476118437930baf,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,7,0,0.0,0,
+controlled,citta-usa,6f28ed8b548c436e,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,7,0,0.0,0,
+controlled,citta-usa,18c08f9341fa24b8,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,7,0,0.0,0,
+controlled,citta-usa,e8cf30d13e2b6bd6,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,7,0,0.0,0,
+controlled,citta-usa,062443e8672cf858,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,7,0,0.0,0,
+controlled,citta-usa,30ddd9161e8557fc,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,7,6,0.8571428571428571,0,3
+controlled,citta-usa,ad4d6f677f213490,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,7,0,0.0,0,
+controlled,citta-usa,5da717d880620a54,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,7,0,0.0,0,
+controlled,citta-usa,4755f9ff2ebbd80c,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,7,0,0.0,0,
+controlled,citta-usa,fbaed73da8100be4,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,7,7,1.0,1,1
+controlled,citta-usa,470f2822b6453b41,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,7,0,0.0,0,
+controlled,citta-usa,c898774c703e435e,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,7,0,0.0,0,
+controlled,citta-usa,38783cd4c2ae3f02,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,7,7,1.0,1,2
+controlled,citta-usa,638be87b0d2d1625,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,7,0,0.0,0,
+controlled,citta-usa,cfd9cb02cc2592c7,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,7,6,0.8571428571428571,1,4
+controlled,citta-usa,540169f8c3e06b76,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,7,5,0.7142857142857143,0,5
+controlled,citta-usa,82a33ccf66356af2,5a70aba0c868a712fd75d598,0,November_Project,City,7,0,0.0,1,
+controlled,citta-usa,acdd7b91c31db4a0,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,7,0,0.0,1,
+controlled,citta-usa,78786bf2d887279a,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,7,0,0.0,0,
+controlled,museum-cities-qualified,a4d678bada4ac867,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,5,0,0.0,0,
+controlled,museum-cities-qualified,2a77422fdd838ee4,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,5,0,0.0,0,
+controlled,museum-cities-qualified,44514603086a95dd,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,5,0,0.0,0,
+controlled,museum-cities-qualified,f8426ae8cecb499a,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,5,0,0.0,0,
+controlled,museum-cities-qualified,f90724be9113d8ae,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,5,0,0.0,0,
+controlled,museum-cities-qualified,e51981224caf9cbe,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,5,0,0.0,0,
+controlled,museum-cities-qualified,f9cf0c18db8b3142,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,5,0,0.0,0,
+controlled,museum-cities-qualified,6134037c6a2060e3,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,5,0,0.0,0,
+controlled,museum-cities-qualified,badcc22dec5f4cc0,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,5,0,0.0,0,
+controlled,museum-cities-qualified,3dad3c1e57e27118,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,5,0,0.0,0,
+controlled,museum-cities-qualified,0c51e4882a724961,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,5,0,0.0,1,
+controlled,museum-cities-qualified,cd6c34bf44f21bc8,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,5,0,0.0,0,
+controlled,museum-cities-qualified,6ff198916562956a,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,5,0,0.0,0,
+controlled,museum-cities-qualified,fe088d1e02d50464,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,5,0,0.0,0,
+controlled,museum-cities-qualified,1c65c51a3b8997d5,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,5,0,0.0,0,
+controlled,museum-cities-qualified,41fa4d21d860368f,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,5,0,0.0,0,
+controlled,museum-cities-qualified,14a92970585c1507,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,5,0,0.0,0,
+controlled,museum-cities-qualified,a38037277d4633d3,5a70aba0c868a712fd75d598,0,November_Project,City,5,5,1.0,0,1
+controlled,museum-cities-qualified,39afde39760c53e3,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,5,5,1.0,0,2
+controlled,museum-cities-qualified,9c213b293492af54,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,5,0,0.0,0,
+controlled,iso-paesi,80d4ec56eae09a68,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,0,0.0,0,
+controlled,iso-paesi,e17f44fe9fa093d0,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,8,0,0.0,0,
+controlled,iso-paesi,686eeba346802628,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,0,0.0,0,
+controlled,iso-paesi,5f738814f4535458,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,8,0,0.0,0,
+controlled,iso-paesi,84a64f5058d75f8b,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,8,0,0.0,0,
+controlled,iso-paesi,2fb7914f75dcb917,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,8,0,0.0,0,
+controlled,iso-paesi,9356f244e47b5cea,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,8,0,0.0,0,
+controlled,iso-paesi,245b693d1bab55dd,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,8,0,0.0,0,
+controlled,iso-paesi,a1c874df6dd4fae8,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,8,0,0.0,0,
+controlled,iso-paesi,b8c980176d0c3845,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,8,0,0.0,0,
+controlled,iso-paesi,cfa599b068664b51,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,8,0,0.0,0,
+controlled,iso-paesi,5e16e147c64fe03f,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,8,0,0.0,0,
+controlled,iso-paesi,b384f5fa6541d4cf,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,8,0,0.0,0,
+controlled,iso-paesi,e612bb1b08cc6105,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,8,0,0.0,0,
+controlled,iso-paesi,4bf02d608efc2d5a,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,8,2,0.25,0,1
+controlled,iso-paesi,33d18c6f759abda3,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,8,0,0.0,0,
+controlled,iso-paesi,e7d9a9331bf7cf3d,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,8,0,0.0,0,
+controlled,iso-paesi,4103d23a5ec863e3,5a70aba0c868a712fd75d598,0,November_Project,City,8,0,0.0,0,
+controlled,iso-paesi,333693db094a22c1,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,8,0,0.0,0,
+controlled,iso-paesi,cb80e2143d5c4fe6,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,8,0,0.0,0,
+controlled,sigle-stati-usa,99b28ba16d0db9d1,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,0,0.0,0,
+controlled,sigle-stati-usa,fe55c061cd6f361a,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,8,0,0.0,0,
+controlled,sigle-stati-usa,51a3dff328eb27cd,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,0,0.0,0,
+controlled,sigle-stati-usa,c8fa8b6da8d4126a,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,8,0,0.0,0,
+controlled,sigle-stati-usa,34b99b576f99e6e1,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,8,0,0.0,0,
+controlled,sigle-stati-usa,2de593f7da150b15,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,8,0,0.0,0,
+controlled,sigle-stati-usa,2cf98f220759ad4c,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,8,0,0.0,0,
+controlled,sigle-stati-usa,28185a5b96ec816a,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,8,0,0.0,0,
+controlled,sigle-stati-usa,33f4258cb87d8b9d,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,8,0,0.0,0,
+controlled,sigle-stati-usa,3f0adc0c107bdc6d,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,8,0,0.0,0,
+controlled,sigle-stati-usa,a26bca15261bb46f,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,8,0,0.0,0,
+controlled,sigle-stati-usa,abfa31853f5c7436,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,8,0,0.0,0,
+controlled,sigle-stati-usa,f212036574a70ae2,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,8,0,0.0,0,
+controlled,sigle-stati-usa,576e5c96cfe922c2,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,8,0,0.0,0,
+controlled,sigle-stati-usa,509954f456198983,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,8,8,1.0,0,1
+controlled,sigle-stati-usa,19d9b367c27fa599,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,8,0,0.0,0,
+controlled,sigle-stati-usa,7233eb4ed58e8eb7,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,8,0,0.0,0,
+controlled,sigle-stati-usa,ab54792f7879439c,5a70aba0c868a712fd75d598,0,November_Project,City,8,0,0.0,0,
+controlled,sigle-stati-usa,9b72fd12c5c871d7,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,8,0,0.0,0,
+controlled,sigle-stati-usa,4cfcb051bbf6ff09,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,8,0,0.0,0,
+controlled,anni-disoccupazione,94c1d00e7619657e,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,8,1.0,0,1
+controlled,anni-disoccupazione,180bf8dbf69c4007,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,8,0,0.0,0,
+controlled,anni-disoccupazione,31d591def4ad10f0,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,8,1.0,0,2
+controlled,anni-disoccupazione,3f7b2f7794df145b,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,8,0,0.0,0,
+controlled,anni-disoccupazione,b34f51ac22a7e3e1,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,8,0,0.0,0,
+controlled,anni-disoccupazione,47cf15360e1cbf67,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,8,0,0.0,0,
+controlled,anni-disoccupazione,5ab99edc70bf0ee7,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,8,0,0.0,0,
+controlled,anni-disoccupazione,cff2c192abedb126,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,8,0,0.0,0,
+controlled,anni-disoccupazione,9b7749de02a98dc1,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,8,0,0.0,0,
+controlled,anni-disoccupazione,1febf97a86931230,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,8,0,0.0,0,
+controlled,anni-disoccupazione,2336ba60c1985aab,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,8,0,0.0,0,
+controlled,anni-disoccupazione,9ae6d0afb7e1e040,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,8,0,0.0,0,
+controlled,anni-disoccupazione,95f28c754e44e797,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,8,0,0.0,0,
+controlled,anni-disoccupazione,529696428a9e6064,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,8,0,0.0,0,
+controlled,anni-disoccupazione,3a920ce397e2adf6,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,8,0,0.0,0,
+controlled,anni-disoccupazione,c169d9dc7f462c83,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,8,0,0.0,0,
+controlled,anni-disoccupazione,eff5127e674d61e4,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,8,0,0.0,0,
+controlled,anni-disoccupazione,5f46322be5590a23,5a70aba0c868a712fd75d598,0,November_Project,City,8,0,0.0,0,
+controlled,anni-disoccupazione,ff0dd0dd3463d3c6,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,8,0,0.0,0,
+controlled,anni-disoccupazione,9623ee5db4c7f443,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,8,0,0.0,0,
+controlled,baseball-years,b330afef391ff45b,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,8,1.0,1,1
+controlled,baseball-years,13f34fe516f268a3,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,8,0,0.0,0,
+controlled,baseball-years,6392c1b761cccf3f,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,8,1.0,1,2
+controlled,baseball-years,bbc3bb14a8c7fdeb,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,8,0,0.0,0,
+controlled,baseball-years,0cac52256c9fa035,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,8,0,0.0,1,
+controlled,baseball-years,6e2173043fdb4c91,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,8,0,0.0,0,
+controlled,baseball-years,e6441694be0533df,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,8,0,0.0,0,
+controlled,baseball-years,951edb999f442e82,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,8,0,0.0,0,
+controlled,baseball-years,b623d430490ae794,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,8,0,0.0,0,
+controlled,baseball-years,71ef259befb1a282,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,8,0,0.0,0,
+controlled,baseball-years,4ffdb23f8d1aa085,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,8,0,0.0,0,
+controlled,baseball-years,160eeefd5dc18e5d,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,8,0,0.0,0,
+controlled,baseball-years,aad3501f94c7d059,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,8,0,0.0,0,
+controlled,baseball-years,d39290db9afcf012,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,8,0,0.0,0,
+controlled,baseball-years,33e85ceb75e6ba6d,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,8,0,0.0,0,
+controlled,baseball-years,4978c5596d735c5f,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,8,0,0.0,0,
+controlled,baseball-years,b5d05005ec048fbd,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,8,0,0.0,0,
+controlled,baseball-years,72cf4c3c661341b2,5a70aba0c868a712fd75d598,0,November_Project,City,8,0,0.0,0,
+controlled,baseball-years,19aa3299159a93fb,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,8,0,0.0,0,
+controlled,baseball-years,ff9594576d0da05f,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,8,0,0.0,0,
+controlled,theatres,4ad046b0e6280999,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,5,0,0.0,0,
+controlled,theatres,cb56fbc4fd32789e,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,5,0,0.0,0,
+controlled,theatres,34a64fa9c3c2f75a,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,5,0,0.0,0,
+controlled,theatres,90397e3ef4855933,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,5,0,0.0,0,
+controlled,theatres,4f2c2d93f25cab18,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,5,0,0.0,0,
+controlled,theatres,70924e64c1d9ad2d,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,5,0,0.0,0,
+controlled,theatres,082ac02522ee3338,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,5,0,0.0,0,
+controlled,theatres,f37b99e38212f155,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,5,0,0.0,0,
+controlled,theatres,e53bc2dbb0f06e8e,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,5,0,0.0,0,
+controlled,theatres,82932e6d5d453b3b,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,5,0,0.0,0,
+controlled,theatres,7770e934e056bd83,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,5,0,0.0,0,
+controlled,theatres,911229e27c96120e,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,5,0,0.0,0,
+controlled,theatres,e3cd012a389c69c6,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,5,4,0.8,1,1
+controlled,theatres,60f1ccab315af9be,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,5,0,0.0,0,
+controlled,theatres,28b66f0def2f5f52,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,5,0,0.0,0,
+controlled,theatres,92fae2be9dd13344,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,5,0,0.0,0,
+controlled,theatres,05af5e214ff547ef,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,5,0,0.0,0,
+controlled,theatres,3a87f69953f445c7,5a70aba0c868a712fd75d598,0,November_Project,City,5,0,0.0,0,
+controlled,theatres,074fd5dd4622854f,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,5,0,0.0,0,
+controlled,theatres,05db7ceb58d97f76,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,5,0,0.0,0,
+controlled,baseball-teams,01f6375f3b0007ee,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,6,0,0.0,0,
+controlled,baseball-teams,8249ed5da8abefef,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,6,3,0.5,1,1
+controlled,baseball-teams,4e3baab7eae77247,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,6,0,0.0,0,
+controlled,baseball-teams,3c76ec958cbc8809,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,6,2,0.3333333333333333,0,2
+controlled,baseball-teams,165283b077bd2811,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,6,0,0.0,0,
+controlled,baseball-teams,51fd54273d2aa0bb,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,6,0,0.0,0,
+controlled,baseball-teams,8f78a4c5d4973826,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,6,0,0.0,0,
+controlled,baseball-teams,8f4e146039ce562c,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,6,0,0.0,0,
+controlled,baseball-teams,0079394293b1b23a,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,6,0,0.0,0,
+controlled,baseball-teams,f15dc7940125736e,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,6,0,0.0,0,
+controlled,baseball-teams,a0ef7ce390ac1d55,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,6,0,0.0,0,
+controlled,baseball-teams,406aedc51a4a5676,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,6,0,0.0,0,
+controlled,baseball-teams,fbfd8c94ca67e90e,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,6,0,0.0,0,
+controlled,baseball-teams,9fe1334710bd71ae,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,6,0,0.0,0,
+controlled,baseball-teams,4a17ba0f1b5842d0,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,6,0,0.0,0,
+controlled,baseball-teams,11349c0749e20e16,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,6,0,0.0,0,
+controlled,baseball-teams,28300c4b0dc3a51f,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,6,0,0.0,0,
+controlled,baseball-teams,5d6bfb9c38d6f644,5a70aba0c868a712fd75d598,0,November_Project,City,6,0,0.0,0,
+controlled,baseball-teams,7a5015995b8892ab,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,6,0,0.0,0,
+controlled,baseball-teams,b901b48952c9ec53,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,6,0,0.0,0,
+controlled,ship-types,08ecf11ea06ef822,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,6,0,0.0,0,
+controlled,ship-types,397474de1aaabd45,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,6,0,0.0,0,
+controlled,ship-types,a18a372a6fedb6b0,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,6,0,0.0,0,
+controlled,ship-types,7f32bf0a27965f28,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,6,0,0.0,0,
+controlled,ship-types,a8b047a4576ff9cb,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,6,0,0.0,0,
+controlled,ship-types,cc34222e986a9328,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,6,0,0.0,0,
+controlled,ship-types,e53d0e1a6afc45cc,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,6,0,0.0,0,
+controlled,ship-types,f5976eff6c41a1e4,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,6,0,0.0,0,
+controlled,ship-types,28c1287a4bc23e3b,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,6,0,0.0,0,
+controlled,ship-types,83aaae4209efc015,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,6,0,0.0,0,
+controlled,ship-types,01b9db45f87e4042,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,6,0,0.0,0,
+controlled,ship-types,5f21ba335b7ec377,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,6,6,1.0,1,1
+controlled,ship-types,bb52d479f0ca3847,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,6,0,0.0,0,
+controlled,ship-types,a53288153c89b855,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,6,0,0.0,0,
+controlled,ship-types,6d611f5ee5ac692e,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,6,0,0.0,0,
+controlled,ship-types,577c9415ef26d98c,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,6,0,0.0,0,
+controlled,ship-types,3a9080f5b45d7dee,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,6,0,0.0,0,
+controlled,ship-types,4490f122c0427baa,5a70aba0c868a712fd75d598,0,November_Project,City,6,0,0.0,0,
+controlled,ship-types,5c6fd22fba69c04d,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,6,0,0.0,0,
+controlled,ship-types,6be62aa6468eebe5,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,6,0,0.0,0,
+controlled,linguaggi,3ac9df297478bef5,5a708a7bc868a712fd72a766,0,National_League_Championship_Series,Year,8,0,0.0,0,
+controlled,linguaggi,213f05075b6cb1ae,5a708a7bc868a712fd72a766,1,National_League_Championship_Series,Winner,8,0,0.0,0,
+controlled,linguaggi,d12a1771722a8fda,5a708a7bc868a712fd72a767,0,American_League_Championship_Series,Year,8,0,0.0,0,
+controlled,linguaggi,f32897313d8f89a3,5a708a7cc868a712fd72a768,2,American_League_Division_Series,Loser,8,0,0.0,0,
+controlled,linguaggi,35480bac5e585d6b,5a708a7cc868a712fd72a76a,3,National_League_Division_Series,Notes,8,0,0.0,0,
+controlled,linguaggi,1bd0dcc79c64bf9d,5a708a7cc868a712fd72a76b,3,Major_League_Baseball_Rookie_of_the_Year_Award,Position,8,1,0.125,0,1
+controlled,linguaggi,04ca932229767e17,5a708af2c868a712fd72af30,0,Semi-Automatic_Ground_Environment,Sector,8,0,0.0,0,
+controlled,linguaggi,92e16fd43a840027,5a708af2c868a712fd72af30,2,Semi-Automatic_Ground_Environment,Blockhouse use,8,0,0.0,0,
+controlled,linguaggi,0c8034c113e2f974,5a708d01c868a712fd72ce6e,0,List_of_museum_ships,Ship,8,0,0.0,0,
+controlled,linguaggi,a31d8f5840c7ca21,5a708d01c868a712fd72ce6e,1,List_of_museum_ships,Country,8,0,0.0,0,
+controlled,linguaggi,90da6c91e0a696f4,5a708d01c868a712fd72ce6e,3,List_of_museum_ships,City,8,0,0.0,0,
+controlled,linguaggi,454abc0b5c492720,5a708d01c868a712fd72ce6e,6,List_of_museum_ships,Type,8,0,0.0,0,
+controlled,linguaggi,73b380547a888e25,5a709105c868a712fd731f7c,0,League_of_Resident_Theatres,Theatre Name,8,0,0.0,0,
+controlled,linguaggi,708f6ff87e6707d4,5a709105c868a712fd731f7c,1,League_of_Resident_Theatres,City,8,0,0.0,0,
+controlled,linguaggi,1983a34794a74ecb,5a709105c868a712fd731f7c,2,League_of_Resident_Theatres,State,8,0,0.0,0,
+controlled,linguaggi,d8e37c86fb8f3603,5a70948ac868a712fd73797a,1,List_of_indie_game_developers,City,8,0,0.0,0,
+controlled,linguaggi,92c5e423af390cc6,5a709701c868a712fd73ddc3,0,Scandinavian_Airlines_destinations,City,8,0,0.0,0,
+controlled,linguaggi,e90d509d0c065591,5a70aba0c868a712fd75d598,0,November_Project,City,8,0,0.0,0,
+controlled,linguaggi,e26cab3d18ada8ca,5a70b3c4c868a712fd769c00,0,Megabus_(North_America),Terminal A,8,0,0.0,0,
+controlled,linguaggi,8c1406da88a995cd,5a70baf6c868a712fd771fe7,0,The_Best_Thing_I_Ever_Ate,Item,8,0,0.0,0,

@@ -147,6 +147,17 @@ class MergeListTest {
     }
 
     @Test
+    void rejectsWorkloadGenerationWhenTheIndexHasNoTerms() throws IOException {
+        Path source = Files.createFile(temp.resolve("empty-workload.ndjson"));
+        Path index = temp.resolve("empty-workload-index");
+        LuceneIndex.build(source, index, 10);
+        Path output = temp.resolve("workload.json");
+        IOException error = assertThrows(IOException.class, () -> Benchmark.generateWorkload(index, output));
+        assertTrue(error.getMessage().contains("non contiene valori indicizzati"));
+        assertFalse(Files.exists(output));
+    }
+
+    @Test
     void keepsIndexUntouchedWhenTargetAlreadyExists() throws IOException {
         assertThrows(IOException.class, () -> LuceneIndex.build(TABLES, syntheticIndex, 1));
         assertEquals(3, search(syntheticIndex, MentorReader.readQuery(QUERY), 10, 0).hits().size());

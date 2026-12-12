@@ -4,10 +4,11 @@
 
 __pycache__/
 
-
+/casestudy
 .venv
 IMPLEMENTATION_REPORT.md
 HUMAN_EVALUATION.md
 ENVIRONMENT_SETUP_REPORT.md
+FINAL
 
 data/mentor/tables.tar.gz

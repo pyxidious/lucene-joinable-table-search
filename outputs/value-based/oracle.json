@@ -1,0 +1,5782 @@
+{
+  "k": 10,
+  "archive_sha256": "50f467d250a303df9e331828ffc10ddd97807277a5b6db99b5f6c20eaf5f0fd0",
+  "rankings_sha256": "5b5339337a34ddb82f53a9461177d633145e0a94e250f02314a9923ee204fdf4",
+  "controlled_projection_matches_full": true,
+  "arms": {
+    "full": {
+      "tables": 550271,
+      "columns": 2355380,
+      "queries": {
+        "citta-usa": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 2349382,
+            "1": 4106,
+            "2": 727,
+            "3": 396,
+            "4": 325,
+            "5": 257,
+            "6": 155,
+            "7": 32
+          },
+          "top": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a7098ddc868a712fd7407e1",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709af7c868a712fd7442e1",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709b30c868a712fd74484c",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709ba8c868a712fd745299",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748491",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748492",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748498",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748499",
+              "column": 0,
+              "overlap": 7
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a7098ddc868a712fd7407e1",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709af7c868a712fd7442e1",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709b30c868a712fd74484c",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709ba8c868a712fd745299",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748491",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748492",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748498",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709dd9c868a712fd748499",
+              "column": 0,
+              "overlap": 7
+            }
+          ]
+        },
+        "museum-cities-qualified": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 2354958,
+            "1": 289,
+            "2": 76,
+            "3": 39,
+            "4": 11,
+            "5": 7
+          },
+          "top": [
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70af9ec868a712fd763ae5",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 3,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70c28ac868a712fd77c75b",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70e940c868a712fd7b3997",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ed9ac868a712fd7bb196",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a708d32c868a712fd72d1ba",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a7090f9c868a712fd731ed6",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70927ec868a712fd734259",
+              "column": 1,
+              "overlap": 4
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70af9ec868a712fd763ae5",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 3,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70c28ac868a712fd77c75b",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70e940c868a712fd7b3997",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ed9ac868a712fd7bb196",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a708d32c868a712fd72d1ba",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a7090f9c868a712fd731ed6",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70927ec868a712fd734259",
+              "column": 1,
+              "overlap": 4
+            }
+          ]
+        },
+        "nordic-cities": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2353506,
+            "1": 981,
+            "2": 488,
+            "3": 318,
+            "4": 70,
+            "5": 13,
+            "6": 4
+          },
+          "top": [
+            {
+              "table_id": "5a70927cc868a712fd734239",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70957dc868a712fd739558",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70b569c868a712fd76bc97",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709146c868a712fd732335",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70951ac868a712fd738964",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709739c868a712fd73e2d6",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a7099c7c868a712fd741fb2",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709f5ec868a712fd74ac4e",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ac56c868a712fd75e7f4",
+              "column": 0,
+              "overlap": 5
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70927cc868a712fd734239",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70957dc868a712fd739558",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70b569c868a712fd76bc97",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709146c868a712fd732335",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70951ac868a712fd738964",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709739c868a712fd73e2d6",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a7099c7c868a712fd741fb2",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709f5ec868a712fd74ac4e",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ac56c868a712fd75e7f4",
+              "column": 0,
+              "overlap": 5
+            }
+          ]
+        },
+        "south-american-capitals": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2354293,
+            "1": 806,
+            "2": 160,
+            "3": 80,
+            "4": 41
+          },
+          "top": [
+            {
+              "table_id": "5a708aabc868a712fd72aaac",
+              "column": 4,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708ac3c868a712fd72ac1b",
+              "column": 6,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708aeac868a712fd72aec4",
+              "column": 6,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708afac868a712fd72afb8",
+              "column": 5,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b0cc868a712fd72b0c2",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b85c868a712fd72b898",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708c6ec868a712fd72c360",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708c85c868a712fd72c4de",
+              "column": 3,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708e4ec868a712fd72e792",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708f17c868a712fd72f5fc",
+              "column": 0,
+              "overlap": 4
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708aabc868a712fd72aaac",
+              "column": 4,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708ac3c868a712fd72ac1b",
+              "column": 6,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708aeac868a712fd72aec4",
+              "column": 6,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708afac868a712fd72afb8",
+              "column": 5,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b0cc868a712fd72b0c2",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b85c868a712fd72b898",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708c6ec868a712fd72c360",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708c85c868a712fd72c4de",
+              "column": 3,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708e4ec868a712fd72e792",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708f17c868a712fd72f5fc",
+              "column": 0,
+              "overlap": 4
+            }
+          ]
+        },
+        "japanese-cities": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2353538,
+            "1": 1086,
+            "2": 354,
+            "3": 282,
+            "4": 75,
+            "5": 31,
+            "6": 14
+          },
+          "top": [
+            {
+              "table_id": "5a708b07c868a712fd72b06b",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f182",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f183",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f184",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f185",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4b",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4c",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4d",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4e",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70bb69c868a712fd7728eb",
+              "column": 0,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708b07c868a712fd72b06b",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f182",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f183",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f184",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a1d7c868a712fd74f185",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4b",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4c",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4d",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a56fc868a712fd754e4e",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70bb69c868a712fd7728eb",
+              "column": 0,
+              "overlap": 6
+            }
+          ]
+        },
+        "european-rivers": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 2355162,
+            "1": 201,
+            "2": 6,
+            "3": 8,
+            "4": 1,
+            "5": 1,
+            "7": 1
+          },
+          "top": [
+            {
+              "table_id": "5a708b87c868a712fd72b8c4",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70b29fc868a712fd768227",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70cfecc868a712fd79079f",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708db7c868a712fd72db87",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a7092f4c868a712fd734d14",
+              "column": 0,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a43ac868a712fd75305d",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a43ac868a712fd75305d",
+              "column": 4,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a5cbc868a712fd7555c9",
+              "column": 5,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70c898c868a712fd78469a",
+              "column": 0,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70d8e6c868a712fd79c2f2",
+              "column": 4,
+              "overlap": 3
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708b87c868a712fd72b8c4",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70b29fc868a712fd768227",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70cfecc868a712fd79079f",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708db7c868a712fd72db87",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a7092f4c868a712fd734d14",
+              "column": 0,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a43ac868a712fd75305d",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a43ac868a712fd75305d",
+              "column": 4,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a5cbc868a712fd7555c9",
+              "column": 5,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70c898c868a712fd78469a",
+              "column": 0,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70d8e6c868a712fd79c2f2",
+              "column": 4,
+              "overlap": 3
+            }
+          ]
+        },
+        "canadian-cities": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2352565,
+            "1": 1699,
+            "2": 533,
+            "3": 146,
+            "4": 135,
+            "5": 132,
+            "6": 170
+          },
+          "top": [
+            {
+              "table_id": "5a708a82c868a712fd72a7ed",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708a82c868a712fd72a7ef",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d54c868a712fd72d470",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d90c868a712fd72d8cc",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708df3c868a712fd72e0f8",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708e69c868a712fd72ea08",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ec5c868a712fd72efb6",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ef3c868a712fd72f3b1",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7091bbc868a712fd732cd1",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7093c9c868a712fd7362e5",
+              "column": 0,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a82c868a712fd72a7ed",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708a82c868a712fd72a7ef",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d54c868a712fd72d470",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d90c868a712fd72d8cc",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708df3c868a712fd72e0f8",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708e69c868a712fd72ea08",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ec5c868a712fd72efb6",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ef3c868a712fd72f3b1",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7091bbc868a712fd732cd1",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7093c9c868a712fd7362e5",
+              "column": 0,
+              "overlap": 6
+            }
+          ]
+        },
+        "african-countries": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2354734,
+            "1": 445,
+            "2": 99,
+            "3": 39,
+            "4": 20,
+            "5": 11,
+            "6": 32
+          },
+          "top": [
+            {
+              "table_id": "5a708b06c868a712fd72b05d",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708b0cc868a712fd72b0bc",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708b85c868a712fd72b894",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d36c868a712fd72d1f9",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d39c868a712fd72d227",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d3bc868a712fd72d237",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ee7c868a712fd72f285",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709006c868a712fd730825",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7093cbc868a712fd73631b",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70951ac868a712fd738964",
+              "column": 1,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708b06c868a712fd72b05d",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708b0cc868a712fd72b0bc",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708b85c868a712fd72b894",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d36c868a712fd72d1f9",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d39c868a712fd72d227",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708d3bc868a712fd72d237",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ee7c868a712fd72f285",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709006c868a712fd730825",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7093cbc868a712fd73631b",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70951ac868a712fd738964",
+              "column": 1,
+              "overlap": 6
+            }
+          ]
+        },
+        "iso-paesi": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2354180,
+            "1": 1138,
+            "2": 37,
+            "3": 9,
+            "4": 7,
+            "5": 3,
+            "6": 1,
+            "8": 5
+          },
+          "top": [
+            {
+              "table_id": "5a708d36c868a712fd72d1f9",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708d39c868a712fd72d227",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709006c868a712fd730825",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a0c0c868a712fd74d183",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a54cc868a712fd754b3a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7093cbc868a712fd73631b",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70b425c868a712fd76a320",
+              "column": 5,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b425c868a712fd76a325",
+              "column": 4,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70c8f5c868a712fd7850f3",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70a106c868a712fd74d7d4",
+              "column": 6,
+              "overlap": 4
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708d36c868a712fd72d1f9",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708d39c868a712fd72d227",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709006c868a712fd730825",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a0c0c868a712fd74d183",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a54cc868a712fd754b3a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7093cbc868a712fd73631b",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70b425c868a712fd76a320",
+              "column": 5,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b425c868a712fd76a325",
+              "column": 4,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70c8f5c868a712fd7850f3",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70a106c868a712fd74d7d4",
+              "column": 6,
+              "overlap": 4
+            }
+          ]
+        },
+        "sigle-stati-usa": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2354531,
+            "1": 678,
+            "2": 93,
+            "3": 34,
+            "4": 8,
+            "5": 13,
+            "6": 7,
+            "7": 3,
+            "8": 13
+          },
+          "top": [
+            {
+              "table_id": "5a708de4c868a712fd72dfb0",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7090b2c868a712fd731a40",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a698c868a712fd756598",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a813c868a712fd75830c",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70ac63c868a712fd75e90c",
+              "column": 5,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70ad15c868a712fd75fb77",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b20fc868a712fd7674c6",
+              "column": 3,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b88fc868a712fd76efd4",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70c8eec868a712fd785054",
+              "column": 2,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708de4c868a712fd72dfb0",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7090b2c868a712fd731a40",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a698c868a712fd756598",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a813c868a712fd75830c",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70ac63c868a712fd75e90c",
+              "column": 5,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70ad15c868a712fd75fb77",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b20fc868a712fd7674c6",
+              "column": 3,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b88fc868a712fd76efd4",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70c8eec868a712fd785054",
+              "column": 2,
+              "overlap": 8
+            }
+          ]
+        },
+        "aeroporti-iata": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2355260,
+            "1": 119,
+            "6": 1
+          },
+          "top": [
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ab5c868a712fd72ab43",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b71c868a712fd72b6ea",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b71c868a712fd72b700",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b75c868a712fd72b74c",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b85c868a712fd72b88c",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b9fc868a712fd72ba4a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708bfdc868a712fd72c0ef",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708c88c868a712fd72c51a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708c92c868a712fd72c5ef",
+              "column": 0,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708ab5c868a712fd72ab43",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b71c868a712fd72b6ea",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b71c868a712fd72b700",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b75c868a712fd72b74c",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b85c868a712fd72b88c",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708b9fc868a712fd72ba4a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708bfdc868a712fd72c0ef",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708c88c868a712fd72c51a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708c92c868a712fd72c5ef",
+              "column": 0,
+              "overlap": 1
+            }
+          ]
+        },
+        "currency-codes": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 2355103,
+            "1": 265,
+            "2": 3,
+            "3": 6,
+            "7": 3
+          },
+          "top": [
+            {
+              "table_id": "5a7093fbc868a712fd7367b5",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70a484c868a712fd753833",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70a484c868a712fd753833",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708a8fc868a712fd72a8f6",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708fc4c868a712fd7302a1",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a484c868a712fd753833",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 0,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70d970c868a712fd79cbe1",
+              "column": 3,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70dccbc868a712fd7a078a",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a709091c868a712fd7316c2",
+              "column": 2,
+              "overlap": 2
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a7093fbc868a712fd7367b5",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70a484c868a712fd753833",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70a484c868a712fd753833",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708a8fc868a712fd72a8f6",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708fc4c868a712fd7302a1",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a484c868a712fd753833",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 0,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70d970c868a712fd79cbe1",
+              "column": 3,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70dccbc868a712fd7a078a",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a709091c868a712fd7316c2",
+              "column": 2,
+              "overlap": 2
+            }
+          ]
+        },
+        "language-codes": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 2355294,
+            "1": 78,
+            "2": 4,
+            "3": 3,
+            "7": 1
+          },
+          "top": [
+            {
+              "table_id": "5a709fd8c868a712fd74ba08",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 3,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 6,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708f95c868a712fd73001b",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 4,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 5,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70c040c868a712fd7791a9",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708a7dc868a712fd72a77a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708a7dc868a712fd72a77a",
+              "column": 2,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a709fd8c868a712fd74ba08",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 3,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 6,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708f95c868a712fd73001b",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 4,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a5d4c868a712fd75569c",
+              "column": 5,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70c040c868a712fd7791a9",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708a7dc868a712fd72a77a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708a7dc868a712fd72a77a",
+              "column": 2,
+              "overlap": 1
+            }
+          ]
+        },
+        "airport-icao": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355373,
+            "1": 7
+          },
+          "top": [
+            {
+              "table_id": "5a708cb4c868a712fd72c836",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708d79c868a712fd72d72d",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708dddc868a712fd72df0e",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708e88c868a712fd72eccd",
+              "column": 3,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709cdec868a712fd746efe",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70b13bc868a712fd766243",
+              "column": 3,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70bd48c868a712fd774fa9",
+              "column": 2,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708cb4c868a712fd72c836",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708d79c868a712fd72d72d",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708dddc868a712fd72df0e",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708e88c868a712fd72eccd",
+              "column": 3,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709cdec868a712fd746efe",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70b13bc868a712fd766243",
+              "column": 3,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70bd48c868a712fd774fa9",
+              "column": 2,
+              "overlap": 1
+            }
+          ]
+        },
+        "stock-tickers": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355378,
+            "1": 1,
+            "4": 1
+          },
+          "top": [
+            {
+              "table_id": "5a7098f0c868a712fd740a7b",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 2,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a7098f0c868a712fd740a7b",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 2,
+              "overlap": 1
+            }
+          ]
+        },
+        "baseball-positions": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 2351521,
+            "1": 3476,
+            "2": 150,
+            "3": 31,
+            "4": 37,
+            "5": 40,
+            "6": 99,
+            "7": 26
+          },
+          "top": [
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708f62c868a712fd72fc75",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708fefc868a712fd730692",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709da3c868a712fd747ecf",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa54c868a712fd75b7f7",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa54c868a712fd75b7f7",
+              "column": 5,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa62c868a712fd75b933",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa73c868a712fd75bb1c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ae5ac868a712fd761b45",
+              "column": 2,
+              "overlap": 7
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708f62c868a712fd72fc75",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708fefc868a712fd730692",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709da3c868a712fd747ecf",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa54c868a712fd75b7f7",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa54c868a712fd75b7f7",
+              "column": 5,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa62c868a712fd75b933",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70aa73c868a712fd75bb1c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ae5ac868a712fd761b45",
+              "column": 2,
+              "overlap": 7
+            }
+          ]
+        },
+        "anni-disoccupazione": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2329436,
+            "1": 5227,
+            "2": 5264,
+            "3": 3252,
+            "4": 2617,
+            "5": 1761,
+            "6": 1655,
+            "7": 1279,
+            "8": 4889
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7ec868a712fd72a79a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a9ec868a712fd72a9de",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708aaac868a712fd72aa83",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7ec868a712fd72a79a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a9ec868a712fd72a9de",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708aaac868a712fd72aa83",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "baseball-years": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2329436,
+            "1": 5227,
+            "2": 5264,
+            "3": 3252,
+            "4": 2617,
+            "5": 1761,
+            "6": 1655,
+            "7": 1279,
+            "8": 4889
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7ec868a712fd72a79a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a9ec868a712fd72a9de",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708aaac868a712fd72aa83",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7ec868a712fd72a79a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a9ec868a712fd72a9de",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708aaac868a712fd72aa83",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "summer-olympic-years": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2328838,
+            "1": 10719,
+            "2": 6054,
+            "3": 3292,
+            "4": 2058,
+            "5": 1020,
+            "6": 856,
+            "7": 1206,
+            "8": 1337
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708abcc868a712fd72abb4",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ad8c868a712fd72ad31",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ae2c868a712fd72ae19",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708af8c868a712fd72af9c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b06c868a712fd72b061",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b0bc868a712fd72b0ad",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b1bc868a712fd72b1a6",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b30c868a712fd72b31f",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708abcc868a712fd72abb4",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ad8c868a712fd72ad31",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ae2c868a712fd72ae19",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708af8c868a712fd72af9c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b06c868a712fd72b061",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b0bc868a712fd72b0ad",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b1bc868a712fd72b1a6",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b30c868a712fd72b31f",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "world-cup-years": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2328676,
+            "1": 11379,
+            "2": 6316,
+            "3": 3227,
+            "4": 1669,
+            "5": 1063,
+            "6": 776,
+            "7": 539,
+            "8": 1735
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7ec868a712fd72a79a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a9fc868a712fd72a9eb",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708abcc868a712fd72abb4",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ad5c868a712fd72acf2",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ae2c868a712fd72ae19",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76c",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7ec868a712fd72a79a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a9fc868a712fd72a9eb",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708abcc868a712fd72abb4",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ad5c868a712fd72acf2",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ae2c868a712fd72ae19",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "leap-days": {
+          "query_size": 4,
+          "overlap_histogram": {
+            "0": 2355376,
+            "1": 4
+          },
+          "top": [
+            {
+              "table_id": "5a708b50c868a712fd72b54b",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a7091b5c868a712fd732bf1",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70aa61c868a712fd75b914",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70e91dc868a712fd7b367e",
+              "column": 0,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708b50c868a712fd72b54b",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a7091b5c868a712fd732bf1",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70aa61c868a712fd75b914",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70e91dc868a712fd7b367e",
+              "column": 0,
+              "overlap": 1
+            }
+          ]
+        },
+        "us-election-years": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2329657,
+            "1": 10642,
+            "2": 5641,
+            "3": 3246,
+            "4": 1981,
+            "5": 1063,
+            "6": 1607,
+            "7": 1516,
+            "8": 27
+          },
+          "top": [
+            {
+              "table_id": "5a708f78c868a712fd72fdde",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708fadc868a712fd730189",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709008c868a712fd730842",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70947ec868a712fd737854",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709dc6c868a712fd7482b3",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a12ac868a712fd74da9e",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a6d4c868a712fd7569be",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a6d4c868a712fd7569c3",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b263c868a712fd767e1f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b309c868a712fd768b36",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708f78c868a712fd72fdde",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708fadc868a712fd730189",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709008c868a712fd730842",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70947ec868a712fd737854",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709dc6c868a712fd7482b3",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a12ac868a712fd74da9e",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a6d4c868a712fd7569be",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a6d4c868a712fd7569c3",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b263c868a712fd767e1f",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70b309c868a712fd768b36",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "months": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2354981,
+            "1": 365,
+            "2": 9,
+            "3": 5,
+            "4": 4,
+            "5": 4,
+            "6": 3,
+            "7": 2,
+            "8": 7
+          },
+          "top": [
+            {
+              "table_id": "5a70937bc868a712fd735ab6",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70937bc868a712fd735ab7",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709f8ac868a712fd74b0f3",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70c0b0c868a712fd779bc2",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70d794c868a712fd79ab06",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70dbf5c868a712fd79f282",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70e976c868a712fd7b3e8d",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70d2d0c868a712fd7935f7",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70e2bac868a712fd7a9805",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70cca6c868a712fd78ad9b",
+              "column": 0,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70937bc868a712fd735ab6",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70937bc868a712fd735ab7",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709f8ac868a712fd74b0f3",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70c0b0c868a712fd779bc2",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70d794c868a712fd79ab06",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70dbf5c868a712fd79f282",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70e976c868a712fd7b3e8d",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70d2d0c868a712fd7935f7",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70e2bac868a712fd7a9805",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70cca6c868a712fd78ad9b",
+              "column": 0,
+              "overlap": 6
+            }
+          ]
+        },
+        "nobel-physics-years": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2353863,
+            "1": 784,
+            "2": 248,
+            "3": 69,
+            "4": 58,
+            "5": 34,
+            "6": 36,
+            "7": 34,
+            "8": 254
+          },
+          "top": [
+            {
+              "table_id": "5a708abcc868a712fd72abb4",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ae2c868a712fd72ae19",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708aeac868a712fd72aeb1",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b50c868a712fd72b54b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b73c868a712fd72b72d",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b74c868a712fd72b730",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708babc868a712fd72bb9e",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708bc9c868a712fd72bce1",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708cccc868a712fd72ca91",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708cdbc868a712fd72cbbc",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708abcc868a712fd72abb4",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708ae2c868a712fd72ae19",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708aeac868a712fd72aeb1",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b50c868a712fd72b54b",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b73c868a712fd72b72d",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708b74c868a712fd72b730",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708babc868a712fd72bb9e",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708bc9c868a712fd72bce1",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708cccc868a712fd72ca91",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708cdbc868a712fd72cbbc",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "theatres": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 2355367,
+            "1": 11,
+            "2": 1,
+            "4": 1
+          },
+          "top": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a709370c868a712fd73591c",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a709370c868a712fd73591a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709370c868a712fd73591b",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70965ac868a712fd73cdac",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70a490c868a712fd7539fb",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70ac71c868a712fd75eaf8",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70af1ec868a712fd763177",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70be76c868a712fd776b0f",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70be7ac868a712fd776b99",
+              "column": 1,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a709370c868a712fd73591c",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a709370c868a712fd73591a",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709370c868a712fd73591b",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70965ac868a712fd73cdac",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70a490c868a712fd7539fb",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70ac71c868a712fd75eaf8",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70af1ec868a712fd763177",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70be76c868a712fd776b0f",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70be7ac868a712fd776b99",
+              "column": 1,
+              "overlap": 1
+            }
+          ]
+        },
+        "baseball-teams": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2352925,
+            "1": 951,
+            "2": 753,
+            "3": 590,
+            "4": 64,
+            "5": 44,
+            "6": 53
+          },
+          "top": [
+            {
+              "table_id": "5a708e06c868a712fd72e1cc",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708fefc868a712fd730692",
+              "column": 3,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70905fc868a712fd7311ae",
+              "column": 3,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70956cc868a712fd7392fe",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70969dc868a712fd73d402",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70969dc868a712fd73d402",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7096b6c868a712fd73d5fe",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a21ac868a712fd74f65b",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a416c868a712fd752c7d",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a481c868a712fd7537bc",
+              "column": 2,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708e06c868a712fd72e1cc",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708fefc868a712fd730692",
+              "column": 3,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70905fc868a712fd7311ae",
+              "column": 3,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70956cc868a712fd7392fe",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70969dc868a712fd73d402",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70969dc868a712fd73d402",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a7096b6c868a712fd73d5fe",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a21ac868a712fd74f65b",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a416c868a712fd752c7d",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a481c868a712fd7537bc",
+              "column": 2,
+              "overlap": 6
+            }
+          ]
+        },
+        "indie-developers": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 2355329,
+            "1": 42,
+            "2": 7,
+            "3": 1,
+            "4": 1
+          },
+          "top": [
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70db76c868a712fd79e82e",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70ad78c868a712fd760619",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70b5ddc868a712fd76c5d7",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70c724c868a712fd7824a5",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70db77c868a712fd79e82f",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70db78c868a712fd79e833",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70db79c868a712fd79e834",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70e06bc868a712fd7a5ea8",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708fc9c868a712fd73030c",
+              "column": 1,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70db76c868a712fd79e82e",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70ad78c868a712fd760619",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70b5ddc868a712fd76c5d7",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70c724c868a712fd7824a5",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70db77c868a712fd79e82f",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70db78c868a712fd79e833",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70db79c868a712fd79e834",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70e06bc868a712fd7a5ea8",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708fc9c868a712fd73030c",
+              "column": 1,
+              "overlap": 1
+            }
+          ]
+        },
+        "airlines": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355338,
+            "1": 30,
+            "2": 5,
+            "4": 5,
+            "6": 2
+          },
+          "top": [
+            {
+              "table_id": "5a708f2fc868a712fd72f81c",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70928dc868a712fd7343cd",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70a620c868a712fd755d36",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70ac0fc868a712fd75e0e6",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70ac10c868a712fd75e0e7",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70edaac868a712fd7bb3e3",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708db4c868a712fd72db5a",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a2c1c868a712fd7507e8",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70b200c868a712fd76726f",
+              "column": 0,
+              "overlap": 2
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708f2fc868a712fd72f81c",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70aa27c868a712fd75b3a4",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70928dc868a712fd7343cd",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70a620c868a712fd755d36",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70ac0fc868a712fd75e0e6",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70ac10c868a712fd75e0e7",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70edaac868a712fd7bb3e3",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708db4c868a712fd72db5a",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a2c1c868a712fd7507e8",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70b200c868a712fd76726f",
+              "column": 0,
+              "overlap": 2
+            }
+          ]
+        },
+        "universities": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 2355084,
+            "1": 204,
+            "2": 40,
+            "3": 23,
+            "4": 15,
+            "5": 14
+          },
+          "top": [
+            {
+              "table_id": "5a708f1bc868a712fd72f62a",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709936c868a712fd741030",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70996ac868a712fd7415b6",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70996ac868a712fd7415b7",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70a6f3c868a712fd756c64",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70aac0c868a712fd75c144",
+              "column": 5,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ac63c868a712fd75e90c",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b293c868a712fd76813c",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3d1c868a712fd769cff",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70c765c868a712fd782c02",
+              "column": 0,
+              "overlap": 5
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708f1bc868a712fd72f62a",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709936c868a712fd741030",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70996ac868a712fd7415b6",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70996ac868a712fd7415b7",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70a6f3c868a712fd756c64",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70aac0c868a712fd75c144",
+              "column": 5,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ac63c868a712fd75e90c",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b293c868a712fd76813c",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3d1c868a712fd769cff",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70c765c868a712fd782c02",
+              "column": 0,
+              "overlap": 5
+            }
+          ]
+        },
+        "tech-companies": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355048,
+            "1": 258,
+            "2": 50,
+            "3": 16,
+            "4": 7,
+            "6": 1
+          },
+          "top": [
+            {
+              "table_id": "5a70db62c868a712fd79e667",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708b36c868a712fd72b382",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a7095b5c868a712fd73a1e7",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a709d92c868a712fd747dc9",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70a2d8c868a712fd750c32",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70a2e2c868a712fd750ddb",
+              "column": 3,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70ca4fc868a712fd7873f3",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70dd6cc868a712fd7a1572",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708adec868a712fd72add9",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708ef8c868a712fd72f415",
+              "column": 0,
+              "overlap": 3
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70db62c868a712fd79e667",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708b36c868a712fd72b382",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a7095b5c868a712fd73a1e7",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a709d92c868a712fd747dc9",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70a2d8c868a712fd750c32",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70a2e2c868a712fd750ddb",
+              "column": 3,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70ca4fc868a712fd7873f3",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70dd6cc868a712fd7a1572",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708adec868a712fd72add9",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708ef8c868a712fd72f415",
+              "column": 0,
+              "overlap": 3
+            }
+          ]
+        },
+        "football-clubs": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2351391,
+            "1": 3577,
+            "2": 317,
+            "3": 36,
+            "4": 27,
+            "5": 19,
+            "6": 13
+          },
+          "top": [
+            {
+              "table_id": "5a708bcec868a712fd72bd18",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709202c868a712fd7334d8",
+              "column": 3,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709781c868a712fd73ecc3",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709781c868a712fd73ecc4",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709781c868a712fd73ecc5",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709994c868a712fd741a88",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709996c868a712fd741ac0",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a699c868a712fd75659a",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70ae72c868a712fd761d6d",
+              "column": 4,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70afb8c868a712fd763de7",
+              "column": 4,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708bcec868a712fd72bd18",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709202c868a712fd7334d8",
+              "column": 3,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709781c868a712fd73ecc3",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709781c868a712fd73ecc4",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709781c868a712fd73ecc5",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709994c868a712fd741a88",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709996c868a712fd741ac0",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70a699c868a712fd75659a",
+              "column": 2,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70ae72c868a712fd761d6d",
+              "column": 4,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70afb8c868a712fd763de7",
+              "column": 4,
+              "overlap": 6
+            }
+          ]
+        },
+        "space-agencies": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355207,
+            "1": 156,
+            "2": 9,
+            "3": 4,
+            "4": 4
+          },
+          "top": [
+            {
+              "table_id": "5a708ac1c868a712fd72ac00",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708e03c868a712fd72e1b7",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70af71c868a712fd763735",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70d174c868a712fd791a1f",
+              "column": 4,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708ac1c868a712fd72abff",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70af71c868a712fd763736",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70cdfec868a712fd78dcac",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70cf91c868a712fd78fcf9",
+              "column": 3,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708f37c868a712fd72f8d9",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a7092ccc868a712fd73491d",
+              "column": 4,
+              "overlap": 2
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708ac1c868a712fd72ac00",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708e03c868a712fd72e1b7",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70af71c868a712fd763735",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70d174c868a712fd791a1f",
+              "column": 4,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708ac1c868a712fd72abff",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70af71c868a712fd763736",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70cdfec868a712fd78dcac",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70cf91c868a712fd78fcf9",
+              "column": 3,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708f37c868a712fd72f8d9",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a7092ccc868a712fd73491d",
+              "column": 4,
+              "overlap": 2
+            }
+          ]
+        },
+        "elementi": {
+          "query_size": 10,
+          "overlap_histogram": {
+            "0": 2340211,
+            "1": 14685,
+            "2": 435,
+            "3": 15,
+            "4": 27,
+            "5": 3,
+            "10": 4
+          },
+          "top": [
+            {
+              "table_id": "5a708a87c868a712fd72a821",
+              "column": 2,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a709732c868a712fd73e212",
+              "column": 1,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a70a4bfc868a712fd753e57",
+              "column": 0,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a70c8aec868a712fd78493d",
+              "column": 2,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a708b3cc868a712fd72b406",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a7093a5c868a712fd735f10",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709812c868a712fd73f8eb",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a708adac868a712fd72ad9f",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b3cc868a712fd72b407",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b65c868a712fd72b603",
+              "column": 0,
+              "overlap": 4
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a87c868a712fd72a821",
+              "column": 2,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a709732c868a712fd73e212",
+              "column": 1,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a70a4bfc868a712fd753e57",
+              "column": 0,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a70c8aec868a712fd78493d",
+              "column": 2,
+              "overlap": 10
+            },
+            {
+              "table_id": "5a708b3cc868a712fd72b406",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a7093a5c868a712fd735f10",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a709812c868a712fd73f8eb",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a708adac868a712fd72ad9f",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b3cc868a712fd72b407",
+              "column": 2,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b65c868a712fd72b603",
+              "column": 0,
+              "overlap": 4
+            }
+          ]
+        },
+        "pianeti": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2354568,
+            "1": 686,
+            "2": 41,
+            "3": 15,
+            "4": 13,
+            "5": 36,
+            "6": 3,
+            "7": 5,
+            "8": 13
+          },
+          "top": [
+            {
+              "table_id": "5a708adac868a712fd72ad9e",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af28",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708bd5c868a712fd72bdc5",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708e75c868a712fd72eb38",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709008c868a712fd73084a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7090c7c868a712fd731c6d",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709209c868a712fd7335b6",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a0b1c868a712fd74d075",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a1b8c868a712fd74ee3a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a2edc868a712fd750f73",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708adac868a712fd72ad9e",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af28",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708bd5c868a712fd72bdc5",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708e75c868a712fd72eb38",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709008c868a712fd73084a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7090c7c868a712fd731c6d",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709209c868a712fd7335b6",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a0b1c868a712fd74d075",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a1b8c868a712fd74ee3a",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70a2edc868a712fd750f73",
+              "column": 0,
+              "overlap": 8
+            }
+          ]
+        },
+        "linguaggi": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 2352600,
+            "1": 2645,
+            "2": 45,
+            "3": 31,
+            "4": 15,
+            "5": 14,
+            "6": 18,
+            "7": 7,
+            "8": 5
+          },
+          "top": [
+            {
+              "table_id": "5a709018c868a712fd7309bd",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709363c868a712fd735793",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7096bec868a712fd73d6c9",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70acb9c868a712fd75f1e5",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70d272c868a712fd792d6e",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7094d9c868a712fd738088",
+              "column": 6,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709c1fc868a712fd746082",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ad89c868a712fd760719",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ad89c868a712fd76071c",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ad89c868a712fd76071f",
+              "column": 0,
+              "overlap": 7
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a709018c868a712fd7309bd",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a709363c868a712fd735793",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7096bec868a712fd73d6c9",
+              "column": 1,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70acb9c868a712fd75f1e5",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70d272c868a712fd792d6e",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a7094d9c868a712fd738088",
+              "column": 6,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709c1fc868a712fd746082",
+              "column": 2,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ad89c868a712fd760719",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ad89c868a712fd76071c",
+              "column": 0,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a70ad89c868a712fd76071f",
+              "column": 0,
+              "overlap": 7
+            }
+          ]
+        },
+        "ship-types": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355183,
+            "1": 157,
+            "2": 34,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "top": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70af7fc868a712fd76383b",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ba84c868a712fd77174e",
+              "column": 4,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70c624c868a712fd780f7c",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708e32c868a712fd72e54b",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708e32c868a712fd72e555",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70928bc868a712fd734380",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70946dc868a712fd737693",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70946dc868a712fd737698",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70946dc868a712fd737699",
+              "column": 2,
+              "overlap": 2
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70af7fc868a712fd76383b",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70ba84c868a712fd77174e",
+              "column": 4,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a70c624c868a712fd780f7c",
+              "column": 1,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708e32c868a712fd72e54b",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708e32c868a712fd72e555",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a70928bc868a712fd734380",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70946dc868a712fd737693",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70946dc868a712fd737698",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70946dc868a712fd737699",
+              "column": 2,
+              "overlap": 2
+            }
+          ]
+        },
+        "si-units": {
+          "query_size": 10,
+          "overlap_histogram": {
+            "0": 2328109,
+            "1": 26689,
+            "2": 508,
+            "3": 40,
+            "4": 33,
+            "6": 1
+          },
+          "top": [
+            {
+              "table_id": "5a70926ec868a712fd7340db",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708adac868a712fd72ad9f",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b65c868a712fd72b603",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 22,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 23,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 24,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 25,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 26,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 27,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 28,
+              "overlap": 4
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70926ec868a712fd7340db",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708adac868a712fd72ad9f",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708b65c868a712fd72b603",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 22,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 23,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 24,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 25,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 26,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 27,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a708d3ac868a712fd72d229",
+              "column": 28,
+              "overlap": 4
+            }
+          ]
+        },
+        "constellations": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 2355050,
+            "1": 275,
+            "2": 28,
+            "3": 10,
+            "4": 7,
+            "5": 5,
+            "6": 5
+          },
+          "top": [
+            {
+              "table_id": "5a708fcbc868a712fd730326",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70900cc868a712fd730891",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70916fc868a712fd73257c",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70c6fcc868a712fd7821b8",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70d51ac868a712fd796f0b",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708bdfc868a712fd72bef8",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a708f9cc868a712fd7300ea",
+              "column": 4,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70abbec868a712fd75d841",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b887c868a712fd76ef27",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70be76c868a712fd776b05",
+              "column": 3,
+              "overlap": 5
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708fcbc868a712fd730326",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70900cc868a712fd730891",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70916fc868a712fd73257c",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70c6fcc868a712fd7821b8",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70d51ac868a712fd796f0b",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708bdfc868a712fd72bef8",
+              "column": 1,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a708f9cc868a712fd7300ea",
+              "column": 4,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70abbec868a712fd75d841",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b887c868a712fd76ef27",
+              "column": 2,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70be76c868a712fd776b05",
+              "column": 3,
+              "overlap": 5
+            }
+          ]
+        },
+        "mineral-names": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 2355354,
+            "1": 25,
+            "2": 1
+          },
+          "top": [
+            {
+              "table_id": "5a70a39bc868a712fd751fac",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708b3cc868a712fd72b406",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708fc6c868a712fd7302da",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709179c868a712fd732620",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709320c868a712fd7351f7",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709320c868a712fd7351f7",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a7094b5c868a712fd737d87",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a7094e8c868a712fd738234",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70a2c4c868a712fd75082f",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70a303c868a712fd751208",
+              "column": 0,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70a39bc868a712fd751fac",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708b3cc868a712fd72b406",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708fc6c868a712fd7302da",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709179c868a712fd732620",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709320c868a712fd7351f7",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a709320c868a712fd7351f7",
+              "column": 2,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a7094b5c868a712fd737d87",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a7094e8c868a712fd738234",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70a2c4c868a712fd75082f",
+              "column": 1,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a70a303c868a712fd751208",
+              "column": 0,
+              "overlap": 1
+            }
+          ]
+        },
+        "aircraft-models": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 2355332,
+            "1": 40,
+            "2": 7,
+            "3": 1
+          },
+          "top": [
+            {
+              "table_id": "5a70deb5c868a712fd7a3388",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708cd8c868a712fd72cb78",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708fe0c868a712fd73054d",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a7098b7c868a712fd74051f",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a638c868a712fd755f2c",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70b200c868a712fd76726e",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70d4f5c868a712fd796a86",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70e7ffc868a712fd7b175c",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708ac8c868a712fd72ac5c",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708ae9c868a712fd72ae9f",
+              "column": 0,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70deb5c868a712fd7a3388",
+              "column": 2,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708cd8c868a712fd72cb78",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708fe0c868a712fd73054d",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a7098b7c868a712fd74051f",
+              "column": 0,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70a638c868a712fd755f2c",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70b200c868a712fd76726e",
+              "column": 1,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70d4f5c868a712fd796a86",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70e7ffc868a712fd7b175c",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708ac8c868a712fd72ac5c",
+              "column": 0,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708ae9c868a712fd72ae9f",
+              "column": 0,
+              "overlap": 1
+            }
+          ]
+        }
+      }
+    },
+    "controlled": {
+      "tables": 13,
+      "columns": 20,
+      "queries": {
+        "citta-usa": {
+          "query_size": 7,
+          "overlap_histogram": {
+            "0": 15,
+            "5": 1,
+            "6": 2,
+            "7": 2
+          },
+          "top": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 5
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 5
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 7
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "museum-cities-qualified": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 18,
+            "5": 2
+          },
+          "top": [
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 5
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 5
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 5
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "iso-paesi": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 19,
+            "2": 1
+          },
+          "top": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 2
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 2
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "sigle-stati-usa": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 19,
+            "8": 1
+          },
+          "top": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 8
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "anni-disoccupazione": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 18,
+            "8": 2
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "baseball-years": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 18,
+            "8": 2
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 8
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "theatres": {
+          "query_size": 5,
+          "overlap_histogram": {
+            "0": 19,
+            "4": 1
+          },
+          "top": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 4
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 4
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 4
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "baseball-teams": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 18,
+            "2": 1,
+            "3": 1
+          },
+          "top": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 2
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 2
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 3
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 2
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "ship-types": {
+          "query_size": 6,
+          "overlap_histogram": {
+            "0": 19,
+            "6": 1
+          },
+          "top": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 6
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 6
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 6
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        },
+        "linguaggi": {
+          "query_size": 8,
+          "overlap_histogram": {
+            "0": 19,
+            "1": 1
+          },
+          "top": [
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 1
+            }
+          ],
+          "observed_scores": [
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 1
+            }
+          ],
+          "all_scores": [
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a766",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7bc868a712fd72a767",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a768",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76a",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708a7cc868a712fd72a76b",
+              "column": 3,
+              "overlap": 1
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708af2c868a712fd72af30",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 3,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a708d01c868a712fd72ce6e",
+              "column": 6,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709105c868a712fd731f7c",
+              "column": 2,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70948ac868a712fd73797a",
+              "column": 1,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a709701c868a712fd73ddc3",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70aba0c868a712fd75d598",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70b3c4c868a712fd769c00",
+              "column": 0,
+              "overlap": 0
+            },
+            {
+              "table_id": "5a70baf6c868a712fd771fe7",
+              "column": 0,
+              "overlap": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

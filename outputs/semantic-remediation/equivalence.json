@@ -1,0 +1,14 @@
+{
+  "historical_manifest_sha256": "3f7d2866124317fa03a37e33513cf58acb92b4140a74021856e455d52df35f27",
+  "historical_jar_sha256": "b395b35e187ce3fe694b2d2bfdf0192def56df61233597c3bcbcac97d8e76036",
+  "replay_jar_sha256": "931b32890cf0d405d95b4c97dea498cbacf2538fff65d4d100ff530c7788f934",
+  "archive_sha256": "50f467d250a303df9e331828ffc10ddd97807277a5b6db99b5f6c20eaf5f0fd0",
+  "index_corpus_sha256": "ff768b1eb2f981b8ed6c11e15eae24db86e9e510719e072166e207e75e14ffb2",
+  "full_queries": 40,
+  "full_hits": 196,
+  "controlled_queries": 10,
+  "controlled_hits": 18,
+  "judgments_replayed": 385,
+  "historical_metrics_reproduced": true,
+  "scope": "exact ranking rows, overlap, metadata, witnesses and historical metrics for the frozen workload"
+}

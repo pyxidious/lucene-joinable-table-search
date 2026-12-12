@@ -9,18 +9,22 @@ import tarfile
 import tempfile
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 from openpyxl import load_workbook
 
 from annotations import (FIRST_ROW, HEADERS, allocate, consolidate, export_workbooks, finalize,
                          fleiss_kappa, read_votes)
-from collect import find_tables, save
+from collect import find_tables, rank, save
 from evaluate import load_json, study_metrics
-from human_eval import HERE, case_id, column_key, digest, project_subset, score, validate_protocol
+from human_eval import (FILES, HERE, build_index, case_id, column_key, digest, project_subset, score,
+                        validate_protocol, verified_run)
+from remediate import corrected_query, read_new_judgments
 
 
 ROOT = HERE.parent.parent
-JAR = ROOT / "target/homework5.jar"
+JAR = Path(os.environ.get("MERGELIST_JAR", ROOT / "target/homework5.jar")).resolve()
+JAVA_ENABLED = os.environ.get("MERGELIST_JAVA_TEST") == "1"
 
 
 def hit(rank, case):
@@ -116,20 +120,81 @@ class HumanEvaluationTest(unittest.TestCase):
         labels = {case: int(case in ("a1", "a19")) for ids in candidates.values() for case in ids}
         full = {"a": [hit(1, "a0"), hit(2, "a1")], "b": []}
         subset = {"a": [hit(1, "a1")], "b": [hit(1, "b0")]}
-        result = study_metrics(protocol, "demo", full, subset, candidates, labels)
+        positive = {"a": ["a1"], "b": ["b0"]}
+        result = study_metrics(protocol, "demo", full, subset, candidates, labels, positive)
         overall = result["full_retrieval"]["macro"]
         controlled = result["controlled_subset"]["macro"]
         self.assertAlmostEqual(overall["precision_at_3"], 1 / 6)
         self.assertAlmostEqual(overall["precision_at_5"], 1 / 10)
         self.assertEqual(overall["mrr_at_5"], .25)
+        self.assertEqual(overall["retrieved_precision_at_5"], .25)
+        self.assertEqual(result["full_retrieval"]["micro"]["retrieved_precision_at_5"], .5)
+        self.assertAlmostEqual(overall["slot_completeness_at_5"], .2)
+        self.assertEqual(overall["success_at_1"], 0)
+        self.assertEqual(overall["success_at_3"], .5)
+        self.assertEqual(result["full_retrieval"]["totals_by_cutoff"]["5"]["empty_lists"], 1)
         self.assertEqual(controlled["precision_at_1"], .5)
         self.assertEqual(controlled["recall_at_5"], .5)
         self.assertAlmostEqual(controlled["f1_at_5"], 1 / 7)
+        self.assertAlmostEqual(controlled["retrieved_f1_at_5"], 1 / 3)
+        self.assertEqual(result["controlled_subset"]["micro"]["retrieved_f1_at_5"], .5)
+        self.assertEqual(controlled["theoretical_precision_ceiling_at_5"], .2)
+        self.assertEqual(controlled["positive_overlap_precision_ceiling_at_5"], .1)
         self.assertIsNone(result["controlled_subset"]["per_query"]["b"]["recall_at_5"])
         with self.assertRaisesRegex(ValueError, "finalized binary judgment"):
-            study_metrics(protocol, "demo", full, subset, candidates, {**labels, "a19": "uncertain"})
+            study_metrics(protocol, "demo", full, subset, candidates, {**labels, "a19": "uncertain"}, positive)
         with self.assertRaisesRegex(ValueError, "20 distinct judged candidates"):
-            study_metrics(protocol, "demo", full, {**subset, "a": [hit(1, "b0")]}, candidates, labels)
+            study_metrics(protocol, "demo", full, {**subset, "a": [hit(1, "b0")]}, candidates, labels, positive)
+        with self.assertRaisesRegex(ValueError, "exhaustive positive-overlap set"):
+            study_metrics(protocol, "demo", full, subset, candidates, labels, {**positive, "a": ["a1", "a19"]})
+
+    def test_exact_frozen_bytes_and_follow_up_judgment_gate(self):
+        with tempfile.TemporaryDirectory() as work:
+            run = Path(work)
+            for name in FILES:
+                save(run / name, {"name": name, "text": "Bogotá"})
+                self.assertNotIn(b"\r\n", (run / name).read_bytes())
+            save(run / "manifest.json", {"files": {name: digest(run / name) for name in FILES}})
+            verified_run(run)
+            subset = run / "subset.ndjson"
+            subset.write_bytes(subset.read_bytes().replace(b"\n", b"\r\n"))
+            with self.assertRaisesRegex(ValueError, "checksum mismatch: subset.ndjson"):
+                verified_run(run)
+
+            original = {"id": "south-american-capitals", "goal": "Fixture goal",
+                        "values": ["Bogot?", "Quito", "Asunci?n"]}
+            self.assertEqual(corrected_query(original)["values"], ["Bogotá", "Quito", "Asunción"])
+            self.assertEqual(original["values"], ["Bogot?", "Quito", "Asunci?n"])
+            votes = run / "new.csv"
+            votes.write_text("case_id,label,judge,reason\na,,,\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "New human judgment required"):
+                read_new_judgments(votes, {"a"})
+            votes.write_text("case_id,label,judge,reason\na,1,Fixture reviewer,Fixture evidence\n", encoding="utf-8")
+            self.assertEqual(read_new_judgments(votes, {"a"}), {"a": 1})
+
+    @unittest.skipUnless(JAVA_ENABLED, "requires opt-in and a rebuilt MergeList JAR")
+    def test_search_json_round_trips_unicode_under_non_utf8_java_defaults(self):
+        self.assertTrue(JAR.is_file(), JAR)
+        page = "São Paulo\u2028東京\n😀"
+        header = "Località [東京]"
+        identifier = "t-é[東京]"
+        table = {"_id": {"$oid": identifier}, "referenceContext": page, "cells": [
+            {"Coordinates": {"row": i, "column": 0}, "isHeader": i == 0, "cleanedText": text}
+            for i, text in enumerate([header, "Bogotá", "Asunción", "😀"])]}
+        with tempfile.TemporaryDirectory(dir=ROOT / "target") as work:
+            directory = Path(work)
+            source = directory / "fixture.ndjson"
+            source.write_bytes((json.dumps(table, ensure_ascii=False) + "\n").encode("utf-8"))
+            index = directory / "index"
+            with patch.dict(os.environ, {"JAVA_TOOL_OPTIONS":
+                    "-Dfile.encoding=windows-1252 -Dstdout.encoding=windows-1252"}):
+                build_index("java", JAR, source, index)
+                query = directory / "query.json"
+                actual = rank("java", JAR, index, ["Bogota\u0301", "Asunción", "😀"], 5, query)
+                self.assertEqual(rank("java", JAR, index, [], 5, query), [])
+            self.assertEqual(actual, [{"rank": 1, "overlap": 3, "table_id": identifier, "column": 0,
+                                      "page": page, "engine_header": header,
+                                      "witnesses": ["Asunción", "Bogotá", "😀"]}])
 
     def test_extract_context_from_ndjson_and_archive(self):
         source = ROOT / "demo/mentor-estratto.ndjson"

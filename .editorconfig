@@ -1,0 +1,11 @@
+root = true
+
+[*.{py,java,md}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[outputs/**.ndjson]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true

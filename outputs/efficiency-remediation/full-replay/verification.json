@@ -1,0 +1,24 @@
+{
+  "measured_pairs": 115,
+  "warmup_pairs": 46,
+  "non_timing_fields_match": true,
+  "profile_differences_old_and_replay": {
+    "index_bytes": [
+      327908801,
+      327921225
+    ],
+    "java": [
+      "17.0.21.1+2",
+      "21.0.9+10-LTS"
+    ],
+    "os": [
+      "amd64 Linux",
+      "amd64 Windows 11"
+    ]
+  },
+  "main_workload": {
+    "merge_median_ms": 1.7581505000000002,
+    "brute_median_ms": 575.7573500000001,
+    "median_paired_speedup": 333.91106452215683
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "cohorts": {
+    "full": {
+      "queries": 40,
+      "judged_pairs": 196
+    },
+    "controlled": {
+      "queries": 10,
+      "judged_pairs": 200
+    }
+  },
+  "summary_sha256": "c5d9d8c3826b1b702391617a4bb06dc492ae6a2ebca8c74820862899defa154f",
+  "semantic_pairs_sha256": "5afce7fd040827b14d343ab6fa4fcf7f6e552c1ed591028ee7a420cb8d02efbc"
+}

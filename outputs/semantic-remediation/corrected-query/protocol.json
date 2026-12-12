@@ -1,0 +1,33 @@
+{
+  "cutoffs": [
+    1,
+    3,
+    5
+  ],
+  "original": {
+    "id": "south-american-capitals",
+    "category": "geographic_names",
+    "goal": "Add current city population or coordinates to South American national capitals.",
+    "values": [
+      "Lima",
+      "Bogot?",
+      "Santiago",
+      "Quito",
+      "Montevideo",
+      "Asunci?n"
+    ]
+  },
+  "corrected": {
+    "id": "south-american-capitals-utf8",
+    "category": "geographic_names",
+    "goal": "Add current city population or coordinates to South American national capitals.",
+    "values": [
+      "Lima",
+      "Bogotá",
+      "Santiago",
+      "Quito",
+      "Montevideo",
+      "Asunción"
+    ]
+  }
+}

@@ -13,6 +13,7 @@ public final class Main {
             Homework 5 – Joinable Table Search
               index   <tables.ndjson|tables.tar.gz> <indice> [max-tabelle]
               search  <indice> <query.json> <k>
+              search-json <indice> <query.json> <k>
               compare <indice> <tables.ndjson|tables.tar.gz> <query.json> <k> [max-tabelle]
               workload <indice-pilota> <query-benchmark.json>
               benchmark <indice> <tables.ndjson|tables.tar.gz> <query-benchmark.json> <output> [max-tabelle]
@@ -39,7 +40,8 @@ public final class Main {
         }
         return switch (args[0]) {
             case "index" -> build(args);
-            case "search" -> search(args);
+            case "search" -> search(args, false);
+            case "search-json" -> search(args, true);
             case "compare" -> compare(args);
             case "workload" -> workload(args);
             case "benchmark" -> benchmark(args);
@@ -61,13 +63,17 @@ public final class Main {
         return 0;
     }
 
-    private static int search(String[] args) throws IOException {
+    private static int search(String[] args, boolean machineReadable) throws IOException {
         requireArgCount(args, 4, 4);
         var query = MentorReader.readQuery(Path.of(args[2]));
         int k = Integer.parseInt(args[3]);
         try (var directory = LuceneIndex.openExisting(Path.of(args[1]));
              var reader = DirectoryReader.open(directory)) {
             var result = new MergeList(reader).search(query, k, 5);
+            if (machineReadable) {
+                writeRanking(reader, query.size(), result);
+                return 0;
+            }
             System.out.printf("Valori distinti query: %d | Posting visitate: %d | Colonne candidate: %d%n",
                     query.size(), result.postingsVisited(), result.candidates());
             int rank = 0;
@@ -80,6 +86,36 @@ public final class Main {
             }
         }
         return 0;
+    }
+
+    private static void writeRanking(DirectoryReader reader, int distinctTerms, MergeList.Result result)
+            throws IOException {
+        var response = JSON.createObjectNode();
+        response.put("index_documents", reader.numDocs());
+        response.put("corpus_sha256", reader.getIndexCommit().getUserData().get(LuceneIndex.CORPUS_HASH));
+        response.put("distinct_terms", distinctTerms);
+        response.put("postings", result.postingsVisited());
+        response.put("candidates", result.candidates());
+        var hits = response.putArray("hits");
+        int rank = 0;
+        for (var match : result.matches()) {
+            var hit = match.hit();
+            var row = hits.addObject();
+            row.put("rank", ++rank);
+            row.put("overlap", hit.overlap());
+            row.put("table_id", hit.id().table());
+            row.put("column", hit.id().position());
+            row.put("page", match.page());
+            row.put("engine_header", match.header());
+            var witnesses = row.putArray("witnesses");
+            match.commonValues().forEach(witnesses::add);
+        }
+        // Write encoded bytes directly. Console encoding is independent of file.encoding.
+        System.out.write(JSON.writeValueAsBytes(response));
+        System.out.write('\n');
+        if (System.out.checkError()) {
+            throw new IOException("Impossibile scrivere il ranking JSON.");
+        }
     }
 
     private static int compare(String[] args) throws IOException {

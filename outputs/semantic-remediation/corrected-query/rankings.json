@@ -1,0 +1,199 @@
+{
+  "original": {
+    "index_documents": 2355380,
+    "corpus_sha256": "ff768b1eb2f981b8ed6c11e15eae24db86e9e510719e072166e207e75e14ffb2",
+    "distinct_terms": 6,
+    "postings": 1530,
+    "candidates": 1087,
+    "hits": [
+      {
+        "rank": 1,
+        "overlap": 4,
+        "table_id": "5a708aabc868a712fd72aaac",
+        "column": 4,
+        "page": "History_of_the_Americas",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Lima",
+          "Montevideo",
+          "Quito",
+          "Santiago"
+        ],
+        "case_id": "0980056d0f221c8f"
+      },
+      {
+        "rank": 2,
+        "overlap": 4,
+        "table_id": "5a708ac3c868a712fd72ac1b",
+        "column": 6,
+        "page": "Latin_America",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Lima",
+          "Montevideo",
+          "Quito",
+          "Santiago"
+        ],
+        "case_id": "3b1be821a81497ac"
+      },
+      {
+        "rank": 3,
+        "overlap": 4,
+        "table_id": "5a708aeac868a712fd72aec4",
+        "column": 6,
+        "page": "South_America",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Lima",
+          "Montevideo",
+          "Quito",
+          "Santiago"
+        ],
+        "case_id": "ee1ef0f00e409790"
+      },
+      {
+        "rank": 4,
+        "overlap": 4,
+        "table_id": "5a708afac868a712fd72afb8",
+        "column": 5,
+        "page": "Americas",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Lima",
+          "Montevideo",
+          "Quito",
+          "Santiago"
+        ],
+        "case_id": "bcf18a3482e4cbd1"
+      },
+      {
+        "rank": 5,
+        "overlap": 4,
+        "table_id": "5a708b0cc868a712fd72b0c2",
+        "column": 0,
+        "page": "List_of_national_capitals_in_alphabetical_order",
+        "engine_header": "City",
+        "witnesses": [
+          "Lima",
+          "Montevideo",
+          "Quito",
+          "Santiago"
+        ],
+        "case_id": "a556d4479b2e0a03"
+      }
+    ]
+  },
+  "corrected": {
+    "index_documents": 2355380,
+    "corpus_sha256": "ff768b1eb2f981b8ed6c11e15eae24db86e9e510719e072166e207e75e14ffb2",
+    "distinct_terms": 6,
+    "postings": 2013,
+    "candidates": 1248,
+    "hits": [
+      {
+        "rank": 1,
+        "overlap": 6,
+        "table_id": "5a708aabc868a712fd72aaac",
+        "column": 4,
+        "page": "History_of_the_Americas",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Asunción",
+          "Bogotá",
+          "Lima",
+          "Montevideo",
+          "Quito"
+        ],
+        "case_id": "5132111e4fecb114"
+      },
+      {
+        "rank": 2,
+        "overlap": 6,
+        "table_id": "5a708ac3c868a712fd72ac1b",
+        "column": 6,
+        "page": "Latin_America",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Asunción",
+          "Bogotá",
+          "Lima",
+          "Montevideo",
+          "Quito"
+        ],
+        "case_id": "382ef1070b670c18"
+      },
+      {
+        "rank": 3,
+        "overlap": 6,
+        "table_id": "5a708aeac868a712fd72aec4",
+        "column": 6,
+        "page": "South_America",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Asunción",
+          "Bogotá",
+          "Lima",
+          "Montevideo",
+          "Quito"
+        ],
+        "case_id": "ced5bdc0ecf6cbbc"
+      },
+      {
+        "rank": 4,
+        "overlap": 6,
+        "table_id": "5a708afac868a712fd72afb8",
+        "column": 5,
+        "page": "Americas",
+        "engine_header": "Capital",
+        "witnesses": [
+          "Asunción",
+          "Bogotá",
+          "Lima",
+          "Montevideo",
+          "Quito"
+        ],
+        "case_id": "36d165ec4f0635da"
+      },
+      {
+        "rank": 5,
+        "overlap": 6,
+        "table_id": "5a708b0cc868a712fd72b0c2",
+        "column": 0,
+        "page": "List_of_national_capitals_in_alphabetical_order",
+        "engine_header": "City",
+        "witnesses": [
+          "Asunción",
+          "Bogotá",
+          "Lima",
+          "Montevideo",
+          "Quito"
+        ],
+        "case_id": "19589c4849149ee4"
+      }
+    ]
+  },
+  "reused_judgments": {
+    "5132111e4fecb114": {
+      "original_case_id": "0980056d0f221c8f",
+      "label": 0
+    },
+    "382ef1070b670c18": {
+      "original_case_id": "3b1be821a81497ac",
+      "label": 1
+    },
+    "ced5bdc0ecf6cbbc": {
+      "original_case_id": "ee1ef0f00e409790",
+      "label": 1
+    },
+    "36d165ec4f0635da": {
+      "original_case_id": "bcf18a3482e4cbd1",
+      "label": 0
+    },
+    "19589c4849149ee4": {
+      "original_case_id": "a556d4479b2e0a03",
+      "label": 0
+    }
+  },
+  "pending_judgments": [],
+  "status": "all_results_previously_judged"
+}

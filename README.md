@@ -10,7 +10,7 @@ Joinable Table Search aims to discover tables that can enrich an existing datase
 
 Given a query column Q, the system retrieves the top-k columns sharing the highest number of distinct values with Q, using overlap as the ranking metric.
 
-The project investigates both the computational efficiency and the semantic effectiveness of value-based table discovery.
+The evaluation covers exactness, value coverage, computational efficiency and semantic relevance.
 
 ## Features
 
@@ -20,6 +20,7 @@ The project investigates both the computational efficiency and the semantic effe
 - Streaming processing of the Mentor dataset.
 - Brute-force baseline for correctness verification.
 - Synthetic datasets and automated tests.
+- Independent value-based evaluation of overlap, containment and result completeness.
 - Performance and scalability benchmarks.
 - Semantic evaluation through human relevance judgments.
 - Offline demonstration.
@@ -79,6 +80,10 @@ Download `tables.tar.gz` from the official repository and place it under `data/m
 mvn clean verify
 ```
 
+In an existing checkout, the build recreates `target/`. Preserve any archived
+executable by building in a separate source copy. The remediation executable used
+for the verified replay is `target/homework5-remediated.jar`.
+
 ### Run the synthetic experiment
 
 Build the index:
@@ -113,25 +118,44 @@ java -jar target/homework5.jar search indices/mentor-full data/queries/mentor-ci
 
 Use a new index directory when rebuilding an index.
 
+Python integrations use `search-json` with the same arguments as `search`.
+It writes one UTF-8 JSON object directly to stdout, including result rows and
+retrieval counters. The terminal-oriented `search` command remains available.
+
 ## Experimental Evaluation
 
-The experimental methodology distinguishes three aspects.
+The experimental methodology distinguishes four dimensions.
 
 | Evaluation | Methodology | Metrics |
 |---|---|---|
-| Correctness | Synthetic tables and brute-force comparison | Exact ranking and score agreement |
-| Effectiveness on full Mentor | Human judgments on the top five results for 40 queries | Precision@1, @3, @5 and MRR@5 |
-| Effectiveness on the controlled subset | Exhaustive human judgments for 10 queries crossed with 20 Mentor columns | Precision@k, Recall@k and F1@k at k = 1, 3, 5 |
-| Efficiency | Benchmarks at different dataset scales | Latency, speedup, index size, indexing time, scalability |
+| Algorithmic correctness | Purpose-built synthetic tables and independent direct intersections on both Mentor arms | Exact top-k identities, scores, order, and tie-aware agreement |
+| Value-based effectiveness | Frozen queries on full Mentor and the 20-column controlled subset, through rank 10 | Overlap distributions, containment, threshold success, completeness, and achievable maximum |
+| Computational efficiency | Benchmarks at different dataset scales | Latency, speedup, index size, indexing time, scalability |
+| Semantic effectiveness | Human judgments on the full top five for 40 queries and exhaustive judgments for 10 queries over 20 controlled columns | Judged usefulness, precision, Success, and MRR, with recall and F1 scoped to the controlled subset |
 
-Full-dataset precision measures the usefulness of retrieved results. Subset recall
-uses the number of human-judged relevant columns among the 20 controlled candidates
-as its denominator, so its scope is the restricted index.
+Containment measures the fraction of a query's distinct normalized values that
+a candidate shares. Human relevance is evaluated separately. Subset semantic
+recall uses the number of judged relevant columns among the 20 controlled candidates.
+The [value-based report](VALUE_BASED_EVALUATION_REPORT.md) analyzes agreement and
+disagreement between the signals without extending labels to unjudged results.
+The [reproduction guide](experiments/value_based/README.md) documents the full run,
+its independent verification and the figures.
 
 The [human evaluation guide](experiments/semantic/HUMAN_EVALUATION.md) explains how
-to generate the four annotation workbooks, consolidate ratings and compute metrics.
-The [implementation report](IMPLEMENTATION_REPORT.md) records validation on the
-Mentor demo extract and the work that still requires human judgments.
+to prepare, consolidate and score a new study. The [completed run](outputs/semantic-full-final/metrics.json)
+and the [expanded replay](outputs/semantic-remediation/metrics.json) use the original
+human judgments. The earlier eight-query pilot remains separately documented.
+The [remediation results and replay commands](experiments/semantic/REMEDIATION_RESULTS.md)
+also describe the separate corrected-query experiment and its judgment gate.
+
+To regenerate efficiency summaries and figures from the saved measurements:
+
+```bash
+python experiments/analyze.py results outputs/efficiency-replay
+```
+
+The [original efficiency report](experiments/RISULTATI.md) documents the benchmark
+design. Use the same frozen workload and separate output directories for new timing runs.
 
 ## Project Structure
 

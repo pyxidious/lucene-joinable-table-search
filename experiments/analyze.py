@@ -26,15 +26,15 @@ def load_runs(folder):
     profiles, runs = {}, []
     for scale in SCALES:
         run = folder / f"results-{scale}"
-        profile = json.loads((run / "profile.json").read_text())
+        profile = json.loads((run / "profile.json").read_text(encoding="utf-8"))
         profile["scale"] = scale
-        log = (folder / f"build-{scale}.txt").read_text()
+        log = (folder / f"build-{scale}.txt").read_text(encoding="utf-8")
         match = re.search(r"Durata build: (\d+\.\d+) s", log)
         if not match:
             raise ValueError(f"Missing build duration for {scale}")
         profile["build_seconds"] = float(match[1])
         profiles[scale] = profile
-        with (run / "measurements.csv").open(newline="") as stream:
+        with (run / "measurements.csv").open(newline="", encoding="utf-8") as stream:
             seen = set()
             for item in csv.DictReader(stream):
                 row = {field: value if field in ("group", "query", "first") else int(value)
@@ -214,9 +214,10 @@ def main():
         "frequency_on_full": frequency,
         "ancillary_queries_on_full": [row for row in full_rows if row["group"] not in GROUPS],
     }
-    (args.output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
-    with (args.output / "query_medians.csv").open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, queries[0].keys())
+    (args.output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n",
+                                              encoding="utf-8", newline="\n")
+    with (args.output / "query_medians.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, queries[0].keys(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(queries)
 

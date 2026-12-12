@@ -35,7 +35,11 @@ final class Benchmark {
         var random = new Random(QUERY_SEED);
         try (var directory = LuceneIndex.openExisting(index);
              var reader = DirectoryReader.open(directory)) {
-            var terms = MultiTerms.getTerms(reader, LuceneIndex.VALUE).iterator();
+            var field = MultiTerms.getTerms(reader, LuceneIndex.VALUE);
+            if (field == null) {
+                throw new IOException("L'indice pilota non contiene valori indicizzati.");
+            }
+            var terms = field.iterator();
             for (var term = terms.next(); term != null; term = terms.next()) {
                 int df = terms.docFreq();
                 for (Pool pool : pools) {
