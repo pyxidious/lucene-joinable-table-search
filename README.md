@@ -178,6 +178,56 @@ design. Use the same frozen workload and separate output directories for new tim
 
 ## Offline Demo
 
+### Interactive web demo
+
+Run these commands from the repository root with Java 17+ and Maven 3.9+.
+Build once before presenting. When Maven's dependencies are cached, the build
+also works with `mvn -o package`. The built app runs offline.
+
+On Windows, run or double-click the launcher. It checks Java, builds the JAR
+if it is missing, and opens the default browser once the server is ready.
+
+```cmd
+mvn package
+demo\web-demo.cmd
+```
+
+On Linux or macOS, use the same shaded JAR.
+
+```sh
+mvn package
+java -Xmx2g -jar target/homework5.jar web --open
+```
+
+The app binds to [127.0.0.1:8080](http://127.0.0.1:8080/) by default.
+Leave the terminal open and use Ctrl+C to stop the server. Pass a port after
+`web` or to the Windows launcher to use a different port. Omit `--open` when
+starting the JAR to skip opening a browser, or pass `--no-browser` as the first
+launcher argument.
+
+Synthetic and Mentor Extract are indexed from their bundled demo files at
+startup. Full Mentor opens a prebuilt index at `indices/mentor-full` or at
+the path supplied after the port.
+
+```sh
+java -Xmx2g -jar target/homework5.jar web 8080 /path/to/mentor-full
+```
+
+If you have the full Mentor archive and need to build the index, run the
+separate indexing command below with a **new** output directory. Restart
+the web server after the index is ready.
+
+```sh
+java -Xmx2g -jar target/homework5.jar index data/mentor/tables.tar.gz indices/mentor-full
+```
+
+Keep the repository data and experimental artifacts alongside the app.
+The [live demonstration guide](demo/WEB_DEMO_GUIDE.md) covers the three
+classroom scenarios and the [implementation report](WEB_DEMO_IMPLEMENTATION_REPORT.md)
+records the verification scope.
+
+### Terminal demo
+
 Build the project before running the demo.
 
 Linux and macOS:

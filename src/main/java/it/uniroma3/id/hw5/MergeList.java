@@ -24,6 +24,16 @@ final class MergeList {
         }
     }
 
+    interface Trace {
+        void lookup(int segment, String value, int postingCount);
+
+        void increment(int docId, int count);
+
+        void termComplete(long visited);
+
+        void ranked(int rank, int docId, int overlap);
+    }
+
     private record Candidate(int docId, int overlap, long sortKey) {}
 
     private static final Comparator<Candidate> ORDER =
@@ -39,6 +49,10 @@ final class MergeList {
 
     // query contains normalized, distinct values.
     Result search(Set<String> query, int k, int witnessLimit) throws IOException {
+        return search(query, k, witnessLimit, null);
+    }
+
+    Result search(Set<String> query, int k, int witnessLimit, Trace trace) throws IOException {
         if (k < 0 || witnessLimit < 0) {
             throw new IllegalArgumentException("k e il limite delle corrispondenze devono essere non negativi.");
         }
@@ -60,16 +74,31 @@ final class MergeList {
             PostingsEnum postings = null;
             for (BytesRef term : terms) {
                 if (!dictionary.seekExact(term)) {
+                    if (trace != null) {
+                        trace.lookup(leaf.ord, term.utf8ToString(), 0);
+                        trace.termComplete(0);
+                    }
                     continue;
                 }
 
+                long before = postingsVisited;
+                if (trace != null) {
+                    trace.lookup(leaf.ord, term.utf8ToString(), dictionary.docFreq());
+                }
                 postings = dictionary.postings(postings, PostingsEnum.NONE);
                 for (int localId = postings.nextDoc(); localId != DocIdSetIterator.NO_MORE_DOCS;
                      localId = postings.nextDoc()) {
                     postingsVisited++;
                     if (live == null || live.get(localId)) {
-                        counts.merge(leaf.docBase + localId, 1, Integer::sum);
+                        int docId = leaf.docBase + localId;
+                        int count = counts.merge(docId, 1, Integer::sum);
+                        if (trace != null) {
+                            trace.increment(docId, count);
+                        }
                     }
+                }
+                if (trace != null) {
+                    trace.termComplete(postingsVisited - before);
                 }
             }
         }
@@ -77,6 +106,12 @@ final class MergeList {
         var candidates = new ArrayList<Candidate>(counts.size());
         counts.forEach((docId, overlap) -> candidates.add(new Candidate(docId, overlap, sortKeys[docId])));
         candidates.sort(ORDER);
+        if (trace != null) {
+            for (int i = 0; i < Math.min(candidates.size(), 24); i++) {
+                Candidate candidate = candidates.get(i);
+                trace.ranked(i + 1, candidate.docId(), candidate.overlap());
+            }
+        }
 
         int limit = Math.min(k, candidates.size());
         var matches = new ArrayList<Match>(limit);

@@ -202,7 +202,7 @@ final class MentorReader {
         }
     }
 
-    private static int coordinate(JsonNode value, int maximum) {
+    static int coordinate(JsonNode value, int maximum) {
         if (!value.isIntegralNumber() || !value.canConvertToInt()) {
             return -1;
         }

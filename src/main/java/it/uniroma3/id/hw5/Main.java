@@ -17,6 +17,7 @@ public final class Main {
               compare <indice> <tables.ndjson|tables.tar.gz> <query.json> <k> [max-tabelle]
               workload <indice-pilota> <query-benchmark.json>
               benchmark <indice> <tables.ndjson|tables.tar.gz> <query-benchmark.json> <output> [max-tabelle]
+              web [port] [full-index] [--open]
             """;
 
     private Main() {}
@@ -45,6 +46,7 @@ public final class Main {
             case "compare" -> compare(args);
             case "workload" -> workload(args);
             case "benchmark" -> benchmark(args);
+            case "web" -> WebServer.run(args);
             default -> throw new IllegalArgumentException("Comando sconosciuto. Usare --help.");
         };
     }
