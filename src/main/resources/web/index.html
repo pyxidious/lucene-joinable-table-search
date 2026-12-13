@@ -3,81 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MergeList · Joinable Table Search</title>
+  <title>lucene-joinable-table-search</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/style.css">
   <script type="module" src="/app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
+  <a class="skip" href="#content" data-i18n>Skip to content</a>
   <header class="site-header">
     <div class="shell topbar">
-      <a class="brand" href="#search"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span><strong>MergeList</strong><small>ROMA TRE UNIVERSITY</small></span></a>
+      <a class="project" href="#search">lucene-joinable-table-search</a>
       <nav aria-label="Main navigation">
-        <a href="#search">Search</a><a href="#explorer">Algorithm Explorer</a>
-        <a href="#guided">Guided Demo</a><a href="#history">Experiments</a>
+        <a href="#search" aria-current="page" data-i18n>Search</a>
+        <a href="#explorer" data-i18n>Algorithm Explorer</a>
       </nav>
-      <button id="fullscreen" class="button subtle" type="button"><span aria-hidden="true">⛶</span> Fullscreen</button>
+      <div class="display-controls">
+        <label for="language" class="sr-only" data-i18n>Interface language</label>
+        <select id="language">
+          <option value="en" lang="en">English</option>
+          <option value="it" lang="it">Italiano</option>
+        </select>
+        <button id="fullscreen" class="quiet" type="button" hidden>Fullscreen</button>
+      </div>
     </div>
   </header>
-  <main id="content" class="shell">
-    <section id="search" class="view">
-      <div class="hero">
-        <div><p class="eyebrow">DATA ENGINEERING LAB</p><h1>Joinable Table Search</h1>
-          <p>Find columns that share values with your query and inspect how MergeList ranks them.</p></div>
-        <span class="status ready"><i></i> Live Lucene search</span>
+  <main id="content" class="shell" tabindex="-1">
+    <section id="search" aria-labelledby="search-title">
+      <div class="page-heading">
+        <h1 id="search-title" tabindex="-1" data-i18n>Search</h1>
+        <p data-i18n>Find and rank table columns by exact value overlap.</p>
       </div>
-      <div class="workspace">
-        <aside aria-label="Search parameters">
-          <form id="search-form" class="panel query-panel">
-            <h2>Query setup</h2>
-            <label for="corpus">Corpus</label>
-            <select id="corpus" required></select>
-            <div id="corpus-status" class="corpus-status" aria-live="polite">Checking indexes…</div>
-            <label for="preset">Predefined query</label>
-            <select id="preset"><option value="">Choose a query</option></select>
-            <div class="label-line"><label for="values">Query values</label>
-              <select id="format" aria-label="Input format"><option value="lines">One per line</option><option value="json">JSON array</option></select></div>
-            <textarea id="values" rows="6" spellcheck="false" aria-describedby="input-help" placeholder="Enter values to look up"></textarea>
-            <p class="fine" id="input-help">Whitespace and duplicate values are handled by the engine.</p>
-            <label for="k">Top k</label>
-            <input id="k" type="number" min="1" max="100" step="1" value="3" required>
-            <label class="check"><input id="trace" type="checkbox" checked> Record algorithm trace</label>
-            <label class="check"><input id="compare" type="checkbox" checked> Compare with brute force</label>
-            <button type="submit" class="button primary run" id="run" disabled>Run search <span aria-hidden="true">→</span></button>
-          </form>
-        </aside>
-        <div class="results-area">
-          <p class="notice error" id="search-error" role="alert" hidden></p>
-          <div id="live-results" aria-live="polite"><div class="panel empty">Loading the search workspace…</div></div>
-          <aside class="notice context"><strong>Literal overlap ≠ semantic relevance</strong>
-            <p>Containment is the share of distinct query values present in a column. Identical values can describe unrelated things.</p></aside>
+      <form id="search-form">
+        <section class="workflow-row" aria-labelledby="dataset-title">
+          <h2 id="dataset-title"><span class="step-number">01</span> <span data-i18n>Select dataset</span></h2>
+          <div class="fields">
+            <label for="corpus" class="sr-only" data-i18n>Dataset</label>
+            <select id="corpus" required disabled aria-describedby="corpus-status">
+              <option value="">Loading datasets…</option>
+            </select>
+            <p id="corpus-status" class="muted" role="status"></p>
+            <details id="index-details" hidden>
+              <summary data-i18n>Index details</summary>
+              <p id="index-message"></p>
+              <code id="index-path"></code>
+            </details>
+          </div>
+        </section>
+        <section class="workflow-row" aria-labelledby="query-title">
+          <h2 id="query-title"><span class="step-number">02</span> <span data-i18n>Define query</span></h2>
+          <div class="fields">
+            <label for="preset" class="sr-only" data-i18n>Predefined query</label>
+            <select id="preset" disabled><option value="">Choose a predefined query (optional)</option></select>
+            <label for="values" id="input-label">Query values, one per line</label>
+            <textarea id="values" rows="4" spellcheck="false" aria-describedby="input-help" placeholder="Enter a value"></textarea>
+            <p id="input-help" class="muted">Surrounding whitespace and duplicate values are ignored during search.</p>
+          </div>
+        </section>
+        <section class="workflow-row" aria-labelledby="parameters-title">
+          <h2 id="parameters-title"><span class="step-number">03</span> <span data-i18n>Search parameters</span></h2>
+          <div class="fields">
+            <div class="parameters">
+              <label for="k">Top-k</label>
+              <input id="k" type="number" min="1" max="100" step="1" value="3" required>
+              <label id="compare-option" class="check" hidden><input id="compare" type="checkbox"> <span data-i18n>Compare with brute force</span></label>
+            </div>
+            <details id="advanced">
+              <summary data-i18n>Advanced options</summary>
+              <label class="check"><input id="json-format" type="checkbox"> <span data-i18n>Use a JSON array for query input</span></label>
+            </details>
+            <p id="search-error" class="error" role="alert" hidden></p>
+            <div><button id="run" class="primary" type="submit" disabled>Search</button></div>
+          </div>
+        </section>
+      </form>
+      <section id="results" class="results" aria-labelledby="results-title" hidden>
+        <h2 id="results-title" tabindex="-1"><span class="step-number">04</span> <span data-i18n>Results</span></h2>
+        <div id="result-body"></div>
+      </section>
+    </section>
+    <section id="explorer" aria-labelledby="explorer-title" hidden>
+      <div class="page-heading">
+        <h1 id="explorer-title" tabindex="-1" data-i18n>Algorithm Explorer</h1>
+        <p id="trace-context">Run a search to capture a MergeList execution trace.</p>
+      </div>
+      <a id="back-to-search" href="#search" data-i18n>Go to Search</a>
+      <div id="trace-replay" hidden>
+        <p id="trace-summary" class="metrics"></p>
+        <p id="trace-limit" class="callout" hidden></p>
+        <div id="replay-controls" class="replay-controls" role="group" aria-label="Trace controls">
+          <button id="prev" type="button" data-i18n>Previous</button>
+          <button id="next" type="button" data-i18n>Next</button>
+          <button id="play" type="button">Play</button>
+          <button id="reset" type="button" data-i18n>Reset</button>
+          <span id="progress" role="status"></span>
         </div>
+        <ol id="phases" class="phases">
+          <li><h2><button type="button" data-i18n>Query preprocessing</button></h2></li>
+          <li><h2><button type="button" data-i18n>Inverted index lookup</button></h2></li>
+          <li><h2><button type="button" data-i18n>HashMap overlap accumulation</button></h2></li>
+          <li><h2><button type="button" data-i18n>Candidate sorting and tie-breaking</button></h2></li>
+          <li><h2><button type="button" data-i18n>Final top-k results</button></h2></li>
+        </ol>
       </div>
-    </section>
-    <section id="explorer" class="view" hidden>
-      <div class="hero"><div><p class="eyebrow">ALGORITHM EXPLORER</p><h1>Inside a MergeList search</h1>
-        <p>Replay Lucene dictionary lookups, posting visits and the resulting candidate scores.</p></div>
-        <button class="button" type="button" id="synthetic-trace">Load synthetic trace</button></div>
-      <div id="explorer-body" aria-live="polite"></div>
-    </section>
-    <section id="guided" class="view" hidden>
-      <div class="hero"><div><p class="eyebrow">LIVE PRESENTATION</p><h1>Guided demonstration</h1>
-        <p>Three live queries illustrate exactness, accidental overlap and representation mismatch.</p></div>
-        <button class="button" type="button" id="reset-demo">Reset demo</button></div>
-      <nav id="scenario-nav" class="scenario-nav" aria-label="Demonstration scenarios"></nav>
-      <div id="guided-body" aria-live="polite"></div>
-      <div class="actions guide-controls"><button class="button" type="button" id="prev-demo">← Previous</button>
-        <button class="button primary" type="button" id="next-demo">Next scenario →</button></div>
-    </section>
-    <section id="history" class="view" hidden>
-      <div class="hero"><div><p class="eyebrow">EXPERIMENTAL DASHBOARD</p><h1>What the experiments found</h1>
-        <p>Archived Mentor benchmarks and effectiveness studies, with their original scopes and workloads.</p></div>
-        <span class="status archive">Historical measurements</span></div>
-      <div id="history-body" aria-live="polite"></div>
     </section>
   </main>
-  <footer class="shell footer"><span>Roma Tre University · Data Engineering</span><span>MergeList · Apache Lucene</span></footer>
 </body>
 </html>

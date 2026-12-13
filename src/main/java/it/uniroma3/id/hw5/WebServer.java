@@ -37,7 +37,7 @@ final class WebServer implements AutoCloseable {
             + "See the README for the separate index command.";
     private static final Column.Id MUSEUM_CITY = new Column.Id("5a708d01c868a712fd72ce6e", 3);
     private static final Map<String, String> STATIC = Map.of(
-            "/", "index.html", "/app.js", "app.js", "/history.js", "history.js", "/style.css", "style.css");
+            "/", "index.html", "/app.js", "app.js", "/i18n.js", "i18n.js", "/style.css", "style.css");
     private static final Map<String, String> HISTORY = Map.of(
             "efficiency", "results/figures/summary.json",
             "profile", "results/results-full/profile.json",

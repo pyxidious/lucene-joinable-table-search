@@ -1,12 +1,18 @@
-import { renderHistory } from './history.js';
+import { translate } from './i18n.js';
 
 const $ = id => document.getElementById(id);
-const views = ['search', 'explorer', 'guided', 'history'];
-const state = { modes: [], presets: [], scenario: 0, guideRequest: 0, step: 0 };
-const fmt = new Intl.NumberFormat('en', { maximumFractionDigits: 2 });
-const pct = new Intl.NumberFormat('en', { style: 'percent', maximumFractionDigits: 1 });
-const time = value => value.toFixed(2) + ' ms';
-const pageName = name => name ? name.replaceAll('_', ' ') : 'Unnamed table';
+let formatter;
+let percent;
+const number = value => formatter.format(value);
+let milliseconds;
+const time = value => milliseconds.format(value) + ' ms';
+const state = { modes: [], presets: [], result: null, searching: false, phase: 0, lookup: 0 };
+const phaseButtons = Array.from(document.querySelectorAll('#phases h2 button'));
+const staticLabels = Array.from(document.querySelectorAll('[data-i18n]'), node => [node, node.textContent]);
+const t = (message, values, fallback) => translate(document.documentElement.lang, message, values, fallback);
+let currentView;
+let playback;
+let lineConversion;
 
 function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -15,85 +21,91 @@ function el(tag, text, className) {
   return node;
 }
 
-function button(text, fn, className = 'button') {
-  const node = el('button', text, className);
-  node.type = 'button';
-  node.addEventListener('click', fn);
-  return node;
-}
-
-function notice(text, className = '') {
-  return el('p', text, 'notice ' + className);
-}
-
 async function api(path, body) {
-  const response = await fetch('/api/' + path, body === undefined ? {} : {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
-  });
+  let response;
+  try {
+    response = await fetch('/api/' + path, body === undefined ? {} : {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
+    });
+  } catch {
+    throw new Error('Could not reach the local server.');
+  }
   if (!response.ok) {
     const problem = await response.json().catch(() => ({}));
-    throw new Error(problem.error || 'Request failed (' + response.status + ').');
+    throw new Error(problem.error, { cause: response.status });
   }
-  return path.endsWith('query-medians') ? response.text() : response.json();
+  return response.json();
 }
 
-function navigate(view) {
-  if (location.hash === '#' + view) showView(view);
-  else location.hash = view;
-}
-
-function showView(view) {
-  if (!views.includes(view)) return;
-  views.forEach(id => $(id).hidden = id !== view);
-  document.querySelectorAll('.topbar nav a').forEach(link => {
+function showView(view, focus = false) {
+  if (view === currentView) return;
+  currentView = view;
+  for (const id of ['search', 'explorer']) $(id).hidden = id !== view;
+  for (const link of document.querySelectorAll('.topbar nav a')) {
     if (link.hash === '#' + view) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
-  });
-  if (view !== 'explorer') stopPlayback();
-  if (view === 'explorer') renderExplorer();
-  if (view === 'guided' && !$('guided-body').childElementCount) showScenario(0);
-  if (view === 'history' && !$('history-body').childElementCount) {
-    renderHistory($('history-body'), api, { el, notice, table, fmt, pct });
   }
-  window.scrollTo(0, 0);
+  if (view === 'explorer') renderExplorer();
+  else stopPlayback();
+  if (focus) {
+    $(view + '-title').focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
 }
 
 function updateCorpus() {
   const mode = state.modes.find(item => item.id === $('corpus').value);
   if (!mode) return;
-  const label = el('span', mode.ready ? 'Index open' : 'Index unavailable', 'status ' + (mode.ready ? 'ready' : 'archive'));
-  label.prepend(el('i'));
-  const stats = mode.ready
-    ? fmt.format(mode.tables) + ' tables · ' + fmt.format(mode.columns) + ' columns'
-    : mode.message;
-  const details = el('details', undefined, 'index-details');
-  details.append(el('summary', 'Index details'), el('code', mode.indexPath));
-  if (mode.ready) details.append(el('p', fmt.format(mode.segments) + ' Lucene segments'), el('code', mode.fingerprint));
-  $('corpus-status').replaceChildren(label, el('p', stats), details);
-  if (!mode.bruteForce) $('compare').checked = false;
+  $('corpus-status').textContent = mode.ready
+    ? t('Index available · {tables} tables · {columns} indexable columns',
+      { tables: number(mode.tables), columns: number(mode.columns) })
+    : t('Index unavailable');
+  $('index-details').hidden = mode.ready;
+  $('index-message').textContent = t(mode.id === 'full'
+    ? 'The server could not open a verified index. Check the configured path or pass an existing index path to the launcher, then restart.'
+    : 'The server could not open the bundled index. Check the server output and restart the launcher.');
+  $('index-path').textContent = mode.indexPath;
+  $('compare-option').hidden = !mode.bruteForce;
   $('compare').disabled = !mode.bruteForce;
   $('run').disabled = !mode.ready || state.searching;
 }
 
-function loadPreset(id) {
-  const preset = state.presets.find(item => item.id === id);
+function setLines(values) {
+  const text = values.filter(value => value !== null).join('\n');
+  lineConversion = { text, values };
+  $('values').value = text;
+}
+
+function updateInputHelp(json) {
+  $('input-label').textContent = t(json ? 'Query values as a JSON array' : 'Query values, one per line');
+  $('values').placeholder = json ? '["Roma", "Milano"]' : t('Enter a value');
+  $('input-help').textContent = t(json
+    ? 'Enter an array of strings. Null values are ignored during search.'
+    : 'Surrounding whitespace and duplicate values are ignored during search.');
+}
+
+function loadPreset() {
+  const preset = state.presets.find(item => item.id === $('preset').value);
   if (!preset) return;
   $('corpus').value = preset.corpus;
-  $('preset').value = id;
+  $('index-details').open = false;
   $('k').value = preset.k;
-  setInput(preset.values, preset.values.some(value => value === null || /[\r\n]/.test(value)) ? 'json' : 'lines');
+  const json = $('json-format').checked || preset.values.some(value => value !== null && /[\r\n]/.test(value));
+  $('json-format').checked = json;
+  if (json) {
+    $('advanced').open = true;
+    $('values').value = JSON.stringify(preset.values, null, 2);
+  } else {
+    setLines(preset.values);
+  }
+  updateInputHelp(json);
+  setError('');
   updateCorpus();
 }
 
-function setInput(values, format) {
-  state.format = format;
-  $('format').value = format;
-  $('values').value = format === 'json' ? JSON.stringify(values, null, 2) : values.join('\n');
-}
-
-function readInput(format = $('format').value) {
+function readInput(json) {
   const text = $('values').value;
-  if (format === 'lines') return text === '' ? [] : text.split(/\r?\n/);
+  if (!json) return text === '' ? [] : text.split('\n');
   let values;
   try { values = JSON.parse(text); }
   catch { throw new Error('Enter a JSON array, for example ["Roma", "Milano"].'); }
@@ -103,92 +115,123 @@ function readInput(format = $('format').value) {
   return values;
 }
 
-function error(text) {
+function changeFormat() {
+  const json = $('json-format').checked;
+  try {
+    const values = readInput(!json);
+    if (json) {
+      const original = lineConversion?.text === $('values').value ? lineConversion.values : values;
+      $('values').value = JSON.stringify(original, null, 2);
+    } else {
+      if (values.some(value => value !== null && /[\r\n]/.test(value))) {
+        throw new Error('Keep JSON input for query values containing line breaks.');
+      }
+      setLines(values);
+    }
+    updateInputHelp(json);
+    setError('');
+  } catch (problem) {
+    $('json-format').checked = !json;
+    setError(problem);
+  }
+}
+
+function setError(problem) {
+  state.error = problem;
+  const fallback = problem?.cause && t('Request failed ({status}).', { status: problem.cause });
+  const message = problem?.message;
+  const text = message ? t(message, {}, fallback) : fallback || '';
   $('search-error').textContent = text;
   $('search-error').hidden = !text;
 }
 
-async function runSearch() {
-  if (state.searching) return;
-  error('');
+async function runSearch(event) {
+  event.preventDefault();
+  if ($('run').disabled) return;
+  setError('');
   let values;
-  try { values = readInput(); }
-  catch (problem) { error(problem.message); return; }
+  try { values = readInput($('json-format').checked); }
+  catch (problem) {
+    setError(problem);
+    $('values').focus();
+    return;
+  }
   const payload = {
-    corpus: $('corpus').value, values, k: Number($('k').value), trace: $('trace').checked,
+    corpus: $('corpus').value, values, k: Number($('k').value), trace: true,
     compare: $('compare').checked && !$('compare').disabled
   };
   state.searching = true;
   updateCorpus();
-  $('run').textContent = 'Searching…';
+  updateSearchLabel();
   try {
     const start = performance.now();
     const result = await api('search', payload);
-    const roundTrip = performance.now() - start;
-    const renderStart = performance.now();
-    const target = $('live-results');
-    target.replaceChildren(metrics(result), rankings(result, 'Ranked candidates'));
-    if (result.comparison) target.append(comparison(result.comparison));
-    const renderMillis = performance.now() - renderStart;
-    const timing = el('details', undefined, 'timing');
-    const explanation = result.traced ? ' Includes trace capture and witness lookup.' : ' Includes witness lookup.';
-    timing.append(el('summary', 'Timing breakdown'),
-      el('p', 'MergeList ' + time(result.retrievalMillis) + '.' + explanation),
-      el('p', 'Server handling ' + time(result.serverMillis) + ' through response preparation.'),
-      el('p', 'Browser round trip ' + time(roundTrip) + ' including response parsing.'),
-      el('p', 'Frontend DOM update ' + time(renderMillis) + ' before paint.'));
-    target.append(timing);
-    setTrace(result.trace ? result : null);
-    return result;
+    state.timing = { roundTrip: performance.now() - start };
+    stopPlayback();
+    state.result = result;
+    state.phase = 0;
+    state.lookup = 0;
+    renderResults(result);
+    if (currentView === 'explorer') renderExplorer();
+    else $('results-title').focus();
   } catch (problem) {
-    error(problem.message);
-    return null;
+    setError(problem);
   } finally {
     state.searching = false;
-    $('run').textContent = 'Run search →';
+    updateSearchLabel();
     updateCorpus();
   }
 }
 
 function modeLabel(id) {
-  return state.modes.find(mode => mode.id === id)?.label || id;
+  return t(state.modes.find(mode => mode.id === id)?.label || id);
 }
 
-function metrics(result) {
-  const row = el('div', undefined, 'metrics');
-  const fields = [
-    ['Distinct query values', result.normalized.length], ['Postings visited', result.postings],
-    ['Distinct candidates', result.candidates], ['Returned results', result.returned + ' / ' + result.k],
-    ['MergeList latency', time(result.retrievalMillis)], ['List completeness', result.complete ? 'Complete' : 'Incomplete']
-  ];
+function updateSearchLabel() {
+  $('run').textContent = t(state.searching ? 'Searching…' : 'Run search');
+}
+
+function metrics(fields) {
+  const line = el('p', undefined, 'metrics');
   for (const [label, value] of fields) {
-    const tile = el('div', undefined, 'metric');
-    tile.append(el('span', label), el('strong', typeof value === 'number' ? fmt.format(value) : value));
-    row.append(tile);
+    const item = el('span', t(label) + ' ');
+    item.append(el('strong', value));
+    line.append(item);
   }
-  return row;
+  return line;
 }
 
-function chips(items) {
-  const row = el('div', undefined, 'chips');
-  items.forEach(item => row.append(el('code', item === null ? 'null' : item === '' ? '""' : item)));
-  if (!items.length) row.append(el('span', 'None', 'muted'));
-  return row;
+function code(value) {
+  return el('code', value === null ? 'null' : value === '' ? t('(empty string)') : value);
 }
 
-function table(headers, rows, className = '') {
+function valueList(values) {
+  if (!values.length) return el('p', t('None'), 'muted');
+  const list = el('ul', undefined, 'values');
+  for (const value of values) {
+    const item = el('li');
+    item.append(code(value));
+    list.append(item);
+  }
+  return list;
+}
+
+function table(label, headers, rows, className) {
   const scroller = el('div', undefined, 'table-scroll');
+  scroller.tabIndex = 0;
+  scroller.setAttribute('role', 'region');
+  scroller.setAttribute('aria-label', t(label));
   const grid = el('table', undefined, className);
   const head = grid.createTHead().insertRow();
   for (const label of headers) {
-    const cell = el('th', label);
+    const cell = el('th', t(label));
     cell.scope = 'col';
     head.append(cell);
   }
   const body = grid.createTBody();
-  for (const values of rows) {
+  for (const row of rows) {
     const tr = body.insertRow();
-    for (const value of values) {
+    for (const value of row) {
       const td = tr.insertCell();
       if (value instanceof Node) td.append(value);
       else td.textContent = value;
@@ -198,313 +241,432 @@ function table(headers, rows, className = '') {
   return scroller;
 }
 
-function resultDisclosure(row) {
-  const details = el('details', undefined, 'result-details');
-  details.append(el('summary', 'Inspect column'), el('p', row.tableId + ' · column ' + row.column, 'fine mono'),
-    el('h3', row.witnessesTruncated ? 'Shared values · ' + row.witnesses.length + ' of ' + row.overlap : 'Shared values'),
-    chips(row.witnesses));
-  if (row.witnessesTruncated) details.append(el('p', 'Witness list truncated. The overlap score includes all matches.', 'fine'));
-  details.append(el('h3', 'Source table preview'));
+function columnDetails(row) {
+  const content = el('div');
+  content.append(code(t('{table} · column {column}', { table: row.tableId, column: row.column })),
+    el('h3', t('Shared values')), valueList(row.witnesses));
+  if (row.witnessesTruncated) {
+    content.append(el('p', t('Showing {shown} of {total} shared values.',
+      { shown: number(row.witnesses.length), total: number(row.overlap) }), 'muted'));
+  }
+  content.append(el('h3', t('Source table preview')));
   if (row.preview) {
-    details.append(table(row.preview.columns.map(col => 'Column ' + col), row.preview.rows.map(cells =>
-      cells.map((cell, index) => el(cell.header ? 'strong' : 'span', cell.value || '—',
-        row.preview.columns[index] === row.column ? 'candidate-cell' : ''))), 'preview-table'));
-    if (row.preview.truncated) details.append(el('p', 'Showing a bounded excerpt of the source rows and columns.', 'fine'));
+    const columns = row.preview.columns.map(column =>
+      t(column === row.column ? 'Column {column} (match)' : 'Column {column}', { column }));
+    const rows = row.preview.rows.map(cells => cells.map((cell, index) =>
+      el(cell.header ? 'strong' : 'span', cell.value || '—',
+        row.preview.columns[index] === row.column ? 'candidate-cell' : '')));
+    content.append(table(t('Source preview for {table}', { table: row.tableId }), columns, rows));
+    if (row.preview.truncated) content.append(el('p', t('Showing an excerpt of the source rows and columns.'), 'muted'));
   } else {
-    details.append(el('p', 'Source rows are unavailable for this index. The index supplies column metadata and witnesses.', 'fine'));
+    content.append(el('p', t('Source rows are unavailable for this index.'), 'muted'));
   }
-  return details;
+  return content;
 }
 
-function rankings(result, title, compact = false) {
-  const panel = el('section', undefined, 'panel ranking');
-  const bar = el('div', undefined, 'panel-heading');
-  bar.append(el('div'), el('span', modeLabel(result.corpus), 'status archive'));
-  bar.firstChild.append(el('h2', title));
-  if (!compact) {
-    bar.firstChild.append(el('p', 'Sorted by exact overlap · ' + result.expected + ' eligible result' +
-      (result.expected === 1 ? '' : 's') + ' within top ' + result.k, 'muted'));
-  }
-  panel.append(bar);
+function rankings(result, openColumns) {
   if (!result.results.length) {
-    panel.append(el('p', result.normalized.length ? 'No column shares a value with this query.'
-      : 'The query has no indexable values after normalization.', 'empty'));
-    return panel;
+    return el('p', t(result.normalized.length ? 'No column shares a value with this query.'
+      : 'The query has no indexable values after normalization.'), 'callout');
   }
-  for (const row of result.results) {
-    const entry = el('article', undefined, 'result-row');
-    const identity = el('div', undefined, 'identity');
-    identity.append(el('h3', pageName(row.table)),
-      el('p', (row.header || 'Unlabeled column') + ' · column ' + row.column, 'muted'),
-      el('code', row.tableId, 'table-id'), resultDisclosure(row));
-    const score = el('div', undefined, 'score');
-    score.append(el('strong', String(row.overlap)), el('span', 'Overlap'));
-    const containment = el('div', undefined, 'score containment');
-    containment.append(el('strong', pct.format(row.containment)), el('span', 'Containment'));
-    entry.append(el('span', String(row.rank), 'rank-number'), identity, score, containment);
-    panel.append(entry);
+  const toggles = [];
+  const rows = result.results.map(row => {
+    const name = row.table || t('Unnamed table');
+    let header = row.header || t('Unlabeled column');
+    if (openColumns) {
+      const toggle = el('button', header, 'column-toggle');
+      toggle.type = 'button';
+      toggle.setAttribute('aria-label', t('Inspect column {header} in {table}', { header, table: name }));
+      toggles.push(toggle);
+      header = toggle;
+    }
+    return [row.rank, name, header, number(row.overlap), percent.format(row.containment)];
+  });
+  const grid = table('Ranked columns', ['Rank', 'Table name', 'Column header', 'Overlap', 'Containment'], rows, 'ranking');
+  if (openColumns) {
+    result.results.forEach((row, index) => {
+      const toggle = toggles[index];
+      const detailRow = el('tr', undefined, 'detail-row');
+      const cell = detailRow.insertCell();
+      cell.colSpan = 5;
+      detailRow.id = 'column-details-' + row.rank;
+      toggle.closest('tr').after(detailRow);
+      toggle.setAttribute('aria-controls', detailRow.id);
+      function setExpanded(expanded) {
+        if (expanded && !cell.hasChildNodes()) cell.append(columnDetails(row));
+        detailRow.hidden = !expanded;
+        toggle.setAttribute('aria-expanded', String(expanded));
+      }
+      setExpanded(openColumns.includes(detailRow.id));
+      toggle.addEventListener('click', () => setExpanded(detailRow.hidden));
+    });
   }
-  return panel;
+  return grid;
 }
 
-function comparison(data) {
-  const block = el('section', undefined, 'notice comparison');
-  block.append(el('strong', data.exact ? 'Exact agreement with brute force' : 'Brute-force discrepancy'),
-    el('p', ['Identities ' + check(data.identities), 'Scores ' + check(data.scores),
-      'Order ' + check(data.order), 'Brute force ' + time(data.millis)].join(' · ')));
-  const details = el('details');
-  details.append(el('summary', 'Inspect brute-force ranking'), table(['Rank', 'Candidate', 'Overlap'],
-    data.hits.map((hit, index) => [index + 1, hit.id.table + '[' + hit.id.position + ']', hit.overlap])));
-  block.append(details);
-  return block;
+function renderResults(result, openColumns = [], timingOpen = false) {
+  const start = performance.now();
+  const body = $('result-body');
+  const explore = el('a', t('Explore this execution'));
+  explore.href = '#explorer';
+  const heading = el('p', t(result.returned === 1 ? '{corpus} · {count} result (top {k})'
+    : '{corpus} · {count} results (top {k})',
+  { corpus: modeLabel(result.corpus), count: number(result.returned), k: number(result.k) }), 'result-meta');
+  body.replaceChildren(heading, metrics([
+    ['Posting entries visited', number(result.postings)],
+    ['Candidates', number(result.candidates)],
+    ['Retrieval', time(result.retrievalMillis)]
+  ]), rankings(result, openColumns));
+  if (result.comparison) {
+    const comparison = result.comparison;
+    const match = value => t(value ? 'match' : 'differ');
+    const order = document.documentElement.lang === 'it'
+      ? t(comparison.order ? 'order matches' : 'order differs')
+      : match(comparison.order);
+    const agreement = comparison.exact ? t('Brute force agrees on identities, scores and order')
+      : t('Brute-force comparison: identities {identities}, scores {scores}, order {order}',
+        { identities: match(comparison.identities), scores: match(comparison.scores), order });
+    body.append(el('p', agreement + ' · ' + time(comparison.millis)));
+  }
+  const timing = el('details');
+  timing.open = timingOpen;
+  const times = el('dl', undefined, 'timings');
+  state.timing.dom ??= performance.now() - start;
+  for (const [label, value] of [
+    ['MergeList retrieval with trace capture', result.retrievalMillis],
+    ['Server response preparation', result.serverMillis],
+    ['Browser round trip and parsing', state.timing.roundTrip],
+    ['Initial results rendering', state.timing.dom]
+  ]) {
+    const item = el('div');
+    item.append(el('dt', t(label)), el('dd', time(value)));
+    times.append(item);
+  }
+  timing.append(el('summary', t('Timing breakdown')), times);
+  const action = el('p');
+  action.append(explore);
+  body.append(timing, action);
+  $('results').hidden = false;
 }
 
-function check(value) { return value ? 'match' : 'differ'; }
+function preprocessing(panel, result) {
+  panel.append(el('p', t('Java trims surrounding whitespace and normalizes Unicode to NFC. It drops nulls, blanks, values beyond Lucene’s term-size limit and duplicates.')));
+  const lists = el('div', undefined, 'query-lists');
+  for (const [label, values] of [['Submitted values', result.input], ['Distinct index terms', result.normalized]]) {
+    const group = el('div');
+    group.append(el('h3', t(label) + ' (' + number(values.length) + ')'), valueList(values));
+    lists.append(group);
+  }
+  panel.append(lists);
+}
 
-function setTrace(result) {
-  stopPlayback();
-  state.trace = result;
-  state.steps = null;
-  state.step = 0;
-  renderExplorer();
+function indexLookup(panel, result) {
+  panel.append(el('p', t('MergeList seeks each distinct term in each Lucene segment that has a value dictionary. A missing term contributes zero posting visits.')));
+  const terms = Object.entries(result.trace.terms);
+  if (terms.length) {
+    panel.append(table('Lookup totals by query term', ['Term', 'Segment lookups', 'Posting entries visited'],
+      terms.sort(([a], [b]) => a.localeCompare(b, document.documentElement.lang)).map(([term, counts]) =>
+        [code(term), number(counts.lookups), number(counts.postings)])));
+  } else {
+    panel.append(el('p', t('No term lookups were needed.'), 'muted'));
+  }
+}
+
+function identity(trace, docId) {
+  const id = trace.columns[docId];
+  return t('{table} · column {column}', { table: id.table, column: id.position });
+}
+
+function updateCounters(target, trace) {
+  const lookup = trace.lookups[state.lookup];
+  target.replaceChildren(metrics([
+    ['Posting entries visited', number(lookup.visited)],
+    ['Live counter updates', number(lookup.liveUpdates)]
+  ]));
+  if (!lookup.updates.length) {
+    target.append(el('p', t('This lookup produced no counter updates.'), 'muted'));
+    return;
+  }
+  target.append(table('Counter changes for this lookup', ['Candidate', 'Before', 'After'],
+    lookup.updates.map(update => [code(identity(trace, update.docId)), number(update.count - 1),
+      el('strong', number(update.count), 'counter-change')])));
+  if (lookup.liveUpdates > lookup.updates.length) {
+    target.append(el('p', t('Preview shows {shown} of {total} updates. The counters shown are the values recorded by Java.',
+      { shown: number(lookup.updates.length), total: number(lookup.liveUpdates) }), 'muted'));
+  }
+}
+
+function accumulate(panel, result) {
+  const trace = result.trace;
+  panel.append(el('p', t('Each posting for a live column increments that column’s HashMap counter by one. The updated counter records its running overlap.')));
+  if (!trace.lookups.length) {
+    panel.append(el('p', t('No posting lists were visited.'), 'muted'));
+    return;
+  }
+  const label = el('label', t('Posting-list lookup'), 'lookup-select');
+  const select = el('select');
+  trace.lookups.forEach((lookup, index) => {
+    const term = lookup.value.length > 70 ? lookup.value.slice(0, 70) + '…' : lookup.value;
+    const option = el('option', t('{index}. {term} · segment {segment}',
+      { index: index + 1, term, segment: lookup.segment }));
+    option.value = index;
+    select.append(option);
+  });
+  select.value = state.lookup;
+  const changes = el('div', undefined, 'phase-body-content');
+  select.addEventListener('change', () => {
+    state.lookup = Number(select.value);
+    stopPlayback();
+    updateCounters(changes, trace);
+    updateControls();
+  });
+  label.append(select);
+  panel.append(label, changes);
+  updateCounters(changes, trace);
+}
+
+function sortCandidates(panel, result) {
+  panel.append(el('p', t('MergeList sorts by overlap from highest to lowest. Equal scores sort by table identifier, then by the original column position, both ascending.')));
+  if (result.trace.ranked.length) {
+    panel.append(table('Candidate sort order', ['Rank', 'Table identifier', 'Column position', 'Overlap'],
+      result.trace.ranked.map(row => {
+        const id = result.trace.columns[row.docId];
+        return [row.rank, code(id.table), id.position, number(row.overlap)];
+      })));
+    if (result.trace.ranked.length < result.candidates) {
+      panel.append(el('p', t('Showing the first {shown} of {total} sorted candidates.',
+        { shown: number(result.trace.ranked.length), total: number(result.candidates) }), 'muted'));
+    }
+  } else {
+    panel.append(el('p', t('There were no candidates to sort.'), 'muted'));
+  }
+}
+
+function finalResults(panel, result) {
+  panel.append(el('p', t('The search returned {count} of up to {k} columns. Containment is overlap divided by the number of distinct query terms.',
+    { count: number(result.returned), k: number(result.k) })), rankings(result));
+}
+
+const renderPhase = [preprocessing, indexLookup, accumulate, sortCandidates, finalResults];
+
+function renderExplorer() {
+  const result = state.result;
+  $('trace-replay').hidden = !result;
+  $('back-to-search').hidden = !!result;
+  if (!result) {
+    $('trace-context').textContent = t('Run a search to capture a MergeList execution trace.');
+    return;
+  }
+  const trace = result.trace;
+  $('trace-context').textContent = t('{corpus} · Top {k} · Trace from the last completed search',
+    { corpus: modeLabel(result.corpus), k: number(result.k) });
+  const summary = metrics([
+    ['Segment lookups', number(trace.totalLookups)],
+    ['Posting entries visited', number(result.postings)],
+    ['Live counter updates', number(trace.totalUpdates)],
+    ['Candidates', number(result.candidates)]
+  ]);
+  summary.id = 'trace-summary';
+  $('trace-summary').replaceWith(summary);
+  const capturedUpdates = trace.lookups.reduce((sum, item) => sum + item.updates.length, 0);
+  const bounds = [];
+  if (trace.lookups.length < trace.totalLookups) {
+    bounds.push(t('{shown} of {total} lookups', { shown: number(trace.lookups.length), total: number(trace.totalLookups) }));
+  }
+  if (capturedUpdates < trace.totalUpdates) {
+    bounds.push(t('{shown} of {total} updates', { shown: number(capturedUpdates), total: number(trace.totalUpdates) }));
+  }
+  if (trace.ranked.length < result.candidates) {
+    bounds.push(t('{shown} of {total} sorted candidates',
+      { shown: number(trace.ranked.length), total: number(result.candidates) }));
+  }
+  $('trace-limit').hidden = !bounds.length;
+  $('trace-limit').textContent = t('Trace preview truncated. Showing {bounds}. The totals cover the full search.',
+    { bounds: bounds.join(', ') });
+  showPhase();
+}
+
+function withinLookups() {
+  return state.phase === 2 && state.result.trace.lookups.length > 0;
+}
+
+function updateControls() {
+  $('prev').disabled = state.phase === 0;
+  $('next').disabled = state.phase === renderPhase.length - 1;
+  $('play').disabled = $('next').disabled;
+  $('play').textContent = t(playback ? 'Pause' : 'Play');
+  const lookupProgress = withinLookups() ? ' · ' + t('Lookup {lookup} of {total}',
+    { lookup: state.lookup + 1, total: state.result.trace.lookups.length }) : '';
+  $('progress').textContent = t('Step {step} of {total}', { step: state.phase + 1, total: renderPhase.length }) + lookupProgress;
+}
+
+function showPhase() {
+  document.querySelector('.phase-body')?.remove();
+  phaseButtons.forEach((button, index) => {
+    if (index === state.phase) button.setAttribute('aria-current', 'step');
+    else button.removeAttribute('aria-current');
+  });
+  const panel = el('div', undefined, 'phase-body');
+  renderPhase[state.phase](panel, state.result);
+  phaseButtons[state.phase].closest('li').append(panel);
+  updateControls();
 }
 
 function stopPlayback() {
-  clearInterval(state.timer);
-  state.timer = null;
+  clearInterval(playback);
+  playback = null;
+  $('play').textContent = t('Play');
 }
 
-function traceSteps(result) {
-  const trace = result.trace;
-  const steps = [];
-  const add = (title, explain, content) => steps.push({ title, explain, content });
-  add('Normalize & deduplicate', 'Values uses Unicode NFC and trims surrounding whitespace. It discards nulls, blanks and values that exceed Lucene’s term limit.', () => {
-    const block = el('div', undefined, 'step-grid');
-    for (const [label, values] of [['Raw input', result.input], ['Distinct terms', result.normalized]]) {
-      const lane = el('div', undefined, 'lane');
-      lane.append(el('h3', label + ' · ' + values.length), chips(values.map(value => value === null ? null : JSON.stringify(value))));
-      block.append(lane);
-    }
-    return block;
-  });
-  const identity = id => trace.columns[id].table + '[' + trace.columns[id].position + ']';
-  const counters = new Map();
-  trace.lookups.forEach(lookup => {
-    const summary = fmt.format(lookup.postingCount) + ' posting entries in Lucene segment ' + lookup.segment + '.';
-    add('Look up ' + JSON.stringify(lookup.value), summary, () => {
-      const block = el('div');
-      block.append(chips(lookup.updates.map(update => identity(update.docId))));
-      if (lookup.postingCount > lookup.updates.length) {
-        block.append(el('p', 'Showing ' + lookup.updates.length + ' captured live-document IDs. Additional entries may be outside the preview.', 'fine'));
-      }
-      return block;
-    });
-    for (const update of lookup.updates) counters.set(update.docId, update.count);
-    if (lookup.updates.length) {
-      const snapshot = Array.from(counters);
-      add('Update the HashMap', 'Increment each live candidate once for this distinct value. The numbers below come from the actual counter updates.', () => {
-        const block = el('div');
-        block.append(table(['Candidate', 'Counter change'], lookup.updates.map(update =>
-          [identity(update.docId), (update.count - 1) + ' → ' + update.count])),
-        el('h3', 'Latest captured counters', 'counter-heading'),
-        chips(snapshot.map(([id, count]) => identity(id) + ' = ' + count)));
-        return block;
-      });
-    }
-  });
-  add('Summarize posting visits', 'Totals include every recorded segment lookup, including entries outside the playback preview.', () => {
-    const block = el('div');
-    const captured = trace.lookups.reduce((sum, lookup) => sum + lookup.updates.length, 0);
-    block.append(el('p', trace.lookups.length + ' of ' + fmt.format(trace.totalLookups) + ' lookups and ' +
-      captured + ' of ' + fmt.format(trace.totalUpdates) + ' counter updates shown in playback.', 'fine'),
-    table(['Distinct term', 'Segment lookups', 'Posting entries visited'], Object.entries(trace.terms).map(
-      ([value, term]) => [JSON.stringify(value), fmt.format(term.lookups), fmt.format(term.postings)])));
-    if (!trace.totalLookups) block.append(el('p', 'No dictionary lookups were needed.', 'fine'));
-    return block;
-  });
-  add('Read final candidate scores', 'Each final counter is the number of distinct query terms found in the candidate column.', () => {
-    const rows = [...trace.ranked].sort((a, b) => a.docId - b.docId);
-    const block = el('div');
-    block.append(table(['Candidate', 'Final score'], rows.map(row => [identity(row.docId), row.overlap])));
-    if (rows.length < result.candidates) block.append(el('p', 'Score preview for ' + rows.length + ' of ' + fmt.format(result.candidates) + ' candidates.', 'fine'));
-    return block;
-  });
-  add('Sort and resolve ties', 'Sort by overlap descending, then by table identifier and numeric column position ascending.', () => {
-    const block = el('div');
-    block.append(table(['Sorted rank', 'Candidate', 'Exact overlap'], trace.ranked.map(row => [row.rank, identity(row.docId), row.overlap])));
-    if (trace.ranked.length < result.candidates) block.append(el('p', 'Showing the first ' + trace.ranked.length + ' of ' + fmt.format(result.candidates) + ' sorted candidates.', 'fine'));
-    return block;
-  });
-  add('Select top k', 'Return the first min(k, positive candidates) entries in the sorted ranking.', () =>
-    rankings(result, 'Top ' + result.k, true));
-  return steps;
+function goToPhase(phase, lookup = 0) {
+  state.phase = phase;
+  state.lookup = lookup;
+  if (phase === renderPhase.length - 1) stopPlayback();
+  showPhase();
 }
 
-function renderExplorer() {
-  const body = $('explorer-body');
-  if (!state.trace) {
-    body.replaceChildren(el('div', 'Run a search with tracing enabled, or load the synthetic example.', 'panel empty'));
-    return;
-  }
-  const steps = state.steps ||= traceSteps(state.trace);
-  const step = steps[state.step];
-  const panel = el('section', undefined, 'panel step-panel');
-  const bar = el('div', undefined, 'panel-heading');
-  bar.append(el('span', modeLabel(state.trace.corpus), 'status ready'),
-    el('span', 'Step ' + (state.step + 1) + ' of ' + steps.length, 'eyebrow'));
-  const progress = el('progress');
-  progress.max = steps.length;
-  progress.value = state.step + 1;
-  progress.setAttribute('aria-label', 'Trace progress');
-  const previous = button('← Previous', () => moveTrace(-1));
-  previous.disabled = state.step === 0;
-  const next = button('Next step →', () => moveTrace(1), 'button primary');
-  next.disabled = state.step === steps.length - 1;
-  const play = button(state.timer ? 'Pause' : 'Play', () => {
-    if (state.timer) stopPlayback();
-    else {
-      if (state.step === steps.length - 1) state.step = 0;
-      state.timer = setInterval(() => moveTrace(1, true), 1350);
-    }
-    renderExplorer();
-    $('trace-play').focus({ preventScroll: true });
-  });
-  play.id = 'trace-play';
-  previous.id = 'trace-prev';
-  next.id = 'trace-next';
-  const reset = button('Reset', () => { stopPlayback(); state.step = 0; renderExplorer(); $('trace-reset').focus(); });
-  reset.id = 'trace-reset';
-  const actions = el('div', undefined, 'actions trace-actions');
-  actions.append(previous, play, reset, next);
-  panel.append(bar, progress, actions, el('h2', step.title), el('p', step.explain, 'muted'), step.content());
-  body.replaceChildren(panel);
-}
-
-function moveTrace(direction, autoplay = false) {
-  const focus = document.activeElement?.id;
-  if (!autoplay) stopPlayback();
-  state.step = Math.max(0, Math.min(state.steps.length - 1, state.step + direction));
-  if (state.step === state.steps.length - 1) stopPlayback();
-  renderExplorer();
-  if (focus?.startsWith('trace-')) ($(focus).disabled ? $('trace-play') : $(focus)).focus({ preventScroll: true });
-}
-
-const scenarios = [
-  ['correctness', 'Synthetic correctness', 'Use the four-table corpus to check exact overlap and deterministic ties. Expected scores are 3, 2, 2.'],
-  ['years', 'Accidental overlap', 'Use the years 2008–2015 from an unemployment query. Look at the subject of the tables sharing all eight values.'],
-  ['representation', 'Representation mismatch', 'Search for the same cities in two formats. Look for the City column in List of museum ships.']
-];
-
-async function showScenario(index) {
-  state.scenario = index;
-  const latest = ++state.guideRequest;
-  const [id, title, prompt] = scenarios[index];
-  $('scenario-nav').replaceChildren(...scenarios.map((scenario, i) => {
-    const tab = button((i + 1) + '. ' + scenario[1], () => {
-      showScenario(i);
-      $('scenario-' + i).focus();
-    });
-    tab.id = 'scenario-' + i;
-    if (i === index) tab.setAttribute('aria-current', 'step');
-    return tab;
-  }));
-  $('prev-demo').disabled = index === 0;
-  $('next-demo').disabled = index === scenarios.length - 1;
-  const heading = el('section', undefined, 'panel scenario');
-  heading.append(el('h2', title), el('p', prompt, 'muted'));
-  $('guided-body').replaceChildren(heading, el('p', 'Running the live scenario…', 'panel empty'));
-  try {
-    const data = await api('guided/' + id, {});
-    if (latest !== state.guideRequest) return;
-    const results = el('div', undefined, data.runs.length > 1 ? 'guide-grid' : 'guide-single');
-    data.runs.forEach((result, i) => {
-      const block = el('div', undefined, 'guide-run');
-      const labels = data.runs.length > 1 ? ['Cities with state abbreviations', 'Equivalent city names'] : ['Ranked candidates'];
-      block.append(chips(result.normalized), rankings(result, labels[i], data.runs.length > 1));
-      if (result.comparison) block.append(comparison(result.comparison));
-      results.append(block);
-    });
-    if (id === 'representation') {
-      const equivalent = data.museumEquivalent;
-      heading.append(notice('Museum ships City overlap with state abbreviations: ' + data.museumLiteralOverlap +
-        '. With the equivalent names: ' + (equivalent ? equivalent.overlap + ', rank ' + equivalent.rank : 'outside the displayed top five') + '.', 'comparison'));
-    } else {
-      const result = data.runs[0];
-      heading.append(metrics(result));
-      if (result.trace) heading.append(button('Open this trace', () => { setTrace(result); navigate('explorer'); }));
-    }
-    $('guided-body').replaceChildren(heading, results);
-  } catch (problem) {
-    if (latest === state.guideRequest) $('guided-body').replaceChildren(heading, notice(problem.message, 'error'));
+function advance(direction) {
+  const lastLookup = state.result.trace.lookups.length - 1;
+  const lookup = state.lookup + direction;
+  if (withinLookups() && lookup >= 0 && lookup <= lastLookup) {
+    goToPhase(state.phase, lookup);
+  } else {
+    const phase = state.phase + direction;
+    goToPhase(phase, phase === 2 && direction < 0 ? Math.max(lastLookup, 0) : 0);
   }
 }
 
-function changeScenario(offset) {
-  showScenario(state.scenario + offset);
-  $('scenario-' + state.scenario).focus();
-}
-
-$('search-form').addEventListener('submit', event => { event.preventDefault(); runSearch(); });
-$('corpus').addEventListener('change', () => { $('preset').value = ''; error(''); updateCorpus(); });
-$('preset').addEventListener('change', () => { error(''); loadPreset($('preset').value); });
-$('format').addEventListener('change', () => {
-  const next = $('format').value;
-  try {
-    const values = readInput(state.format);
-    if (next === 'lines' && values.some(value => value === null || /[\r\n]/.test(value))) {
-      throw new Error('Use JSON array format for nulls or values containing line breaks.');
-    }
-    setInput(values, next);
-    error('');
-  } catch (problem) { $('format').value = state.format; error(problem.message); }
-});
-$('synthetic-trace').addEventListener('click', async () => {
-  if (state.searching || !state.presets.length) return;
-  const control = $('synthetic-trace');
-  control.disabled = true;
-  loadPreset('correctness');
-  $('trace').checked = true;
-  const result = await runSearch();
-  control.disabled = false;
-  if (!result) $('explorer-body').replaceChildren(notice($('search-error').textContent, 'error'));
-});
-$('prev-demo').addEventListener('click', () => changeScenario(-1));
-$('next-demo').addEventListener('click', () => changeScenario(1));
-$('reset-demo').addEventListener('click', () => showScenario(0));
-$('fullscreen').addEventListener('click', async () => {
-  try {
-    if (document.fullscreenElement) await document.exitFullscreen();
-    else await document.documentElement.requestFullscreen();
-  } catch {
-    $('fullscreen').textContent = 'Use browser fullscreen (F11)';
+async function init() {
+  const [modes, presets] = await Promise.allSettled([api('corpora'), api('presets')]);
+  if (modes.status === 'fulfilled') {
+    state.modes = modes.value;
+    $('corpus').replaceChildren(...state.modes.map(mode => {
+      const option = el('option');
+      option.value = mode.id;
+      return option;
+    }));
+    $('corpus').disabled = false;
+  } else {
+    state.corporaUnavailable = true;
   }
-});
-document.addEventListener('fullscreenchange', () => {
-  $('fullscreen').textContent = document.fullscreenElement ? 'Exit fullscreen' : '⛶ Fullscreen';
-});
-window.addEventListener('hashchange', () => showView(location.hash.slice(1) || 'search'));
-
-async function initialize() {
-  try {
-    [state.modes, state.presets] = await Promise.all([api('corpora'), api('presets')]);
-    for (const mode of state.modes) {
-      const item = el('option', mode.label);
-      item.value = mode.id;
-      $('corpus').append(item);
-    }
+  if (presets.status === 'fulfilled') {
+    state.presets = presets.value;
     for (const preset of state.presets) {
-      const item = el('option', preset.label + ' · ' + modeLabel(preset.corpus));
-      item.value = preset.id;
-      $('preset').append(item);
+      const option = el('option');
+      option.value = preset.id;
+      $('preset').append(option);
     }
-    loadPreset('correctness');
-    $('live-results').replaceChildren(el('div', 'Run a query to see ranked columns.', 'panel empty'));
-    showView(views.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'search');
-    if (!$('run').disabled) await runSearch();
-  } catch (problem) {
-    $('live-results').replaceChildren();
-    error(problem.message);
+    $('preset').disabled = modes.status !== 'fulfilled';
+  } else {
+    state.presetsUnavailable = true;
   }
+  updateDatasetOptions();
 }
 
-initialize();
+function updateDatasetOptions() {
+  const corpus = $('corpus');
+  if (state.modes.length) {
+    for (const option of corpus.options) option.textContent = modeLabel(option.value);
+    updateCorpus();
+  } else {
+    corpus.options[0].textContent = t('Loading datasets…');
+    if (state.corporaUnavailable) {
+      $('corpus-status').textContent = t('Dataset status is unavailable. Reload the page to try again.');
+      corpus.options[0].textContent = t('Dataset');
+    }
+  }
+  const options = $('preset').options;
+  options[0].textContent = t(state.presetsUnavailable ? 'Predefined queries unavailable' : 'Choose a predefined query (optional)');
+  state.presets.forEach((preset, index) => {
+    options[index + 1].textContent = t(preset.label) + ' · ' + modeLabel(preset.corpus);
+  });
+}
+
+function updateFullscreenLabel() {
+  $('fullscreen').textContent = t(document.fullscreenElement ? 'Exit fullscreen'
+    : state.fullscreenFailed ? 'Fullscreen unavailable' : 'Fullscreen');
+}
+
+function applyLanguage(language) {
+  document.documentElement.lang = language;
+  $('language').value = language;
+  formatter = new Intl.NumberFormat(language);
+  percent = new Intl.NumberFormat(language, { style: 'percent', maximumFractionDigits: 1 });
+  milliseconds = new Intl.NumberFormat(language, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  for (const [node, label] of staticLabels) node.textContent = t(label);
+  $('replay-controls').setAttribute('aria-label', t('Trace controls'));
+  $('play').textContent = t(playback ? 'Pause' : 'Play');
+  $('k').setCustomValidity('');
+  updateDatasetOptions();
+  updateInputHelp($('json-format').checked);
+  updateSearchLabel();
+  updateFullscreenLabel();
+  setError(state.error);
+  if (state.result) {
+    const openColumns = Array.from(document.querySelectorAll('.detail-row:not([hidden])'), row => row.id);
+    const timingOpen = $('result-body').querySelector(':scope > details').open;
+    renderResults(state.result, openColumns, timingOpen);
+  }
+  renderExplorer();
+}
+
+$('search-form').addEventListener('submit', runSearch);
+$('corpus').addEventListener('change', () => {
+  $('preset').value = '';
+  $('index-details').open = false;
+  setError('');
+  updateCorpus();
+});
+$('preset').addEventListener('change', loadPreset);
+$('values').addEventListener('input', () => {
+  $('preset').value = '';
+  lineConversion = null;
+});
+$('json-format').addEventListener('change', changeFormat);
+$('k').addEventListener('input', () => $('k').setCustomValidity(''));
+$('k').addEventListener('invalid', () => $('k').setCustomValidity(t('Top k must be an integer from 1 to 100.')));
+$('language').addEventListener('change', () => {
+  const language = $('language').value;
+  applyLanguage(language);
+  try { localStorage.setItem('mergelist-language', language); }
+  catch { /* The current page still uses the selected language. */ }
+});
+phaseButtons.forEach((button, index) => button.addEventListener('click', () => {
+  stopPlayback();
+  goToPhase(index);
+}));
+$('prev').addEventListener('click', () => { stopPlayback(); advance(-1); });
+$('next').addEventListener('click', () => { stopPlayback(); advance(1); });
+$('reset').addEventListener('click', () => { stopPlayback(); goToPhase(0); });
+$('play').addEventListener('click', () => {
+  if (playback) stopPlayback();
+  else playback = setInterval(() => advance(1), 1600);
+  updateControls();
+});
+
+if (document.fullscreenEnabled) {
+  $('fullscreen').hidden = false;
+  $('fullscreen').addEventListener('click', async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+      state.fullscreenFailed = false;
+    } catch {
+      state.fullscreenFailed = true;
+    }
+    updateFullscreenLabel();
+  });
+  document.addEventListener('fullscreenchange', updateFullscreenLabel);
+}
+
+window.addEventListener('hashchange', () => {
+  const view = location.hash.slice(1);
+  if (view === 'search' || view === 'explorer') showView(view, true);
+});
+let language = 'en';
+try {
+  if (localStorage.getItem('mergelist-language') === 'it') language = 'it';
+} catch { /* English is the default when storage is unavailable. */ }
+applyLanguage(language);
+showView(location.hash === '#explorer' ? 'explorer' : 'search');
+init();

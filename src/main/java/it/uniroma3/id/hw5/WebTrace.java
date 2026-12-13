@@ -14,7 +14,8 @@ final class WebTrace implements MergeList.Trace {
     private static final int UPDATES_PER_LOOKUP = 8;
 
     record Update(int docId, int count) {}
-    record Lookup(int segment, String value, int postingCount, List<Update> updates) {}
+    record Lookup(int segment, String value, int postingCount, long visited,
+                  long liveUpdates, List<Update> updates) {}
     record Ranked(int rank, int docId, int overlap) {}
     record Term(long postings, int lookups) {}
     record Report(List<Lookup> lookups, Map<String, Term> terms, List<Ranked> ranked,
@@ -27,16 +28,15 @@ final class WebTrace implements MergeList.Trace {
     private String value;
     private int totalLookups;
     private long totalUpdates;
+    private long updatesBeforeLookup;
 
     @Override
     public void lookup(int segment, String value, int postingCount) {
         this.value = value;
         totalLookups++;
+        updatesBeforeLookup = totalUpdates;
         current = lookups.size() < LOOKUP_LIMIT
-                ? new Lookup(segment, value, postingCount, new ArrayList<>()) : null;
-        if (current != null) {
-            lookups.add(current);
-        }
+                ? new Lookup(segment, value, postingCount, 0, 0, new ArrayList<>()) : null;
     }
 
     @Override
@@ -51,6 +51,10 @@ final class WebTrace implements MergeList.Trace {
     public void termComplete(long visited) {
         terms.merge(value, new Term(visited, 1),
                 (a, b) -> new Term(a.postings() + b.postings(), a.lookups() + b.lookups()));
+        if (current != null) {
+            lookups.add(new Lookup(current.segment(), current.value(), current.postingCount(), visited,
+                    totalUpdates - updatesBeforeLookup, current.updates()));
+        }
     }
 
     @Override

@@ -221,10 +221,19 @@ the web server after the index is ready.
 java -Xmx2g -jar target/homework5.jar index data/mentor/tables.tar.gz indices/mentor-full
 ```
 
-Keep the repository data and experimental artifacts alongside the app.
-The [live demonstration guide](demo/WEB_DEMO_GUIDE.md) covers the three
-classroom scenarios and the [implementation report](WEB_DEMO_IMPLEMENTATION_REPORT.md)
-records the verification scope.
+In **Search**, select a dataset, enter values one per line or choose a preset,
+then select **Search**. Use **Explore this execution** to replay the same
+query in **Algorithm Explorer**. The search response contains the trace,
+including exact totals when the preview is truncated.
+
+Use the language selector in the header to switch between English and Italian.
+The browser remembers your choice, and switching keeps the current results
+and your position in the trace.
+
+The [live demonstration guide](demo/WEB_DEMO_GUIDE.md) covers the classroom
+scenarios. The [web UI refinement report](WEB_UI_REFINEMENT_REPORT.md)
+records the verification scope and links to screenshots. The original
+experimental outputs remain in [results](results/) and [outputs](outputs/).
 
 ### Terminal demo
 

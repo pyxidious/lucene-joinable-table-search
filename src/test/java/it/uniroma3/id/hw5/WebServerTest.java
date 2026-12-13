@@ -45,10 +45,17 @@ class WebServerTest {
 
     @Test
     void servesStaticAssetsAndHistoricalArtifactsAlongsideLiveCorpusStatus() throws Exception {
-        assertTrue(get("", 200).contains("Joinable Table Search"));
-        for (String file : List.of("app.js", "history.js", "style.css")) {
+        String html = get("", 200);
+        assertTrue(html.contains("<title>lucene-joinable-table-search</title>"));
+        assertTrue(html.contains("href=\"#search\""));
+        assertTrue(html.contains("href=\"#explorer\""));
+        assertFalse(html.contains("href=\"#guided\""));
+        assertFalse(html.contains("href=\"#history\""));
+        assertTrue(html.contains("id=\"language\""));
+        for (String file : List.of("app.js", "i18n.js", "style.css")) {
             assertFalse(get(file, 200).isBlank());
         }
+        get("history.js", 404);
         JsonNode modes = JSON.readTree(get("api/corpora", 200));
         assertEquals(4, modes.get(0).path("tables").asInt());
         assertEquals(15, modes.get(1).path("tables").asInt());
@@ -126,6 +133,8 @@ class WebServerTest {
         var counters = new java.util.HashMap<Integer, Integer>();
         for (JsonNode lookup : trace.path("lookups")) {
             assertEquals(lookup.path("postingCount").asInt(), lookup.path("updates").size());
+            assertEquals(lookup.path("postingCount").asLong(), lookup.path("visited").asLong());
+            assertEquals(lookup.path("updates").size(), lookup.path("liveUpdates").asLong());
             for (JsonNode update : lookup.path("updates")) {
                 assertEquals(counters.merge(update.path("docId").asInt(), 1, Integer::sum),
                         update.path("count").asInt());
@@ -140,6 +149,14 @@ class WebServerTest {
         assertEquals(100, preview.path("totalLookups").asInt());
         assertEquals(48, preview.path("lookups").size());
         assertEquals(100, preview.path("terms").size());
+        assertEquals(bounded.path("postings").asLong(),
+                StreamSupport.stream(preview.path("terms").spliterator(), false)
+                        .mapToLong(term -> term.path("postings").asLong()).sum());
+        for (JsonNode lookup : preview.path("lookups")) {
+            long live = lookup.path("liveUpdates").asLong();
+            assertTrue(live <= lookup.path("visited").asLong());
+            assertEquals(Math.min(8, live), lookup.path("updates").size());
+        }
         assertTrue(preview.path("ranked").size() <= 24);
         JsonNode first = bounded.path("results").get(0);
         assertTrue(first.path("witnessesTruncated").asBoolean());

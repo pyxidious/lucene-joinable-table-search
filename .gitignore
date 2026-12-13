@@ -6,6 +6,7 @@ __pycache__/
 
 /casestudy
 .venv
+.vscode
 IMPLEMENTATION_REPORT.md
 HUMAN_EVALUATION.md
 ENVIRONMENT_SETUP_REPORT.md
